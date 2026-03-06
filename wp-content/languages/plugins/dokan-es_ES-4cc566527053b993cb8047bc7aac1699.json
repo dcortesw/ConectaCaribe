@@ -1,0 +1,288 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/analytics-report-customers.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "<title>Country / Region</title> <rule/> <filter/>": [
+                "<title>Pa\u00eds/Regi\u00f3n</title> <rule/> <filter/>"
+            ],
+            "<title>Email</title> <rule/> <filter/>": [
+                "<title>Correo electr\u00f3nico</title> <rule/> <filter/>"
+            ],
+            "<title>Last active</title> <rule/> <filter/>": [
+                "<title>\u00daltima actividad</title> <rule/> <filter/>"
+            ],
+            "<title>Name</title> <rule/> <filter/>": [
+                "<title>Nombre</title> <rule/> <filter/>"
+            ],
+            "<title>No. of Orders</title> <rule/> <filter/>": [
+                "<title>N.\u00ba de pedidos</title> <rule/> <filter/>"
+            ],
+            "<title>Registered</title> <rule/> <filter/>": [
+                "<title>Registrado</title> <rule/> <filter/>"
+            ],
+            "<title>Total Spend</title> <rule/> <filter/>": [
+                "<title>Gasto total</title> <rule/> <filter/>"
+            ],
+            "<title>Username</title> <rule/> <filter/>": [
+                "<title>Nombre de usuario</title> <rule/> <filter/>"
+            ],
+            "Advanced filters": [
+                "Filtros avanzados"
+            ],
+            "All Customers": [
+                "Todos Los Clientes"
+            ],
+            "AOV": [
+                "AOV"
+            ],
+            "Average lifetime spend": [
+                "Promedio de vida pasar"
+            ],
+            "Average order": [
+                "Promedio de los pedidos",
+                "El promedio de \u00f3rdenes"
+            ],
+            "Average order value": [
+                "El promedio de valor del pedido"
+            ],
+            "average order value of customer\u0004Between": [
+                "Entre"
+            ],
+            "average order value of customer\u0004Less Than": [
+                "Menos De"
+            ],
+            "average order value of customer\u0004More Than": [
+                "M\u00e1s De"
+            ],
+            "Check at least two items below to compare": [
+                "Comprobar al menos dos de los siguientes elementos para comparar"
+            ],
+            "City": [
+                "Ciudad"
+            ],
+            "Compare": [
+                "Comparar"
+            ],
+            "countries\u0004Excludes": [
+                "Excluye"
+            ],
+            "countries\u0004Includes": [
+                "Incluye"
+            ],
+            "Country / Region": [
+                "Pa\u00eds / Regi\u00f3n"
+            ],
+            "customer": [
+                "cliente",
+                "los clientes"
+            ],
+            "customer emails\u0004Excludes": [
+                "Excluye"
+            ],
+            "customer emails\u0004Includes": [
+                "Incluye"
+            ],
+            "customer names\u0004Excludes": [
+                "Excluye"
+            ],
+            "customer names\u0004Includes": [
+                "Incluye"
+            ],
+            "customer usernames\u0004Excludes": [
+                "Excluye"
+            ],
+            "customer usernames\u0004Includes": [
+                "Incluye"
+            ],
+            "Customers": [
+                "Los clientes"
+            ],
+            "date\u0004After": [
+                "Despu\u00e9s de"
+            ],
+            "date\u0004Before": [
+                "Antes de"
+            ],
+            "date\u0004Between": [
+                "Entre"
+            ],
+            "Date registered": [
+                "Fecha registrado"
+            ],
+            "Download": [
+                "Descargar",
+                "Descargas"
+            ],
+            "Email": [
+                "Correo electr\u00f3nico"
+            ],
+            "Last active": [
+                "\u00daltimo activo"
+            ],
+            "Name": [
+                "Nombre"
+            ],
+            "No. of Orders": [
+                "No. de las \u00d3rdenes de"
+            ],
+            "number of orders\u0004Between": [
+                "Entre"
+            ],
+            "number of orders\u0004Less Than": [
+                "Menos De"
+            ],
+            "number of orders\u0004More Than": [
+                "M\u00e1s De"
+            ],
+            "Orders": [
+                "Los pedidos"
+            ],
+            "Postal code": [
+                "C\u00f3digo Postal"
+            ],
+            "Region": [
+                "Regi\u00f3n"
+            ],
+            "Registered": [
+                "Registrado"
+            ],
+            "Reload": [
+                "Recarga"
+            ],
+            "Remove average order value filter": [
+                "Quitar el promedio de valor del orden de filtro"
+            ],
+            "Remove country / region filter": [
+                "Quitar pa\u00eds / regi\u00f3n filtro"
+            ],
+            "Remove customer email filter": [
+                "Quitar filtro de correo electr\u00f3nico del cliente"
+            ],
+            "Remove customer name filter": [
+                "Quitar filtro de nombre de cliente"
+            ],
+            "Remove customer username filter": [
+                "Retire del cliente nombre de usuario filtro"
+            ],
+            "Remove last active filter": [
+                "Eliminar el \u00faltimo filtro activo"
+            ],
+            "Remove order filter": [
+                "Quitar el fin de filtro"
+            ],
+            "Remove registered filter": [
+                "Quitar filtro registrado"
+            ],
+            "Remove total spend filter": [
+                "Quitar gasto total del filtro"
+            ],
+            "Search": [
+                "B\u00fasqueda"
+            ],
+            "Search by customer name": [
+                "B\u00fasqueda por nombre de cliente"
+            ],
+            "Search by item name": [
+                "B\u00fasqueda por nombre de elemento"
+            ],
+            "Search customer email": [
+                "De b\u00fasqueda de los clientes de correo electr\u00f3nico"
+            ],
+            "Search customer username": [
+                "B\u00fasqueda de clientes nombre de usuario"
+            ],
+            "Select a country / region filter match": [
+                "Seleccione un pa\u00eds / regi\u00f3n coincidencia de filtro"
+            ],
+            "Select a customer email filter match": [
+                "Seleccione un cliente de correo electr\u00f3nico filtro de partido"
+            ],
+            "Select a customer name filter match": [
+                "Seleccione un nombre de cliente coincidencia de filtro"
+            ],
+            "Select a customer username filter match": [
+                "Seleccione un cliente nombre de usuario filtro de partido"
+            ],
+            "Select a last active filter match": [
+                "Seleccione un \u00faltimo filtro activo de partido"
+            ],
+            "Select a registered filter match": [
+                "Seleccione registrado en coincidencia con el filtro de"
+            ],
+            "Select a total spend filter match": [
+                "Seleccione una inversi\u00f3n total coincidencia con el filtro de"
+            ],
+            "Select All": [
+                "Seleccione Todos Los"
+            ],
+            "Select an average order value filter match": [
+                "Seleccione un promedio de valor de orden de coincidencia de filtro"
+            ],
+            "Select an order count filter match": [
+                "Seleccione un n\u00famero de pedidos en coincidencia con el filtro de"
+            ],
+            "Select country / region": [
+                "Seleccione el pa\u00eds / regi\u00f3n"
+            ],
+            "Select customer email": [
+                "Seleccione el cliente de correo electr\u00f3nico"
+            ],
+            "Select customer name": [
+                "Seleccione el nombre del cliente"
+            ],
+            "Select customer username": [
+                "Seleccione el nombre de usuario del cliente"
+            ],
+            "Select registered date": [
+                "Seleccione fecha registrada"
+            ],
+            "Show": [
+                "Mostrar"
+            ],
+            "Single Customer": [
+                "Solo Cliente"
+            ],
+            "TAX": [
+                "De IMPUESTOS"
+            ],
+            "There was a problem exporting your %s Report. Please try again.": [
+                "Hubo un problema en la exportaci\u00f3n de sus %s Informe. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "There was an error getting your stats. Please try again.": [
+                "Hubo un error al obtener tus estad\u00edsticas. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "Total Spend": [
+                "La Inversi\u00f3n Total De"
+            ],
+            "Total spend": [
+                "La inversi\u00f3n Total de"
+            ],
+            "total spend by customer\u0004Between": [
+                "Entre"
+            ],
+            "total spend by customer\u0004Less Than": [
+                "Menos De"
+            ],
+            "total spend by customer\u0004More Than": [
+                "M\u00e1s De"
+            ],
+            "Type to search for a customer": [
+                "Tipo de b\u00fasqueda de un cliente"
+            ],
+            "Username": [
+                "Nombre de usuario"
+            ],
+            "Your %s Report will be emailed to you.": [
+                "Su %s Informe ser\u00e1 enviado por correo electr\u00f3nico."
+            ]
+        }
+    }
+}

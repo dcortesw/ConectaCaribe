@@ -1,0 +1,1051 @@
+# Copyright (C) 2021 Thembay Elementor
+# This file is distributed under the same license as the Thembay Elementor package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Thembay Elementor\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:"
+"1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;"
+"esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-18 22:16+0000\n"
+"PO-Revision-Date: 2025-09-18 22:19+0000\n"
+"Last-Translator: \n"
+"Language-Team: Español\n"
+"Language: es_ES\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.0; wp-6.8.2; php-8.2.29"
+
+#. translators: %s: title of menu item which is invalid
+#: classes/class-tbay-megamenu.php:56
+msgid "%s (Invalid)"
+msgstr "%s (Inválidas)"
+
+#. translators: %s: title of menu item in draft status
+#: classes/class-tbay-megamenu.php:60
+msgid "%s (Pending)"
+msgstr "%s (Pendiente)"
+
+#: classes/class-tbay-megamenu.php:84
+msgid "Move up"
+msgstr "Subir"
+
+#: classes/class-tbay-megamenu.php:97
+msgid "Move down"
+msgstr "Mover hacia abajo"
+
+#: classes/class-tbay-megamenu.php:99, classes/class-tbay-megamenu.php:101
+msgid "Edit Menu Item"
+msgstr "Elemento De Menú De Edición"
+
+#: classes/class-tbay-megamenu.php:110
+msgid "URL"
+msgstr "URL"
+
+#: classes/class-tbay-megamenu.php:117
+msgid "Navigation Label"
+msgstr "La Navegación De La Etiqueta"
+
+#: classes/class-tbay-megamenu.php:123
+msgid "Title Attribute"
+msgstr "Atributo Title"
+
+#: classes/class-tbay-megamenu.php:130
+msgid "Open link in a new window/tab"
+msgstr "Abrir enlace en una nueva ventana/pestaña"
+
+#: classes/class-tbay-megamenu.php:135
+msgid "CSS Classes (optional)"
+msgstr "Clases CSS (opcional)"
+
+#: classes/class-tbay-megamenu.php:141
+msgid "Link Relationship (XFN)"
+msgstr "Vínculo de Relación (XFN)"
+
+#: classes/class-tbay-megamenu.php:147
+msgid "Description"
+msgstr "Descripción"
+
+#: classes/class-tbay-megamenu.php:149
+msgid ""
+"The description will be displayed in the menu if the current theme supports "
+"it."
+msgstr "La descripción se mostrará en el menú si el tema actual admite."
+
+#: classes/class-tbay-megamenu.php:173
+msgid "Original: %s"
+msgstr "Original: %s"
+
+#: classes/class-tbay-megamenu.php:186
+msgid "Remove"
+msgstr "Quitar"
+
+#: classes/class-tbay-megamenu.php:187
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: classes/post-types/customtab.php:25, classes/post-types/customtab.php:31,
+#: classes/post-types/customtab.php:37
+msgid "Custom Product Tabs"
+msgstr "Producto Personalizado Pestañas"
+
+#: classes/post-types/customtab.php:26
+msgid "Custom tab"
+msgstr "Ficha personalizada"
+
+#: classes/post-types/customtab.php:27, classes/post-types/customtab.php:28
+msgid "Add New Custom tab"
+msgstr "Agregar Nueva ficha Personalizada"
+
+#: classes/post-types/customtab.php:29
+msgid "Edit Custom tab"
+msgstr "Editar en la ficha Personalizado"
+
+#: classes/post-types/customtab.php:30
+msgid "New Custom tab"
+msgstr "Nueva ficha Personalizada"
+
+#: classes/post-types/customtab.php:32
+msgid "View Custom tab"
+msgstr "Ver ficha Personalizada"
+
+#: classes/post-types/customtab.php:33
+msgid "Search Custom tab"
+msgstr "La búsqueda de la ficha Personalizada"
+
+#: classes/post-types/customtab.php:34
+msgid "No Custom Tabs found"
+msgstr "No Personalizados Fichas que se encuentran"
+
+#: classes/post-types/customtab.php:35
+msgid "No Custom Tabs found in Trash"
+msgstr "No Personalizados Fichas que se encuentran en la Basura"
+
+#: classes/post-types/footer.php:25, classes/post-types/footer.php:31,
+#: classes/post-types/footer.php:37
+msgid "Footer Builder"
+msgstr "Pie De Página Del Generador De"
+
+#: classes/post-types/footer.php:26
+msgid "Footer"
+msgstr "Pie de página"
+
+#: classes/post-types/footer.php:27, classes/post-types/footer.php:28
+msgid "Add New Footer"
+msgstr "Agregar Nuevo Pie De Página"
+
+#: classes/post-types/footer.php:29
+msgid "Edit Footer"
+msgstr "Editar Pie De Página"
+
+#: classes/post-types/footer.php:30
+msgid "New Footer"
+msgstr "Nuevo Pie De Página"
+
+#: classes/post-types/footer.php:32
+msgid "View Footer"
+msgstr "Ver Pie De Página"
+
+#: classes/post-types/footer.php:33
+msgid "Search Footer"
+msgstr "Búsqueda De Pie De Página"
+
+#: classes/post-types/footer.php:34
+msgid "No Footers found"
+msgstr "No se encontró Pies de página"
+
+#: classes/post-types/footer.php:35
+msgid "No Footers found in Trash"
+msgstr "No hay Pies de página se encuentran en la Basura"
+
+#: classes/post-types/header.php:25, classes/post-types/header.php:31,
+#: classes/post-types/header.php:37
+msgid "Header Builder"
+msgstr "Encabezado Generador De"
+
+#: classes/post-types/header.php:26
+msgid "Header"
+msgstr "Encabezado"
+
+#: classes/post-types/header.php:27, classes/post-types/header.php:28
+msgid "Add New Header"
+msgstr "Añadir Nuevo Encabezado"
+
+#: classes/post-types/header.php:29
+msgid "Edit Header"
+msgstr "Editar Encabezado"
+
+#: classes/post-types/header.php:30
+msgid "New Header"
+msgstr "Nuevo Encabezado"
+
+#: classes/post-types/header.php:32
+msgid "View Header"
+msgstr "Vista De Encabezado"
+
+#: classes/post-types/header.php:33
+msgid "Search Header"
+msgstr "Búsqueda De Encabezado"
+
+#: classes/post-types/header.php:34
+msgid "No Headers found"
+msgstr "No hay Encabezados encontrado"
+
+#: classes/post-types/header.php:35
+msgid "No Headers found in Trash"
+msgstr "No hay Encabezados encontrado en la Basura"
+
+#: classes/post-types/megamenu.php:36, classes/post-types/megamenu.php:42,
+#: classes/post-types/megamenu.php:48
+msgid "Megamenu Builder"
+msgstr "Megamenu Generador De"
+
+#: classes/post-types/megamenu.php:37
+msgid "Megamenu"
+msgstr "Megamenu"
+
+#: classes/post-types/megamenu.php:38, classes/post-types/megamenu.php:39
+msgid "Add New Megamenu"
+msgstr "Agregar Nuevo Megamenu"
+
+#: classes/post-types/megamenu.php:40
+msgid "Edit Megamenu"
+msgstr "Editar Megamenu"
+
+#: classes/post-types/megamenu.php:41
+msgid "New Megamenu"
+msgstr "Nueva Megamenu"
+
+#: classes/post-types/megamenu.php:43
+msgid "View Megamenu"
+msgstr "Ver Megamenu"
+
+#: classes/post-types/megamenu.php:44
+msgid "Search Megamenu"
+msgstr "Búsqueda Megamenu"
+
+#: classes/post-types/megamenu.php:45
+msgid "No Megamenus found"
+msgstr "No Megamenus encontrado"
+
+#: classes/post-types/megamenu.php:46
+msgid "No Megamenus found in Trash"
+msgstr "No Megamenus encontrado en la Basura"
+
+#: classes/post-types/megamenu.php:109
+msgid "FontAwsome"
+msgstr "FontAwsome"
+
+#: classes/post-types/megamenu.php:114
+msgid "Simple Line Icons"
+msgstr "Simple Línea De Iconos"
+
+#: classes/post-types/megamenu.php:119
+msgid "Material Design Iconic"
+msgstr "Diseño De Material Icónico"
+
+#: classes/post-types/megamenu.php:131
+msgid "and "
+msgstr ""
+
+#: classes/post-types/megamenu.php:151
+msgid "Icon Font (Awesome):"
+msgstr "Icono De Fuente (Impresionante):"
+
+#: classes/post-types/megamenu.php:155
+msgid "This support display icon from %s  <a href='%s'>How to use?</a>"
+msgstr ""
+
+#: classes/post-types/megamenu.php:158
+msgid "Icon Image:"
+msgstr "Imagen De Icono:"
+
+#: classes/post-types/megamenu.php:169
+msgid "You can use Icon Font or Icon Image"
+msgstr "Puede utilizar el Icono de Fuente o Icono de Imagen"
+
+#: classes/post-types/megamenu.php:174
+msgid "Megamenu Profile"
+msgstr "Megamenu Perfil"
+
+#: classes/post-types/megamenu.php:176
+msgid "Disable"
+msgstr "Deshabilitar"
+
+#: classes/post-types/megamenu.php:183, classes/post-types/megamenu.php:183
+msgid "Sub Megamenu Management"
+msgstr "Sub Megamenu De Gestión"
+
+#: classes/post-types/megamenu.php:184
+msgid "If enabled megamenu, its submenu will be disabled"
+msgstr "Si está habilitado, megamenu, a su submenú será deshabilitado"
+
+#: classes/post-types/megamenu.php:188
+msgid "Width:"
+msgstr "Ancho:"
+
+#: classes/post-types/megamenu.php:195
+msgid "Left"
+msgstr "A la izquierda"
+
+#: classes/post-types/megamenu.php:196
+msgid "Right"
+msgstr "Derecho"
+
+#: classes/post-types/megamenu.php:197
+msgid "Fullwidth"
+msgstr "Fullwidth"
+
+#: classes/post-types/megamenu.php:201
+msgid "Alignment:"
+msgstr "Alineación:"
+
+#: classes/post-types/megamenu.php:222
+msgid "Label"
+msgstr "Etiqueta"
+
+#: classes/post-types/megamenu.php:224
+msgid "None"
+msgstr "Ninguno"
+
+#: classes/post-types/megamenu.php:225
+msgid "New"
+msgstr "Nuevo"
+
+#: classes/post-types/megamenu.php:226
+msgid "Hot"
+msgstr "Caliente"
+
+#: classes/post-types/megamenu.php:227
+msgid "Featured"
+msgstr "Destacados"
+
+#: classes/widgets/facebook_like.php:7
+msgid "Tbay Facebook Like Box"
+msgstr "Tbay Facebook Como La Caja"
+
+#: classes/widgets/facebook_like.php:8
+msgid "Adds support for Facebook Like Box. "
+msgstr ""
+
+#: classes/widgets/twitter.php:8
+msgid "Tbay Latest Twitter"
+msgstr "Tbay Última Twitter"
+
+#: classes/widgets/twitter.php:9
+msgid "Latest Twitter widget."
+msgstr "Última widget de Twitter."
+
+#: classes/widgets/twitter.php:34
+msgid "Latest tweets."
+msgstr "Los últimos tweets."
+
+#: classes/widgets/twitter.php:52
+msgid "Yes"
+msgstr "Sí"
+
+#: classes/widgets/twitter.php:53
+msgid "No"
+msgstr "No"
+
+#: classes/widgets/twitter.php:57
+msgid "Title:"
+msgstr "Título:"
+
+#: classes/widgets/twitter.php:61
+msgid "Twitter Username:"
+msgstr "Nombre De Usuario De Twitter:"
+
+#: classes/widgets/twitter.php:65
+msgid "Limit:"
+msgstr "Límite:"
+
+#: classes/widgets/twitter.php:69
+msgid "Twitter Id:"
+msgstr "Twitter Id:"
+
+#: classes/widgets/twitter.php:73
+msgid "Border Color:"
+msgstr "El Color Del Borde:"
+
+#: classes/widgets/twitter.php:78
+msgid "Link Color:"
+msgstr "Color Del Enlace:"
+
+#: classes/widgets/twitter.php:83
+msgid "Text Color:"
+msgstr "Color De Texto:"
+
+#: classes/widgets/twitter.php:88
+msgid "Name Color:"
+msgstr "Nombre Del Color:"
+
+#: classes/widgets/twitter.php:93
+msgid "Show background"
+msgstr "Mostrar fondo"
+
+#: classes/widgets/twitter.php:102
+msgid "Show Replies"
+msgstr "Mostrar Respuestas"
+
+#: classes/widgets/twitter.php:111
+msgid "Show Header"
+msgstr "Mostrar Encabezado"
+
+#: classes/widgets/twitter.php:120
+msgid "Show Footer"
+msgstr "Mostrar El Pie De Página"
+
+#: classes/widgets/twitter.php:129
+msgid "Show Border"
+msgstr "Mostrar Borde"
+
+#: classes/widgets/twitter.php:138
+msgid "Show Scrollbar"
+msgstr "Mostrar Barra De Desplazamiento"
+
+#: functions-preset.php:122
+msgid "Preset Manager"
+msgstr "Gestor De Ajustes Preestablecidos"
+
+#: functions-preset.php:125
+msgid "Current preset default: "
+msgstr ""
+
+#: functions-preset.php:127
+msgid "Create a new preset"
+msgstr "Crear un nuevo ajuste preestablecido"
+
+#: functions-preset.php:128
+msgid "Add new"
+msgstr "Añadir nuevo"
+
+#: functions-preset.php:132
+msgid "Set default preset"
+msgstr "Configurar los ajustes preestablecidos por defecto"
+
+#: functions-preset.php:135
+msgid "Default"
+msgstr "Por defecto"
+
+#: functions-preset.php:140
+msgid "Set Default"
+msgstr "Establecer Como Predeterminado"
+
+#: functions-preset.php:141
+msgid "Duplicate"
+msgstr "Duplicado"
+
+#: functions-preset.php:142
+msgid "Delete Preset"
+msgstr "Eliminar Ajuste Preestablecido"
+
+#: functions-preset.php:143
+msgid "Key:"
+msgstr "Clave:"
+
+#: functions.php:179
+msgid "Product Size Guide (Only Variable product)"
+msgstr "Tamaño del producto Guía (Sólo Variables de producto)"
+
+#: functions.php:183
+msgid "Swatch attribute to display"
+msgstr "Muestra de atributo para mostrar"
+
+#: functions.php:187
+msgid "Select Single Product Layout"
+msgstr "Seleccione Un Producto De Diseño"
+
+#: importer/import.php:176, importer/import.php:200
+msgid "Import Redux Options Successful"
+msgstr "Importación Redux Opciones De Éxito"
+
+#: importer/import.php:179, importer/import.php:203
+msgid "Import Redux Options Error"
+msgstr "Importación Redux Opciones De Error"
+
+#: importer/import.php:216, importer/import.php:238, importer/import.php:426,
+#: importer/import.php:452
+msgid "Data is error! file: "
+msgstr ""
+
+#: importer/import.php:225, importer/import.php:247
+msgid "Import First Settings Successful"
+msgstr "Importación De Configuración Por Primera Vez Con Éxito"
+
+#: importer/import.php:302
+msgid "Error loading data.xml file"
+msgstr "Error al cargar data.xml archivo"
+
+#: importer/import.php:321, importer/import.php:339
+msgid "Error loading widgets.json file"
+msgstr "Error al cargar los widgets.archivo json"
+
+#: importer/import.php:323, importer/import.php:341
+msgid "Widgets imported successfully"
+msgstr "Los Widgets importado correctamente"
+
+#: importer/import.php:358, importer/import.php:378
+msgid "Missing widgets data"
+msgstr "Faltan widgets de datos"
+
+#: importer/import.php:361, importer/import.php:381
+msgid "Import Sidebars Widgets Successful"
+msgstr "Importación De Barras Laterales De Los Widgets De Éxito"
+
+#: importer/import.php:413
+msgid "revslider folder is not exists! folder: "
+msgstr ""
+
+#: importer/import.php:415
+msgid "Import Slider"
+msgstr "Importación De Control Deslizante"
+
+#: importer/import.php:439, importer/import.php:465
+msgid "File is not exists! file:"
+msgstr "Archivo no existe! archivo:"
+
+#: importer/import.php:441, importer/import.php:467
+msgid "Import Settings Successful"
+msgstr "Configuración De Importación De Éxito"
+
+#: importer/import.php:582
+msgid "TbayTheme Demo Importer"
+msgstr "TbayTheme Demo Importador"
+
+#: importer/import.php:585
+msgid ""
+"<strong>Warning:</strong> If you have already used this feature before and "
+"you want to try it again, your content may be duplicated. Please consider "
+"resetting your database back to defaults with <a href=\"//wordpress."
+"org/plugins/wordpress-reset/\">this plugin</a>."
+msgstr ""
+
+#: importer/import.php:641
+msgid "System Requirements"
+msgstr "Requisitos Del Sistema"
+
+#: importer/import.php:642
+msgid "Problem Found"
+msgstr "Problema Encontrado"
+
+#: importer/import.php:643
+msgid "No Problems"
+msgstr "No Hay Problemas"
+
+#: importer/import.php:647
+msgid "Active parent theme"
+msgstr "Participación activa de los padres de tema"
+
+#: importer/import.php:654
+msgid "You activated child theme, so you can not import the demo"
+msgstr "Activó el tema infantil, por lo que no puede importar la demo"
+
+#: importer/import.php:662
+msgid "Uploads folder writable"
+msgstr "Carpeta cargas de escritura"
+
+#: importer/import.php:669
+msgid "Error with File Permissions"
+msgstr "Error con los Permisos de Archivo"
+
+#: importer/import.php:669
+msgid ""
+"Please set write permission (755) to your wp-content/uploads folders to make "
+"sure the Slider can save all updates and imports in the future."
+msgstr ""
+"Por favor, permiso de escritura (755) a su wp-content/uploads carpetas para "
+"asegurarse de que el Regulador puede guardar todas las actualizaciones y de "
+"las importaciones en el futuro."
+
+#: importer/import.php:678
+msgid "PHP version"
+msgstr "La versión de PHP"
+
+#: importer/import.php:682, importer/import.php:689, importer/import.php:702,
+#: importer/import.php:709, importer/import.php:722, importer/import.php:729,
+#: importer/import.php:740, importer/import.php:748, importer/import.php:759,
+#: importer/import.php:767
+msgid "Currently: %1$s"
+msgstr "Actualmente: %1$s"
+
+#: importer/import.php:683, importer/import.php:760
+msgid "<strong>(min: %1$s)</strong>"
+msgstr ""
+
+#: importer/import.php:698
+msgid "Memory Limit"
+msgstr "Límite De Memoria"
+
+#: importer/import.php:703
+msgid "<strong>(min:256M)</strong>"
+msgstr ""
+
+#: importer/import.php:718
+msgid "Upload Max. Filesize"
+msgstr "Carga Máx. Filesize"
+
+#: importer/import.php:723, importer/import.php:741
+msgid "<strong>(min:32M)</strong>"
+msgstr ""
+
+#: importer/import.php:736
+msgid "Max. Post Size"
+msgstr "Max. El Tamaño Del Mensaje"
+
+#: importer/import.php:755
+msgid "Max execution time"
+msgstr "Max tiempo de ejecución"
+
+#: importer/import.php:780
+msgid "Thembay Support"
+msgstr "Thembay Apoyo"
+
+#: importer/import.php:786
+msgid "Ticket support"
+msgstr "El Ticket de ayuda"
+
+#: importer/import.php:787
+msgid "Please send the ticker <a href=\"%1$s\" target=\"_blank\">here</a>"
+msgstr ""
+
+#: importer/import.php:792
+msgid "Email Support"
+msgstr "Soporte Por Correo Electrónico"
+
+#: importer/import.php:793
+msgid "Please send the email: <a href=\"%1$s\" target=\"_blank\">here</a>"
+msgstr ""
+
+#: importer/import.php:799
+msgid "Youtube channel"
+msgstr "Canal de Youtube"
+
+#: importer/import.php:800
+msgid "Watch video tutorial <a href=\"%1$s\" target=\"_blank\">here</a>"
+msgstr ""
+
+#: importer/import.php:831
+msgid "Import All"
+msgstr "Importar Todos"
+
+#: importer/import.php:834
+msgid "Only Active"
+msgstr "Sólo Activo"
+
+#: importer/import.php:851
+msgid ""
+"Click to the follow buttons to get sample demo from our live sites, the "
+"package will put into ROOT/wp-content/uploads. <br> Please make sure this "
+"folder has writeable permision. <br> If \"Download Demos\" don&rsquo;t work, "
+"you should upload the sample data manually <a href=\"%s\" target=\"_blank\">"
+"View video</a>."
+msgstr ""
+
+#: importer/import.php:858
+msgid "Download Demos"
+msgstr "Descargar Demos"
+
+#: importer/import.php:883
+msgid "Dismiss this notice."
+msgstr "Despedir a este aviso."
+
+#: importer/import.php:885
+msgid "Importing"
+msgstr "La importación de"
+
+#: importer/import.php:889, importer/import.php:915
+msgid ""
+"The import process can take about 10 minutes. Please don't refresh the page."
+msgstr ""
+"El proceso de importación puede tardar unos 10 minutos. Por favor, no "
+"actualizar la página."
+
+#: importer/import.php:893, importer/import.php:919
+msgid "Install First Settings"
+msgstr "Instalar Primero La Configuración De"
+
+#: importer/import.php:893, importer/import.php:919
+msgid "Installing First Settings ..."
+msgstr "La Instalación De Configuración Por Primera Vez ..."
+
+#: importer/import.php:893, importer/import.php:919
+msgid "Installed First Settings"
+msgstr "Instala Primero La Configuración De"
+
+#: importer/import.php:894, importer/import.php:920
+msgid "Install Redux Option"
+msgstr "Instalar Redux Opción"
+
+#: importer/import.php:894, importer/import.php:920
+msgid "Installing Redux Option ..."
+msgstr "La Instalación De Redux Opción ..."
+
+#: importer/import.php:894, importer/import.php:920
+msgid "Installed Redux Option"
+msgstr "Instalado Redux Opción"
+
+#: importer/import.php:895
+msgid "Install Demo Content"
+msgstr "Instalar El Contenido De Demostración"
+
+#: importer/import.php:895
+msgid "Installing Demo Content ..."
+msgstr "La Instalación De Demostración De Contenido ..."
+
+#: importer/import.php:895
+msgid "Installed Demo Content"
+msgstr "Demostración De Contenido"
+
+#: importer/import.php:896, importer/import.php:921
+msgid "Install Widgets"
+msgstr "Instalar Widgets"
+
+#: importer/import.php:896, importer/import.php:921
+msgid "Installing Widgets ..."
+msgstr "La Instalación De Widgets ..."
+
+#: importer/import.php:896, importer/import.php:921
+msgid "Installed Widgets"
+msgstr "Los Widgets Instalados"
+
+#: importer/import.php:897, importer/import.php:922
+msgid "Install Settings"
+msgstr "Configuración De La Instalación"
+
+#: importer/import.php:897, importer/import.php:922
+msgid "Installing Settings ..."
+msgstr "La Instalación De La Configuración De ..."
+
+#: importer/import.php:897, importer/import.php:922
+msgid "Installed Settings"
+msgstr "Instalado Configuración"
+
+#: importer/import.php:898
+msgid "Install Revolution Slider"
+msgstr "Instalar Revolución Slider"
+
+#: importer/import.php:898
+msgid "Installing Revolution Slider ..."
+msgstr "La Instalación De Revolución Slider ..."
+
+#: importer/import.php:898
+msgid "Installed Revolution Slider"
+msgstr "Instalado Revolución Slider"
+
+#: importer/import.php:940
+msgid "Failed to import!"
+msgstr "No se pudo importar!"
+
+#: importer/import.php:944
+msgid "Log"
+msgstr "Registro de"
+
+#: importer/import.php:947
+msgid "Get support"
+msgstr "Obtener apoyo"
+
+#: importer/import.php:948
+msgid "Dashboard"
+msgstr "Tablero de instrumentos"
+
+#: importer/import.php:952
+msgid "Importing is successful!"
+msgstr "La importación es correcta!"
+
+#: importer/import.php:957
+msgid "Switch homepage successfully!"
+msgstr "Cambiar página de inicio con éxito!"
+
+#: importer/parsers.php:43, importer/parsers.php:71, importer/parsers.php:79
+msgid "There was an error when reading this WXR file"
+msgstr "Hubo un error al leer este WXR archivo"
+
+#: importer/parsers.php:44
+msgid ""
+"Details are shown above. The importer will now try again with a different "
+"parser..."
+msgstr ""
+"Los detalles se muestran arriba. El importador ahora intenta de nuevo con el "
+"analizador de..."
+
+#: importer/parsers.php:83, importer/parsers.php:88, importer/parsers.php:360
+msgid ""
+"This does not appear to be a WXR file, missing/invalid WXR version number"
+msgstr ""
+"Este no parece ser un WXR archivo, falta/no válido WXR número de versión"
+
+#: importer/wordpress-importer.php:145, importer/wordpress-importer.php:154,
+#: importer/wordpress-importer.php:205, importer/wordpress-importer.php:209,
+#: importer/wordpress-importer.php:218
+msgid "Sorry, there has been an error."
+msgstr "Lo sentimos, no ha sido un error."
+
+#: importer/wordpress-importer.php:146
+msgid "The file does not exist, please try again."
+msgstr "El archivo no existe, por favor, inténtelo de nuevo."
+
+#: importer/wordpress-importer.php:189
+msgid "All done."
+msgstr "Todo hecho."
+
+#: importer/wordpress-importer.php:189
+msgid "Have fun!"
+msgstr "Divertirse!"
+
+#: importer/wordpress-importer.php:190
+msgid "Remember to update the passwords and roles of imported users."
+msgstr ""
+"Recuerde que la actualización de las contraseñas y los roles de los usuarios "
+"importados."
+
+#: importer/wordpress-importer.php:210
+msgid ""
+"The export file could not be found at <code>%s</code>. It is likely that "
+"this was caused by a permissions problem."
+msgstr ""
+
+#: importer/wordpress-importer.php:226
+msgid ""
+"This WXR file (version %s) may not be supported by this version of the "
+"importer. Please consider updating."
+msgstr ""
+"Este WXR archivo (versión %s) pueden no ser compatibles con esta versión del "
+"importador. Por favor, considere la posibilidad de actualizar."
+
+#: importer/wordpress-importer.php:251
+msgid ""
+"Failed to import author %s. Their posts will be attributed to the current "
+"user."
+msgstr ""
+"No se pudo importar autor %s. Sus puestos serán atribuidos para el usuario "
+"actual."
+
+#: importer/wordpress-importer.php:277
+msgid "Assign Authors"
+msgstr "Asignar Los Autores"
+
+#: importer/wordpress-importer.php:278
+msgid ""
+"To make it simpler for you to edit and save the imported content, you may "
+"want to reassign the author of the imported item to an existing user of this "
+"site, such as your primary administrator account."
+msgstr ""
+"Para hacerlo más sencillo para editar y guardar el contenido importado, "
+"puede que desee reasignar el autor de los importados elemento a un usuario "
+"existente de este sitio, tales como su cuenta de administrador principal."
+
+#: importer/wordpress-importer.php:280
+msgid ""
+"If a new user is created by WordPress, a new password will be randomly "
+"generated and the new user&#8217;s role will be set as %s. Manually changing "
+"the new user&#8217;s details will be necessary."
+msgstr ""
+
+#: importer/wordpress-importer.php:290
+msgid "Import Attachments"
+msgstr "Importación De Archivos Adjuntos"
+
+#: importer/wordpress-importer.php:293
+msgid "Download and import file attachments"
+msgstr "Descargar e importar los archivos adjuntos"
+
+#: importer/wordpress-importer.php:297
+msgid "Submit"
+msgstr "Enviar"
+
+#: importer/wordpress-importer.php:310
+msgid "Import author:"
+msgstr "Importación de autor:"
+
+#: importer/wordpress-importer.php:322
+msgid "or create new user with login name:"
+msgstr "o crear un nuevo usuario con el nombre de inicio de sesión:"
+
+#: importer/wordpress-importer.php:325
+msgid "as a new user:"
+msgstr "como un nuevo usuario:"
+
+#: importer/wordpress-importer.php:335
+msgid "assign posts to an existing user:"
+msgstr "asignar puestos a un usuario existente:"
+
+#: importer/wordpress-importer.php:337
+msgid "or assign posts to an existing user:"
+msgstr "o asignar puestos a un usuario existente:"
+
+#: importer/wordpress-importer.php:345
+msgid "- Select -"
+msgstr "- Seleccione -"
+
+#: importer/wordpress-importer.php:399
+msgid ""
+"Failed to create new user for %s. Their posts will be attributed to the "
+"current user."
+msgstr ""
+"No se pudo crear el nuevo usuario para %s. Sus puestos serán atribuidos para "
+"el usuario actual."
+
+#: importer/wordpress-importer.php:451
+msgid "Failed to import category %s"
+msgstr "No se pudo importar la categoría %s"
+
+#: importer/wordpress-importer.php:496
+msgid "Failed to import post tag %s"
+msgstr "No se pudo importar el post de la etiqueta de %s"
+
+#: importer/wordpress-importer.php:551, importer/wordpress-importer.php:777
+msgid "Failed to import %s %s"
+msgstr "No se pudo importar el %s de %s"
+
+#: importer/wordpress-importer.php:644
+msgid "Failed to import &#8220;%s&#8221;: Invalid post type %s"
+msgstr ""
+
+#: importer/wordpress-importer.php:681
+msgid "%s &#8220;%s&#8221; already exists."
+msgstr ""
+
+#: importer/wordpress-importer.php:743
+msgid "Failed to import %s &#8220;%s&#8221;"
+msgstr ""
+
+#: importer/wordpress-importer.php:917
+msgid "Menu item skipped due to missing menu slug"
+msgstr "Elemento de menú omitidos debido a la falta de menú slug"
+
+#: importer/wordpress-importer.php:924
+msgid "Menu item skipped due to invalid menu slug: %s"
+msgstr "Elemento de menú omitidos debido a menú no válida slug: %s"
+
+#: importer/wordpress-importer.php:987
+msgid "Fetching attachments is not enabled"
+msgstr "Recuperación de archivos adjuntos no está habilitado"
+
+#: importer/wordpress-importer.php:1000
+msgid "Invalid file type"
+msgstr "Tipo de archivo no válido"
+
+#: importer/wordpress-importer.php:1039
+msgid "Could not create temporary file."
+msgstr "No se pudo crear el archivo temporal."
+
+#. translators: 1: The WordPress error message. 2: The WordPress error code.
+#: importer/wordpress-importer.php:1058
+msgid "Request failed due to an error: %1$s (%2$s)"
+msgstr "Error de solicitud debido a un error: %1$s (%2$s)"
+
+#. translators: 1: The HTTP error message. 2: The HTTP error code.
+#: importer/wordpress-importer.php:1074
+msgid "Remote server returned the following unexpected result: %1$s (%2$s)"
+msgstr ""
+"Servidor remoto devuelve el siguiente resultado inesperado: %1$s (%2$s)"
+
+#: importer/wordpress-importer.php:1086
+msgid "Remote server did not respond"
+msgstr "Servidor remoto no responde"
+
+#: importer/wordpress-importer.php:1093
+msgid "Zero size file downloaded"
+msgstr "Cero tamaño del archivo descargado"
+
+#: importer/wordpress-importer.php:1098
+msgid "Downloaded file has incorrect size"
+msgstr "Descargado el archivo tiene un tamaño incorrecto"
+
+#: importer/wordpress-importer.php:1104
+msgid "Remote file is too large, limit is %s"
+msgstr "El archivo remoto es demasiado grande, el límite es de %s"
+
+#: importer/wordpress-importer.php:1136
+msgid "Sorry, this file type is not permitted for security reasons."
+msgstr "Lo siento, este tipo de archivo no permitido por razones de seguridad."
+
+#: importer/wordpress-importer.php:1151
+msgid "The uploaded file could not be moved"
+msgstr "El archivo subido no se podía mover"
+
+#: importer/wordpress-importer.php:1263
+msgid "Import WordPress"
+msgstr "Importación De WordPress"
+
+#: importer/wordpress-importer.php:1270
+msgid ""
+"A new version of this importer is available. Please update to version %s to "
+"ensure compatibility with newer export files."
+msgstr ""
+"Una nueva versión de este importador está disponible. Por favor, actualice a "
+"la versión %s para garantizar la compatibilidad con los nuevos archivos de "
+"exportación."
+
+#: importer/wordpress-importer.php:1285
+msgid ""
+"Howdy! Upload your WordPress eXtended RSS (WXR) file and we&#8217;ll import "
+"the posts, pages, comments, custom fields, categories, and tags into this "
+"site."
+msgstr ""
+
+#: importer/wordpress-importer.php:1286
+msgid "Choose a WXR (.xml) file to upload, then click Upload file and import."
+msgstr ""
+"Elegir un WXR (.xml) archivo a cargar, a continuación, haga clic en Subir "
+"archivo e importar."
+
+#: libs/extensions/repeater/repeater/field_repeater.php:180,
+#: libs/extensions/repeater/repeater/field_repeater.php:223
+msgid "Delete"
+msgstr "Eliminar"
+
+#: libs/extensions/repeater/repeater/field_repeater.php:245
+msgid "Add"
+msgstr "Agregar"
+
+#: plugin-update-checker/Puc/v4p11/Plugin/Ui.php:54,
+#: plugin-update-checker/Puc/v4p9/Plugin/Ui.php:54
+msgid "View details"
+msgstr "Ver detalles"
+
+#: plugin-update-checker/Puc/v4p11/Plugin/Ui.php:77,
+#: plugin-update-checker/Puc/v4p9/Plugin/Ui.php:77
+msgid "More information about %s"
+msgstr "Más información acerca de %s"
+
+#: plugin-update-checker/Puc/v4p11/Plugin/Ui.php:128,
+#: plugin-update-checker/Puc/v4p9/Plugin/Ui.php:128
+msgid "Check for updates"
+msgstr "Buscar actualizaciones"
+
+#: plugin-update-checker/Puc/v4p11/Plugin/Ui.php:214,
+#: plugin-update-checker/Puc/v4p9/Plugin/Ui.php:213
+msgctxt "the plugin title"
+msgid "The %s plugin is up to date."
+msgstr "El %s plugin es hasta la fecha."
+
+#: plugin-update-checker/Puc/v4p11/Plugin/Ui.php:216,
+#: plugin-update-checker/Puc/v4p9/Plugin/Ui.php:215
+msgctxt "the plugin title"
+msgid "A new version of the %s plugin is available."
+msgstr "Una nueva versión de la %s plugin está disponible."
+
+#: plugin-update-checker/Puc/v4p11/Plugin/Ui.php:218,
+#: plugin-update-checker/Puc/v4p9/Plugin/Ui.php:217
+msgctxt "the plugin title"
+msgid "Could not determine if updates are available for %s."
+msgstr "No se pudo determinar si hay actualizaciones disponibles para %s."
+
+#: plugin-update-checker/Puc/v4p11/Plugin/Ui.php:224,
+#: plugin-update-checker/Puc/v4p9/Plugin/Ui.php:223
+msgid "Unknown update checker status \"%s\""
+msgstr "Desconocido actualización comprobador de estado \"%s\""
+
+#: plugin-update-checker/Puc/v4p11/Vcs/PluginUpdateChecker.php:98,
+#: plugin-update-checker/Puc/v4p9/Vcs/PluginUpdateChecker.php:98
+msgid "There is no changelog available."
+msgstr "No hay changelog disponible."

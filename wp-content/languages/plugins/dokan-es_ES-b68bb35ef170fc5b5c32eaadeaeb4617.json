@@ -1,0 +1,159 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/store-support/assets/dist/js/dokan-admin-store-support.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "( No name )": [
+                "( Sin nombre )"
+            ],
+            "Action": [
+                "Acci\u00f3n"
+            ],
+            "All": [
+                "Todos"
+            ],
+            "Apply": [
+                "Aplicar"
+            ],
+            "Are you sure, you want to delete this comment!": [
+                "Est\u00e1 seguro que desea borrar este comentario!"
+            ],
+            "As Admin": [
+                "Como Admin"
+            ],
+            "As Vendor": [
+                "Como Proveedor"
+            ],
+            "Back to ticket list": [
+                "Volver a la lista de entradas"
+            ],
+            "Clear": [
+                "Claro"
+            ],
+            "Close ticket": [
+                "Cerrar Ticket"
+            ],
+            "Closed": [
+                "Cerrado"
+            ],
+            "Conversation:": [
+                "Conversaci\u00f3n:"
+            ],
+            "Couldn't delete, please try again !": [
+                "No pod\u00eda eliminar, por favor, vuelve a intentarlo !"
+            ],
+            "Created At:": [
+                "Creado En:"
+            ],
+            "Customer": [
+                "Cliente"
+            ],
+            "Customer:": [
+                "Cliente:"
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "Delete comment": [
+                "Eliminar comentario"
+            ],
+            "Deleted comment successfully!": [
+                "Eliminado el comentario con \u00e9xito!"
+            ],
+            "Email Notification:": [
+                "Notificaci\u00f3n Por Correo Electr\u00f3nico:"
+            ],
+            "Failed to delete comment!": [
+                "Error al eliminar el comentario!"
+            ],
+            "Failed!": [
+                "No!"
+            ],
+            "Filter": [
+                "Filtro"
+            ],
+            "Filter by customer": [
+                "Filtro por cliente"
+            ],
+            "Filter by date": [
+                "Filtro por fecha"
+            ],
+            "Filter by vendor": [
+                "Filtro por proveedor"
+            ],
+            "Need Any Help ?": [
+                "Necesita Alguna Ayuda ?"
+            ],
+            "No": [
+                "No"
+            ],
+            "No tickets found.": [
+                "No hay boletos encontrado."
+            ],
+            "Open": [
+                "Abierto"
+            ],
+            "Opened": [
+                "Abierto"
+            ],
+            "Reopen ticket": [
+                "Reabrir el ticket"
+            ],
+            "Search ticket": [
+                "B\u00fasqueda de entradas"
+            ],
+            "Send": [
+                "Enviar"
+            ],
+            "Sending...": [
+                "El env\u00edo de..."
+            ],
+            "Sorry!": [
+                "Lo siento!"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Store Support": [
+                "Almac\u00e9n De Apoyo"
+            ],
+            "Success!": [
+                "El \u00e9xito!"
+            ],
+            "This ticket is closed.": [
+                "Este ticket es cerrado."
+            ],
+            "Ticket ID:": [
+                "Ticket ID:"
+            ],
+            "Ticket summary": [
+                "Resumen de la etiqueta"
+            ],
+            "Title": [
+                "T\u00edtulo"
+            ],
+            "Topic": [
+                "Tema"
+            ],
+            "Vendor": [
+                "Proveedor"
+            ],
+            "Vendor:": [
+                "Proveedor de:"
+            ],
+            "Write something": [
+                "Escribir algo"
+            ],
+            "Yes": [
+                "S\u00ed"
+            ]
+        }
+    }
+}

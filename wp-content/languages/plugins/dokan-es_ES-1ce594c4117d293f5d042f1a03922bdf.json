@@ -1,0 +1,92 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/analytics-report-stock.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Advanced Filters": [
+                "Filtros Avanzados"
+            ],
+            "All Products": [
+                "Todos Los Productos"
+            ],
+            "All products": [
+                "Todos los productos"
+            ],
+            "Check at least two items below to compare": [
+                "Comprobar al menos dos de los siguientes elementos para comparar"
+            ],
+            "Compare": [
+                "Comparar"
+            ],
+            "Download": [
+                "Descargar",
+                "Descargas"
+            ],
+            "Filter by": [
+                "Filtro por"
+            ],
+            "In stock": [
+                "En stock"
+            ],
+            "Indication of a low quantity\u0004Low": [
+                "Baja"
+            ],
+            "Low stock": [
+                "Bajo stock"
+            ],
+            "N/A": [
+                "N/A"
+            ],
+            "On backorder": [
+                "En pedido pendiente"
+            ],
+            "Out of stock": [
+                "Fuera de stock"
+            ],
+            "Product": [
+                "Producto",
+                "Productos"
+            ],
+            "Product / Variation": [
+                "Producto / Variaci\u00f3n"
+            ],
+            "Reload": [
+                "Recarga"
+            ],
+            "Search by item name": [
+                "B\u00fasqueda por nombre de elemento"
+            ],
+            "Select All": [
+                "Seleccione Todos Los"
+            ],
+            "Show": [
+                "Mostrar"
+            ],
+            "SKU": [
+                "SKU"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Stock": [
+                "Stock"
+            ],
+            "There was a problem exporting your %s Report. Please try again.": [
+                "Hubo un problema en la exportaci\u00f3n de sus %s Informe. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "There was an error getting your stats. Please try again.": [
+                "Hubo un error al obtener tus estad\u00edsticas. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "Your %s Report will be emailed to you.": [
+                "Su %s Informe ser\u00e1 enviado por correo electr\u00f3nico."
+            ]
+        }
+    }
+}

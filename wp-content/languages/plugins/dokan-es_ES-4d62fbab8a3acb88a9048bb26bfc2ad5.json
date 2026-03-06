@@ -1,0 +1,72 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/dashboard-reviews.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Approve": [
+                "Aprobar"
+            ],
+            "Approved": [
+                "Aprobado"
+            ],
+            "Author": [
+                "Autor"
+            ],
+            "Delete Permanently": [
+                "Eliminar Permanentemente"
+            ],
+            "Error deleting review": [
+                "Error al eliminar la revisi\u00f3n"
+            ],
+            "Error fetching review data": [
+                "Error de recuperaci\u00f3n de datos de revisi\u00f3n"
+            ],
+            "Error fetching review summary": [
+                "Error de recuperaci\u00f3n de resumen de revisi\u00f3n"
+            ],
+            "Error fetching reviews": [
+                "Error obteniendo comentarios"
+            ],
+            "Error updating review status": [
+                "Error al actualizar el estatus de revisi\u00f3n"
+            ],
+            "No reviews selected": [
+                "No hay comentarios seleccionados"
+            ],
+            "Not Spam": [
+                "No Es Spam"
+            ],
+            "Pending": [
+                "Pendiente"
+            ],
+            "Rating": [
+                "Clasificaci\u00f3n"
+            ],
+            "Restore": [
+                "Restaurar"
+            ],
+            "Review": [
+                "Revisi\u00f3n"
+            ],
+            "Reviews": [
+                "Comentarios"
+            ],
+            "Spam": [
+                "Spam"
+            ],
+            "Trash": [
+                "La basura"
+            ],
+            "Unapprove": [
+                "Desaprobar"
+            ]
+        }
+    }
+}

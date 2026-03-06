@@ -1,0 +1,439 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/request-for-quotation/assets/js/dokan-request-a-quote-admin.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            " By %s": [
+                " Por %s"
+            ],
+            "Accepted": [
+                "Aceptado"
+            ],
+            "Add New Quote": [
+                "Agregar Nueva Cita"
+            ],
+            "Add New Rules": [
+                "Agregar Nuevas Reglas"
+            ],
+            "Add Product(s)": [
+                "A\u00f1ada el Producto(s)"
+            ],
+            "Add product(s)": [
+                "A\u00f1ada el producto(s)"
+            ],
+            "Add store": [
+                "Agregar la tienda"
+            ],
+            "Add to quote": [
+                "A\u00f1adir a la cita"
+            ],
+            "Additional Message": [
+                "Mensaje Adicional"
+            ],
+            "Address Line 1": [
+                "L\u00ednea De Direcci\u00f3n 1"
+            ],
+            "Address Line 2": [
+                "L\u00ednea De Direcci\u00f3n 2"
+            ],
+            "All": [
+                "Todos"
+            ],
+            "Apartment, Suite etc.": [
+                "Apartamento, Suite, etc."
+            ],
+            "Apply": [
+                "Aplicar"
+            ],
+            "Apply on All Products": [
+                "Se aplican en Todos los Productos"
+            ],
+            "Apply quote for": [
+                "Solicitar cotizaci\u00f3n para"
+            ],
+            "Approve Quote": [
+                "Aprobar Presupuesto"
+            ],
+            "Approved": [
+                "Aprobado"
+            ],
+            "Are you sure want to Reject the deal?": [
+                "\u00bfEst\u00e1s seguro de querer Rechazar la oferta?"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Cancelled": [
+                "Cancelada"
+            ],
+            "Check this if you want to apply this rule on all products.": [
+                "Marque esta opci\u00f3n si desea aplicar esta regla en todos los productos."
+            ],
+            "Clear": [
+                "Claro"
+            ],
+            "Company Name": [
+                "Nombre De La Empresa"
+            ],
+            "Convert to Order": [
+                "Convertir a Fin de"
+            ],
+            "Converted": [
+                "Convertidos"
+            ],
+            "Cost": [
+                "Costo"
+            ],
+            "Country": [
+                "Pa\u00eds"
+            ],
+            "Create": [
+                "Crear"
+            ],
+            "Custom Button Label": [
+                "Bot\u00f3n Personalizado Etiqueta"
+            ],
+            "Customer": [
+                "Cliente"
+            ],
+            "Customer Avatar": [
+                "Cliente Avatar"
+            ],
+            "Customer Information": [
+                "La Informaci\u00f3n De Los Clientes"
+            ],
+            "Customer is required.": [
+                "Cliente es necesario."
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "Delete Permanently": [
+                "Eliminar Permanentemente"
+            ],
+            "Display the above label on custom button, e.g \"Request a Quote\"": [
+                "Mostrar la etiqueta anterior en el bot\u00f3n personalizado, correo.g \"Solicitar una Cotizaci\u00f3n\""
+            ],
+            "Draft": [
+                "Proyecto de"
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Edit Quote": [
+                "Edici\u00f3n De La Cita"
+            ],
+            "Edit Rule": [
+                "Editar Regla"
+            ],
+            "Email": [
+                "Correo electr\u00f3nico"
+            ],
+            "Enter quote title": [
+                "Introduzca la cita del t\u00edtulo"
+            ],
+            "Enter rule title": [
+                "Introduzca t\u00edtulo de la regla"
+            ],
+            "ex - 12345": [
+                "ex - 12345"
+            ],
+            "Exclude Products": [
+                "Excluir Los Productos"
+            ],
+            "Exclude Vendors": [
+                "Excluir A Los Proveedores De"
+            ],
+            "Expected Delivery": [
+                "Se Espera La Entrega"
+            ],
+            "Expire Limit": [
+                "Caducan L\u00edmite"
+            ],
+            "Expire Limit Can't be Less Than 1.": [
+                "Caducan L\u00edmite no Puede ser inferior a 1."
+            ],
+            "Expired": [
+                "Caducado"
+            ],
+            "Filter": [
+                "Filtro"
+            ],
+            "Filter by customer": [
+                "Filtro por cliente"
+            ],
+            "Filter by date": [
+                "Filtro por fecha"
+            ],
+            "Full Name": [
+                "Nombre Completo"
+            ],
+            "Go Back": [
+                "Volver"
+            ],
+            "Hidden Price": [
+                "Oculto Precio"
+            ],
+            "Hide Add to Cart Button": [
+                "Ocultar el Bot\u00f3n A\u00f1adir al Carro"
+            ],
+            "Hide Price": [
+                "Ocultar Precio"
+            ],
+            "Hide Price Text": [
+                "Ocultar Precio De Texto"
+            ],
+            "Include Products": [
+                "Incluir Productos De"
+            ],
+            "Include Vendors": [
+                "Incluir Los Vendedores"
+            ],
+            "Item": [
+                "Elemento"
+            ],
+            "Keep Add to Cart button and add a new Quote Button": [
+                "Mantener el bot\u00f3n A\u00f1adir al Carro y agregar un nuevo Bot\u00f3n Citar"
+            ],
+            "Move to Trash": [
+                "Mover a la Papelera"
+            ],
+            "New Quote": [
+                "Nueva Cita"
+            ],
+            "New Quote Rules": [
+                "Nueva Cita Reglas"
+            ],
+            "No data found": [
+                "No se han encontrado datos"
+            ],
+            "No product found": [
+                "No hay producto que se encuentre"
+            ],
+            "No quote found.": [
+                "No cita encontrada."
+            ],
+            "Off. Price": [
+                "Off. Precio"
+            ],
+            "Off. Subtotal": [
+                "Off. Subtotal"
+            ],
+            "Offer price can't be zero.": [
+                "Precio de la oferta no puede ser cero."
+            ],
+            "Offer product quantity can't be zero.": [
+                "Ofrecemos la cantidad de productos, no puede ser cero."
+            ],
+            "OK": [
+                "OK"
+            ],
+            "Oops! No elements found. Consider changing the search query.": [
+                "Oops! No hay elementos que se pueden encontrar. Considere la posibilidad de cambiar la consulta de b\u00fasqueda."
+            ],
+            "Order": [
+                "El fin de",
+                "Los pedidos"
+            ],
+            "Pending": [
+                "Pendiente"
+            ],
+            "Phone Number": [
+                "N\u00famero De Tel\u00e9fono"
+            ],
+            "Please add at least one offer product quantity.": [
+                "Por favor, a\u00f1ada al menos una oferta de cantidad de producto."
+            ],
+            "Please be Aware that the Quote Will Expire After %s from the Approval.": [
+                "Por favor, ser Conscientes de que la Cita Expirar\u00e1 Despu\u00e9s de %s a partir de la Aprobaci\u00f3n."
+            ],
+            "Please enter a valid number for quote expiration days limit.": [
+                "Por favor, introduzca un n\u00famero v\u00e1lido para la cotizaci\u00f3n de vencimiento l\u00edmite de d\u00edas."
+            ],
+            "Please enter a valid positive integer for quote expiration days limit.": [
+                "Por favor, escriba un v\u00e1lido entero positivo para la cotizaci\u00f3n de vencimiento l\u00edmite de d\u00edas."
+            ],
+            "Please enter button text.": [
+                "Por favor, introduzca el texto de los botones."
+            ],
+            "Please enter hide price text.": [
+                "Por favor, escriba ocultar texto con el precio."
+            ],
+            "Please enter rule name.": [
+                "Por favor, introduzca el nombre de la regla."
+            ],
+            "Please select at least one price.": [
+                "Por favor, seleccione al menos un precio."
+            ],
+            "Please select at least one product.": [
+                "Por favor, seleccione al menos un producto."
+            ],
+            "Please select at least one user role.": [
+                "Por favor, seleccione al menos una funci\u00f3n de usuario."
+            ],
+            "Postal Code": [
+                "C\u00f3digo Postal"
+            ],
+            "Price is hidden": [
+                "El precio es oculto"
+            ],
+            "Priority": [
+                "Prioridad"
+            ],
+            "Publish": [
+                "Publicar"
+            ],
+            "Published": [
+                "Publicado"
+            ],
+            "Qty": [
+                "Cant."
+            ],
+            "Quote": [
+                "Cita"
+            ],
+            "Quote Details": [
+                "Detalles De Oferta"
+            ],
+            "Quote Rules": [
+                "Cita Reglas"
+            ],
+            "Quote Title is required.": [
+                "Cita el T\u00edtulo es requerido."
+            ],
+            "Quote user": [
+                "Cita de usuario"
+            ],
+            "Quote Valid for X Days After Quote Accepted/Approved.": [
+                "Cotizaci\u00f3n V\u00e1lida para X D\u00edas Despu\u00e9s de la Cita Aceptados y Aprobados."
+            ],
+            "Quotes": [
+                "Cotizaciones"
+            ],
+            "Quotes List": [
+                "Cotizaciones De Lista"
+            ],
+            "Re-Open": [
+                "Re-Abierto"
+            ],
+            "Reject": [
+                "Rechazar"
+            ],
+            "Rejected": [
+                "Rechazado"
+            ],
+            "Replace Add to Cart button with a Quote Button": [
+                "Reemplazar el bot\u00f3n A\u00f1adir al Carro con un Bot\u00f3n Citar"
+            ],
+            "Restore": [
+                "Restaurar"
+            ],
+            "Road, Area etc.": [
+                "Carretera, Zona, etc."
+            ],
+            "Rule priority": [
+                "La regla de prioridad"
+            ],
+            "Rule settings": [
+                "Configuraci\u00f3n de la regla de"
+            ],
+            "Rules": [
+                "Reglas"
+            ],
+            "Save as Draft": [
+                "Guardar como Borrador"
+            ],
+            "Select Date": [
+                "Seleccione La Fecha"
+            ],
+            "Select Vendor:": [
+                "Seleccionar Proveedor De:"
+            ],
+            "Shipping Details": [
+                "Los Detalles De Env\u00edo"
+            ],
+            "Specific Categories": [
+                "Categor\u00edas Espec\u00edficas"
+            ],
+            "Specific Products": [
+                "Productos Espec\u00edficos"
+            ],
+            "Specific Vendors": [
+                "Proveedores Espec\u00edficos"
+            ],
+            "State": [
+                "Estado"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Store selection is required. Please select at least one store.": [
+                "La selecci\u00f3n de la tienda es necesario. Por favor, seleccione al menos una tienda."
+            ],
+            "Subtotal (Standard)": [
+                "Subtotal (Est\u00e1ndar)"
+            ],
+            "The quote expired after %s.": [
+                "La cita expirado despu\u00e9s de %s."
+            ],
+            "The Quote Has been Converted to an Order%s.": [
+                "La Cita se Ha Convertido en un Fin de%s."
+            ],
+            "The Quote has been Updated by the vendor. See below.": [
+                "La Cita ha sido Actualizado por el proveedor. Ver a continuaci\u00f3n."
+            ],
+            "The Quote is Accepted by the Customer": [
+                "La Cita es Aceptado por el Cliente"
+            ],
+            "The Quote is Accepted by the Customer. Please convert it before the quote expires on %s.": [
+                "La Cita es Aceptado por el Cliente. Por favor convertirlo antes de la cita expira en %s."
+            ],
+            "The Quote is Cancelled by the Customer.": [
+                "La Cita es Cancelada por el Cliente."
+            ],
+            "The quote will expire on %s.": [
+                "La cita concluir\u00e1 el %s."
+            ],
+            "The Vendor has Rejected the Quotation. Send a New Quote.": [
+                "El Vendedor ha Rechazado la oferta. Enviar un Nuevo Presupuesto."
+            ],
+            "This quote is already converted into order.": [
+                "Esta cita se ha convertido en fin."
+            ],
+            "Thumbnail": [
+                "Miniatura"
+            ],
+            "Trash": [
+                "La basura"
+            ],
+            "Type expiration day": [
+                "Tipo de fecha de caducidad"
+            ],
+            "Type to search": [
+                "Tipo de b\u00fasqueda"
+            ],
+            "Update Quote": [
+                "Actualizaci\u00f3n De Cotizaci\u00f3n"
+            ],
+            "Updated": [
+                "Actualizado"
+            ],
+            "Vendor": [
+                "Proveedor"
+            ],
+            "Vendor Avatar": [
+                "Proveedor De Avatar"
+            ],
+            "View Order": [
+                "Ver Pedido"
+            ]
+        }
+    }
+}

@@ -1,0 +1,178 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/product-adv/assets/js/admin.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "(no name)": [
+                "(sin nombre)"
+            ],
+            "(no order)": [
+                "(sin orden)"
+            ],
+            "(no store)": [
+                "(no el de la tienda)"
+            ],
+            "Active": [
+                "Activo"
+            ],
+            "Add New": [
+                "A\u00f1adir Nuevo"
+            ],
+            "Add New Advertisement": [
+                "A\u00f1adir Nuevo Anuncio"
+            ],
+            "Add Reverse Withdrawal Entry?": [
+                "Agregar Revertir La Retirada De La Entrada?"
+            ],
+            "Admin": [
+                "Admin"
+            ],
+            "Advertisement added successfully": [
+                "Anuncio a\u00f1adido correctamente"
+            ],
+            "Advertisement deleted successfully.": [
+                "Anuncio eliminado con \u00e9xito."
+            ],
+            "Advertisement expired successfully.": [
+                "Anuncio caducado con \u00e9xito."
+            ],
+            "All": [
+                "Todos"
+            ],
+            "All Stores": [
+                "Todas Las Tiendas"
+            ],
+            "Apply": [
+                "Aplicar"
+            ],
+            "Are you sure you want to delete the selected advertisements?": [
+                "Est\u00e1s seguro de que desea eliminar el seleccionado anuncios?"
+            ],
+            "Are you sure you want to delete this advertisement?": [
+                "Est\u00e1 seguro de que desea borrar este anuncio?"
+            ],
+            "Are you sure you want to expire the selected advertisements?": [
+                "Est\u00e1s seguro de que quieres hacer caducar el seleccionado anuncios?"
+            ],
+            "Are you sure you want to expire this advertisement?": [
+                "Est\u00e1 usted seguro de que quiere vencer este anuncio?"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Clear": [
+                "Claro"
+            ],
+            "Cost": [
+                "Costo"
+            ],
+            "Created Via": [
+                "Creado A Trav\u00e9s De"
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "Delete": [
+                "Eliminar"
+            ],
+            "Expire": [
+                "Caducan"
+            ],
+            "Expired": [
+                "Caducado"
+            ],
+            "Expires": [
+                "Caduca"
+            ],
+            "Filter by Created Via": [
+                "Filtro Creado a Trav\u00e9s de"
+            ],
+            "Filter by expire date": [
+                "Filtro por fecha de caducidad"
+            ],
+            "Filter by product": [
+                "Filtro por producto"
+            ],
+            "Filter by store": [
+                "Filtro por tienda"
+            ],
+            "Free Purchase": [
+                "Compra Libre"
+            ],
+            "Hidden": [
+                "Oculto"
+            ],
+            "Invalid row action. Supported actions are Expire and Delete": [
+                "Fila no v\u00e1lido de la acci\u00f3n. Las acciones apoyadas, se Caducan y Eliminar"
+            ],
+            "No advertisement found.": [
+                "Ning\u00fan anuncio."
+            ],
+            "No product found": [
+                "No hay producto que se encuentre"
+            ],
+            "No product found.": [
+                "No hay producto que se encuentre."
+            ],
+            "No store found": [
+                "Ninguna tienda"
+            ],
+            "Order": [
+                "El fin de",
+                "Los pedidos"
+            ],
+            "Order ID": [
+                "IDENTIFICACI\u00d3N de la orden"
+            ],
+            "Please select a product first": [
+                "Por favor, seleccione un producto de primera"
+            ],
+            "Please select a store first": [
+                "Por favor, seleccione una tienda"
+            ],
+            "Product Advertising": [
+                "La Publicidad De Los Productos"
+            ],
+            "Product is not published yet. This will be hidden from advertisement list.": [
+                "El producto no se haya publicado todav\u00eda. Este ser\u00e1 ocultos de la lista de anuncios."
+            ],
+            "Product Name": [
+                "Nombre Del Producto"
+            ],
+            "Purchase": [
+                "Compra"
+            ],
+            "Search by product or order": [
+                "B\u00fasqueda por producto o pedido"
+            ],
+            "Select Product": [
+                "Seleccione El Producto"
+            ],
+            "Select Store": [
+                "Seleccionar Tienda"
+            ],
+            "Selected advertisement deleted successfully.": [
+                "Seleccionado anuncio eliminado con \u00e9xito."
+            ],
+            "Selected advertisement expired successfully.": [
+                "Seleccionado de anuncio caducado con \u00e9xito."
+            ],
+            "Something went wrong": [
+                "Algo sali\u00f3 mal"
+            ],
+            "Store Name": [
+                "Nombre De La Tienda"
+            ],
+            "Subscription": [
+                "Suscripci\u00f3n"
+            ]
+        }
+    }
+}

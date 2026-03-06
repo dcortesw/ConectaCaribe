@@ -1,0 +1,54 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/product-rejection-admin.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Confirm": [
+                "Confirmar"
+            ],
+            "Error": [
+                "Error"
+            ],
+            "Error rejecting product": [
+                "Error de rechazar producto"
+            ],
+            "Please provide a reason for rejecting this product:": [
+                "Por favor proporcione una raz\u00f3n para el rechazo de este producto:"
+            ],
+            "Please write the reason for rejecting the product": [
+                "Por favor, escriba la raz\u00f3n para rechazar el producto"
+            ],
+            "Processing rejection\u2026": [
+                "Procesamiento de rechazo..."
+            ],
+            "Product rejected successfully": [
+                "Los productos rechazados con \u00e9xito"
+            ],
+            "Reject": [
+                "Rechazar"
+            ],
+            "Reject Product?": [
+                "Rechazar El Producto?"
+            ],
+            "Rejected": [
+                "Rechazado"
+            ],
+            "Rejection reason cannot exceed 500 characters": [
+                "El rechazo de la raz\u00f3n no puede exceder los 500 caracteres"
+            ],
+            "This will reject the product and notify the vendor. Are you sure?": [
+                "Esto va a rechazar el producto y notificar al proveedor. Est\u00e1s seguro?"
+            ]
+        }
+    }
+}

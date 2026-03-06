@@ -1,0 +1,148 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/product-qa/assets/js/admin.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "(no name)": [
+                "(sin nombre)"
+            ],
+            "All": [
+                "Todos"
+            ],
+            "Answer": [
+                "Respuesta"
+            ],
+            "Answer Text": [
+                "Texto De Respuesta"
+            ],
+            "Answered": [
+                "Respondi\u00f3"
+            ],
+            "Are you sure you want to change the Question visibility?": [
+                "Est\u00e1 seguro de que desea cambiar la Pregunta de la visibilidad?"
+            ],
+            "Are you sure you want to delete selected Questions?": [
+                "Est\u00e1s seguro de que deseas eliminar una selecci\u00f3n de Preguntas?"
+            ],
+            "Are you sure you want to delete the Answer?": [
+                "Est\u00e1s seguro de que desea eliminar la Respuesta?"
+            ],
+            "Are you sure you want to delete the Question?": [
+                "Est\u00e1s seguro de que desea eliminar la Pregunta?"
+            ],
+            "by": [
+                "por"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Created at": [
+                "Creado en"
+            ],
+            "Created:": [
+                "Creado:"
+            ],
+            "Customer": [
+                "Cliente"
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "Delete": [
+                "Eliminar"
+            ],
+            "Deleting..": [
+                "Borrar.."
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Filter by product": [
+                "Filtro por producto"
+            ],
+            "Filter by vendor": [
+                "Filtro por proveedor"
+            ],
+            "Go Back": [
+                "Volver"
+            ],
+            "Hidden": [
+                "Oculto"
+            ],
+            "Hide From Product Page": [
+                "Ocultar De La P\u00e1gina Del Producto"
+            ],
+            "Last Updated:": [
+                "\u00daltima Actualizaci\u00f3n:"
+            ],
+            "Mark as Read": [
+                "Marcar como Le\u00eddo"
+            ],
+            "Mark as Unread": [
+                "Marcar como no le\u00eddo"
+            ],
+            "No question found.": [
+                "No hay duda de encontrar."
+            ],
+            "on": [
+                "en"
+            ],
+            "Product": [
+                "Producto",
+                "Productos"
+            ],
+            "Product Questions & Answers": [
+                "Producto De Preguntas Y Respuestas"
+            ],
+            "Question": [
+                "Pregunta"
+            ],
+            "Question Details": [
+                "Cuesti\u00f3n De Detalles"
+            ],
+            "Question updated successfully.": [
+                "Pregunta actualizado correctamente."
+            ],
+            "Read": [
+                "Leer"
+            ],
+            "Save": [
+                "Guardar"
+            ],
+            "Saving..": [
+                "Ahorro.."
+            ],
+            "Saving...": [
+                "Ahorro de..."
+            ],
+            "Show In Product Page": [
+                "Mostrar En La P\u00e1gina De Producto"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Unanswered": [
+                "Sin respuesta"
+            ],
+            "Unread": [
+                "No le\u00eddos"
+            ],
+            "Updated at": [
+                "Actualizado en"
+            ],
+            "Vendor": [
+                "Proveedor"
+            ],
+            "Visible": [
+                "Visible"
+            ]
+        }
+    }
+}

@@ -1,0 +1,120 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/analytics-report-taxes.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "%d taxes": [
+                "%d impuestos"
+            ],
+            "Advanced filters": [
+                "Filtros avanzados"
+            ],
+            "All taxes": [
+                "Todos los impuestos"
+            ],
+            "Check at least two items below to compare": [
+                "Comprobar al menos dos de los siguientes elementos para comparar"
+            ],
+            "Check at least two tax codes below to compare": [
+                "Comprobar al menos dos c\u00f3digos de impuestos a continuaci\u00f3n para comparar"
+            ],
+            "Compare": [
+                "Comparar"
+            ],
+            "Compare Tax Codes": [
+                "Comparar Los C\u00f3digos De Impuestos"
+            ],
+            "Comparison": [
+                "Comparaci\u00f3n"
+            ],
+            "Download": [
+                "Descargar",
+                "Descargas"
+            ],
+            "No data for the current search": [
+                "No hay datos para la b\u00fasqueda actual"
+            ],
+            "No data for the selected date range": [
+                "No hay datos para el rango de fecha seleccionado"
+            ],
+            "order": [
+                "el fin de",
+                "los pedidos"
+            ],
+            "Order tax": [
+                "Orden de impuestos"
+            ],
+            "order tax": [
+                "orden de impuestos"
+            ],
+            "Orders": [
+                "Los pedidos"
+            ],
+            "Previous period:": [
+                "Per\u00edodo anterior:"
+            ],
+            "Previous year:": [
+                "A\u00f1o anterior:"
+            ],
+            "Rate": [
+                "La tasa de"
+            ],
+            "Reload": [
+                "Recarga"
+            ],
+            "Search by item name": [
+                "B\u00fasqueda por nombre de elemento"
+            ],
+            "Search for tax codes to compare": [
+                "B\u00fasqueda de c\u00f3digos de impuestos para comparar"
+            ],
+            "Select All": [
+                "Seleccione Todos Los"
+            ],
+            "Shipping tax": [
+                "Impuesto de env\u00edo"
+            ],
+            "shipping tax": [
+                "impuesto de env\u00edo"
+            ],
+            "Show": [
+                "Mostrar"
+            ],
+            "TAX": [
+                "De IMPUESTOS"
+            ],
+            "Tax code": [
+                "C\u00f3digo tributario"
+            ],
+            "tax code": [
+                "c\u00f3digo tributario",
+                "c\u00f3digos de impuestos"
+            ],
+            "Taxes": [
+                "Impuestos"
+            ],
+            "There was a problem exporting your %s Report. Please try again.": [
+                "Hubo un problema en la exportaci\u00f3n de sus %s Informe. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "There was an error getting your stats. Please try again.": [
+                "Hubo un error al obtener tus estad\u00edsticas. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "Total tax": [
+                "Total de impuestos"
+            ],
+            "total tax": [
+                "total de impuestos"
+            ],
+            "Your %s Report will be emailed to you.": [
+                "Su %s Informe ser\u00e1 enviado por correo electr\u00f3nico."
+            ]
+        }
+    }
+}

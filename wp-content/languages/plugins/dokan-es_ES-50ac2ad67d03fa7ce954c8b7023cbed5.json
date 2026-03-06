@@ -1,0 +1,171 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/vue-pro-frontend-shipping.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "A minimum amount": [
+                "Una cantidad m\u00ednima"
+            ],
+            "A minimum amount AND coupon": [
+                "Una cantidad m\u00ednima Y el cup\u00f3n"
+            ],
+            "A minimum amount OR coupon": [
+                "Una cantidad m\u00ednima O cup\u00f3n"
+            ],
+            "A valid free shipping coupon": [
+                "V\u00e1lido cup\u00f3n de env\u00edo gratis"
+            ],
+            "Add Shipping Method": [
+                "Agregar M\u00e9todo De Env\u00edo"
+            ],
+            "Add your shipping method for appropiate zone": [
+                "Agregar el m\u00e9todo de env\u00edo para la zona adecuada"
+            ],
+            "Apply minimum order rule before coupon discount": [
+                "Aplicar pedido m\u00ednimo regla antes de cup\u00f3n de descuento"
+            ],
+            "Back to Zone List": [
+                "Volver a la Lista de Zona"
+            ],
+            "Calculation type": [
+                "Tipo de c\u00e1lculo"
+            ],
+            "Choose the shipping method you wish to add. Only shipping methods which support zones are listed.": [
+                "Elija el m\u00e9todo de env\u00edo que usted desee agregar. S\u00f3lo los m\u00e9todos de env\u00edo que apoyan zonas aparecen."
+            ],
+            "Cost": [
+                "Costo"
+            ],
+            "Delete": [
+                "Eliminar"
+            ],
+            "Description": [
+                "Descripci\u00f3n"
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Edit Shipping Method": [
+                "Editar M\u00e9todo De Env\u00edo"
+            ],
+            "Enter method title": [
+                "Introduzca el m\u00e9todo de t\u00edtulo"
+            ],
+            "Free Shipping Requires": [
+                "Env\u00edo Gratis Requiere"
+            ],
+            "Lets you charge a rate for shipping": [
+                "Permite el cobro de una tasa para el env\u00edo"
+            ],
+            "Limit your specific ZIP/postcodes": [
+                "L\u00edmite de su espec\u00edfica ZIP/c\u00f3digo postal"
+            ],
+            "Limit ZIP/postcodes": [
+                "L\u00edmite ZIP/c\u00f3digo postal"
+            ],
+            "Method Title": [
+                "M\u00e9todo De T\u00edtulo"
+            ],
+            "Minimum order amount for free shipping": [
+                "El valor m\u00ednimo de compra para el env\u00edo libre"
+            ],
+            "No method found": [
+                "No hay m\u00e9todo que se encuentra"
+            ],
+            "No Requirement": [
+                "Ning\u00fan Requisito"
+            ],
+            "No shipping class cost": [
+                "No env\u00edo el costo de las clases"
+            ],
+            "No shipping zone found for configuration. Please contact the admin to manage your store's shipping": [
+                "No hay zona de env\u00edo encontrado para la configuraci\u00f3n. Por favor, p\u00f3ngase en contacto con el administrador para gestionar el env\u00edo de tu tienda"
+            ],
+            "None": [
+                "Ninguno"
+            ],
+            "Per class: Charge shipping for each shipping class individually": [
+                "Por clase: Cargo de env\u00edo para cada env\u00edo clase de forma individual"
+            ],
+            "Per order: Charge shipping for the most expensive shipping class": [
+                "Por orden: la Carga de env\u00edo para la mayor\u00eda de los caros gastos de env\u00edo clase"
+            ],
+            "Postcodes need to be comma separated": [
+                "C\u00f3digos postales deben ser separados por comas"
+            ],
+            "Processing Time": [
+                "El Tiempo De Procesamiento"
+            ],
+            "Refund Policy": [
+                "Pol\u00edtica De Reembolso"
+            ],
+            "Region(s)": [
+                "Regi\u00f3n(s)"
+            ],
+            "Save Changes": [
+                "Guardar Los Cambios"
+            ],
+            "Save Settings": [
+                "Guardar La Configuraci\u00f3n"
+            ],
+            "Select a Method": [
+                "Seleccione un M\u00e9todo de"
+            ],
+            "Select Country": [
+                "Seleccione El Pa\u00eds"
+            ],
+            "Select States": [
+                "Seleccione Los Estados"
+            ],
+            "Set your postcode": [
+                "Establece tu c\u00f3digo postal"
+            ],
+            "Shipping Class Cost": [
+                "Env\u00edo Clase De Coste"
+            ],
+            "shipping class cost": [
+                "env\u00edo clase de coste"
+            ],
+            "Shipping Method": [
+                "M\u00e9todo De Env\u00edo"
+            ],
+            "Shipping Policy": [
+                "Pol\u00edtica De Env\u00edo"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Tax Status": [
+                "Fiscal De Estado De La"
+            ],
+            "Taxable": [
+                "Imponible"
+            ],
+            "These costs can optionally be added based on the product shipping class": [
+                "Estos costos pueden ser opcionalmente a\u00f1adido basado en el env\u00edo del producto de clase"
+            ],
+            "Title": [
+                "T\u00edtulo"
+            ],
+            "Write your terms, conditions and instructions about refund": [
+                "Escribir sus t\u00e9rminos, condiciones e instrucciones acerca de reembolso"
+            ],
+            "Write your terms, conditions and instructions about shipping": [
+                "Escribir sus t\u00e9rminos, condiciones e instrucciones sobre el env\u00edo de"
+            ],
+            "Zone Location": [
+                "Ubicaci\u00f3n De La Zona"
+            ],
+            "Zone Name": [
+                "Nombre De La Zona"
+            ]
+        }
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/store-reviews/assets/js/admin.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "All <span class='count'>(%s)</span>": [
+                "Todos <span class=\u201ccount\u201d>(%s)</span>"
+            ],
+            "Content": [
+                "Contenido"
+            ],
+            "Customer": [
+                "Cliente"
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Edit Review": [
+                "Editar Comentario"
+            ],
+            "Filter by vendor": [
+                "Filtro por proveedor"
+            ],
+            "Move in Trash": [
+                "Mover en la Basura"
+            ],
+            "Need Any Help ?": [
+                "Necesita Alguna Ayuda ?"
+            ],
+            "No data found": [
+                "No se han encontrado datos"
+            ],
+            "No reviews found.": [
+                "No se encontraron opini\u00f3n."
+            ],
+            "Permanent Delete": [
+                "Eliminar Permanentemente"
+            ],
+            "Rating": [
+                "Clasificaci\u00f3n"
+            ],
+            "Restore": [
+                "Restaurar"
+            ],
+            "Store reviews": [
+                "Tienda opiniones"
+            ],
+            "Title": [
+                "T\u00edtulo"
+            ],
+            "Trash": [
+                "La basura"
+            ],
+            "Update Review": [
+                "Actualizaci\u00f3n De La Revisi\u00f3n"
+            ],
+            "Vendor": [
+                "Proveedor"
+            ]
+        }
+    }
+}

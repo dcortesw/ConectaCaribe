@@ -1,0 +1,69 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/wholesale/assets/js/admin.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "(no name)": [
+                "(sin nombre)"
+            ],
+            "Active": [
+                "Activo"
+            ],
+            "All <span class='count'>(%s)</span>": [
+                "Todos <span class=\u201ccount\u201d>(%s)</span>"
+            ],
+            "Deactive": [
+                "Desactivo"
+            ],
+            "E-mail": [
+                "E-mail"
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Name": [
+                "Nombre"
+            ],
+            "Orders": [
+                "Los pedidos"
+            ],
+            "Registered": [
+                "Registrado"
+            ],
+            "Remove": [
+                "Quitar"
+            ],
+            "Roles": [
+                "Funciones"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Success!": [
+                "El \u00e9xito!"
+            ],
+            "Successfully removed from wholesale customer lists": [
+                "Eliminado con \u00e9xito a partir de listas de clientes mayoristas"
+            ],
+            "The customer has been disabled for wholesale.": [
+                "El cliente ha sido deshabilitado para mayoristas."
+            ],
+            "Username": [
+                "Nombre de usuario"
+            ],
+            "Wholesale capability activate": [
+                "Mayorista capacidad de activar"
+            ],
+            "Wholesale Customers": [
+                "Los Clientes Mayoristas"
+            ]
+        }
+    }
+}

@@ -1,0 +1,129 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/vendor-verification/assets/js/dokan-vendor-verification.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "(Required)": [
+                "(Requerido)"
+            ],
+            "Address:": [
+                "Direcci\u00f3n:"
+            ],
+            "Are you sure that you want to cancel the verification request?": [
+                "Est\u00e1 seguro de que desea cancelar la solicitud de verificaci\u00f3n?"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Cancel Verification Request": [
+                "Cancelar La Solicitud De Verificaci\u00f3n De"
+            ],
+            "Connect": [
+                "Conecte"
+            ],
+            "Disconnect": [
+                "Desconecte"
+            ],
+            "Enter OTP:": [
+                "Introduzca la FISCAL\u00cdA:"
+            ],
+            "Files:": [
+                "Archivos:"
+            ],
+            "No Social App is configured by website Admin.": [
+                "No Aplicaci\u00f3n Social es configurado por el sitio web de Administraci\u00f3n."
+            ],
+            "Note:": [
+                "Nota:"
+            ],
+            "OTP": [
+                "La FISCAL\u00cdA"
+            ],
+            "OTP resent successfully": [
+                "La FISCAL\u00cdA se resienten con \u00e9xito"
+            ],
+            "OTP sent successfully": [
+                "La FISCAL\u00cdA ha enviado correctamente"
+            ],
+            "OTP verified successfully": [
+                "La FISCAL\u00cdA verific\u00f3 correctamente"
+            ],
+            "Phone": [
+                "Tel\u00e9fono"
+            ],
+            "Phone No:": [
+                "Tel\u00e9fono:"
+            ],
+            "Phone Verification": [
+                "La Verificaci\u00f3n Por Tel\u00e9fono"
+            ],
+            "Please enter a phone number": [
+                "Por favor, introduzca un n\u00famero de tel\u00e9fono"
+            ],
+            "Please enter OTP": [
+                "Por favor, introduzca la FISCAL\u00cdA"
+            ],
+            "Please upload at least one file.": [
+                "Por favor, sube al menos un archivo."
+            ],
+            "Resend": [
+                "Enviar"
+            ],
+            "Resend in %s:%s": [
+                "Enviar en %s:%s"
+            ],
+            "Resubmit": [
+                "Enviar"
+            ],
+            "Send": [
+                "Enviar"
+            ],
+            "Social Profiles": [
+                "Perfiles Sociales"
+            ],
+            "Start Verification": [
+                "Inicio De Verificaci\u00f3n"
+            ],
+            "Submit": [
+                "Enviar"
+            ],
+            "This action cannot be undone.": [
+                "Esta acci\u00f3n no se puede deshacer."
+            ],
+            "Upload Files": [
+                "Subir Archivos"
+            ],
+            "Verification": [
+                "Verificaci\u00f3n"
+            ],
+            "Verification request cancelled successfully.": [
+                "Solicitud de verificaci\u00f3n cancelado con \u00e9xito."
+            ],
+            "Verification request submitted successfully.": [
+                "Verificaci\u00f3n de la solicitud presentada con \u00e9xito."
+            ],
+            "Verify": [
+                "Verificar"
+            ],
+            "When entering US phone numbers, exclude the plus sign from the phone number.": [
+                "Al introducir n\u00fameros de tel\u00e9fono de EE.UU., excluir el signo de un n\u00famero de tel\u00e9fono."
+            ],
+            "Yes, Cancel": [
+                "S\u00ed, Cancelar"
+            ],
+            "Your verification request is": [
+                "Su solicitud de verificaci\u00f3n es"
+            ],
+            "Your Verified Phone number is :": [
+                "Su Verificado el n\u00famero de Tel\u00e9fono es :"
+            ]
+        }
+    }
+}

@@ -1,0 +1,188 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/analytics-report-products.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "%d products": [
+                "%d productos"
+            ],
+            "%d variations": [
+                "%d variaciones"
+            ],
+            "(Deleted)": [
+                "(Suprimido)"
+            ],
+            "Advanced Filters": [
+                "Filtros Avanzados"
+            ],
+            "All products": [
+                "Todos los productos"
+            ],
+            "All variations": [
+                "Todas las variaciones"
+            ],
+            "categories\u0004+%d more": [
+                "+%d m\u00e1s"
+            ],
+            "Category": [
+                "Categor\u00eda",
+                "Categor\u00edas"
+            ],
+            "Check at least two items below to compare": [
+                "Comprobar al menos dos de los siguientes elementos para comparar"
+            ],
+            "Check at least two products below to compare": [
+                "Comprobar al menos dos productos a continuaci\u00f3n para comparar"
+            ],
+            "Check at least two variations below to compare": [
+                "Comprobar al menos dos variaciones de abajo para comparar"
+            ],
+            "Compare": [
+                "Comparar"
+            ],
+            "Compare Products": [
+                "Comparar Productos"
+            ],
+            "Compare Variations": [
+                "Comparar Las Variaciones"
+            ],
+            "Comparison": [
+                "Comparaci\u00f3n"
+            ],
+            "Download": [
+                "Descargar",
+                "Descargas"
+            ],
+            "Indication of a low quantity\u0004Low": [
+                "Baja"
+            ],
+            "Item sold": [
+                "Art\u00edculo vendido",
+                "Los art\u00edculos vendidos"
+            ],
+            "item sold": [
+                "art\u00edculo vendido",
+                "los art\u00edculos vendidos"
+            ],
+            "Items sold": [
+                "Los art\u00edculos vendidos"
+            ],
+            "N/A": [
+                "N/A"
+            ],
+            "Net sales": [
+                "Ventas netas"
+            ],
+            "net sales": [
+                "ventas netas"
+            ],
+            "No data for the current search": [
+                "No hay datos para la b\u00fasqueda actual"
+            ],
+            "No data for the selected date range": [
+                "No hay datos para el rango de fecha seleccionado"
+            ],
+            "Order": [
+                "El fin de",
+                "Los pedidos"
+            ],
+            "Orders": [
+                "Los pedidos"
+            ],
+            "orders": [
+                "los pedidos",
+                "los pedidos"
+            ],
+            "Previous period:": [
+                "Per\u00edodo anterior:"
+            ],
+            "Previous year:": [
+                "A\u00f1o anterior:"
+            ],
+            "Product": [
+                "Producto",
+                "Productos"
+            ],
+            "Product / Variation title": [
+                "Producto / Variaci\u00f3n t\u00edtulo"
+            ],
+            "Product title": [
+                "T\u00edtulo del producto"
+            ],
+            "Products": [
+                "Productos"
+            ],
+            "Reload": [
+                "Recarga"
+            ],
+            "Search by item name": [
+                "B\u00fasqueda por nombre de elemento"
+            ],
+            "Search by product name or SKU": [
+                "B\u00fasqueda por nombre de producto o SKU"
+            ],
+            "Search by variation name or SKU": [
+                "La b\u00fasqueda por la variaci\u00f3n de nombre o SKU"
+            ],
+            "Search for products to compare": [
+                "B\u00fasqueda de productos para comparar"
+            ],
+            "Search for variations to compare": [
+                "B\u00fasqueda de variaciones para comparar"
+            ],
+            "Select All": [
+                "Seleccione Todos Los"
+            ],
+            "Show": [
+                "Mostrar"
+            ],
+            "Single product": [
+                "Solo producto"
+            ],
+            "Single variation": [
+                "Una \u00fanica variaci\u00f3n"
+            ],
+            "SKU": [
+                "SKU"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Stock": [
+                "Stock"
+            ],
+            "TAX": [
+                "De IMPUESTOS"
+            ],
+            "There was a problem exporting your %s Report. Please try again.": [
+                "Hubo un problema en la exportaci\u00f3n de sus %s Informe. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "There was an error getting your stats. Please try again.": [
+                "Hubo un error al obtener tus estad\u00edsticas. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "Type to search for a product": [
+                "Tipo de b\u00fasqueda de un producto"
+            ],
+            "Type to search for a variation": [
+                "Tipo de b\u00fasqueda de una variaci\u00f3n"
+            ],
+            "variation sold": [
+                "la variaci\u00f3n se vende",
+                "las variaciones que se venden"
+            ],
+            "Variations": [
+                "Variaciones"
+            ],
+            "Your %s Report will be emailed to you.": [
+                "Su %s Informe ser\u00e1 enviado por correo electr\u00f3nico."
+            ]
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/subscription/assets/js/product-commission.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Admin Commission": [
+                "De Administraci\u00f3n De La Comisi\u00f3n"
+            ],
+            "Admin Commission type": [
+                "Admin el tipo de Comisi\u00f3n"
+            ],
+            "Set the commission type admin will get under this subscription": [
+                "Establecer el tipo de comisi\u00f3n de administraci\u00f3n obtendr\u00e1 bajo esta suscripci\u00f3n"
+            ],
+            "When the value is 0, no commissions will be deducted from this vendor.": [
+                "Cuando el valor es 0, no hay comisiones ser\u00e1n deducidos de este fabricante."
+            ]
+        }
+    }
+}

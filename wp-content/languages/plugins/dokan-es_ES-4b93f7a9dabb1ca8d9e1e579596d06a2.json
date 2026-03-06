@@ -1,0 +1,78 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/dokan-pro-announcement.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "%d selected": [
+                "%d seleccionado"
+            ],
+            "All": [
+                "Todos"
+            ],
+            "Announcement": [
+                "Anuncio"
+            ],
+            "Announcement removed successfully.": [
+                "Anuncio eliminado con \u00e9xito."
+            ],
+            "Announcement status updated successfully.": [
+                "Anuncio de la actualizaci\u00f3n de estado con \u00e9xito."
+            ],
+            "Are you sure you want to delete the selected announcement(s)?": [
+                "Est\u00e1 usted seguro de que quiere eliminar el anuncio(s)?"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Delete": [
+                "Eliminar"
+            ],
+            "Delete Announcement": [
+                "Borrar El Anuncio"
+            ],
+            "Failed to update status": [
+                "Error al actualizar el estado de"
+            ],
+            "Mark as Read": [
+                "Marcar como Le\u00eddo"
+            ],
+            "Mark as Unread": [
+                "Marcar como no le\u00eddo"
+            ],
+            "No announcement found": [
+                "No hay ning\u00fan anuncio encontrado"
+            ],
+            "No announcement selected": [
+                "No hay ning\u00fan anuncio seleccionado"
+            ],
+            "pages": [
+                "p\u00e1ginas"
+            ],
+            "Read": [
+                "Leer"
+            ],
+            "Reset": [
+                "Reset"
+            ],
+            "Search Announcement": [
+                "Anuncio De B\u00fasqueda"
+            ],
+            "Select All": [
+                "Seleccione Todos Los"
+            ],
+            "This action will remove all associated content and cannot be undone.": [
+                "Esta acci\u00f3n eliminar\u00e1 todos los asociados de contenido y no se puede deshacer."
+            ],
+            "Unread": [
+                "No le\u00eddos"
+            ]
+        }
+    }
+}

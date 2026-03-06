@@ -1,0 +1,1322 @@
+# Translation of Plugins - Import and export users and customers - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - Import and export users and customers - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-11-23 13:49:39+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - Import and export users and customers - Stable (latest release)\n"
+
+#: classes/frontend.php:124
+msgid "Include a list of emails where notification will be sent, use commas to separate addresses"
+msgstr "Incluye una lista de correos electrónicos a los que se enviará el aviso. Usa comas para separar las direcciones"
+
+#: classes/frontend.php:125
+msgid "If list is empty, the admin email will be used"
+msgstr "Si la lista está vacía, se usará el correo electrónico del administrador"
+
+#: classes/helper.php:446
+msgid "Results"
+msgstr "Resultados"
+
+#: classes/helper.php:450
+msgid "Users processed"
+msgstr "Usuarios procesados"
+
+#: classes/helper.php:454
+msgid "Users created"
+msgstr "Usuarios creados"
+
+#: classes/helper.php:458
+msgid "Users updated"
+msgstr "Usuarios actualizados"
+
+#: classes/helper.php:466
+msgid "Errors, warnings and notices found"
+msgstr "Errores, advertencias y avisos encontrados"
+
+#: classes/frontend.php:240
+msgid "Attribute from"
+msgstr "Atributo «from»"
+
+#: classes/frontend.php:246
+msgid "Attribute to"
+msgstr "Atributo «to»"
+
+#: classes/frontend.php:252
+msgid "Attribute delimiter"
+msgstr "Delimitador del atributo"
+
+#: classes/frontend.php:253
+msgid "You can use delimiter attribute to set which delimiter is going to be used, allowed values are:"
+msgstr "Puedes usar el delimitador del atributo para establecer qué delimitador se va a usar. Los valores permitidos son:"
+
+#: addons/buddypress.php:148
+msgid "And the role assigned in this group:"
+msgstr "Y el perfil asignado en este grupo:"
+
+#: addons/buddypress.php:151
+msgid "But you will have to assign a role for each group:"
+msgstr "Pero tendrás que asignar un perfil para cada grupo:"
+
+#: classes/actions.php:72
+msgid "Actions"
+msgstr "Acciones"
+
+#: classes/actions.php:73
+msgid "You can do some actions while you are importing. You have to name the column as indicated below and follow the instructions:"
+msgstr "Puedes realizar algunas acciones mientras estás importando. Tienes que nombrar la columna como se indica a continuación y seguir las instrucciones:"
+
+#: addons/buddypress.php:98
+msgid "If you use more than one value, please use ## to separate each item"
+msgstr "Si usas más de un valor, por favor, usa ## para separar cada elemento"
+
+#: import-users-from-csv-with-meta.php:123
+msgid "<a href=\"%s\">Export</a>"
+msgstr "<a href=\"%s\">Exportar</a>"
+
+#: import-users-from-csv-with-meta.php:124
+msgid "<a href=\"%s\">Import</a>"
+msgstr "<a href=\"%s\">Importar</a>"
+
+#: classes/helper.php:477
+msgid "Process finished you can go <a href=\"%s\">here to see results</a> or you can do <a href=\"%s\">a new import</a>."
+msgstr "El proceso ha finalizado. Puedes ir <a href=\"%s\">aquí para ver los resultados</a> o puedes hacer <a href=\"%s\">una nueva importación</a>."
+
+#: classes/import.php:368
+msgid "Invalid email \"%s\""
+msgstr "Correo electrónico no válido «%s»"
+
+#: classes/import.php:373 classes/import.php:374
+msgid "Email not specified"
+msgstr "Correo electrónico no especificado"
+
+#: classes/import.php:381
+msgid "User with ID \"%s\" exists, we ignore it"
+msgstr "Ya existe el usuario con ID «%s». Vamos a ignorarlo"
+
+#: classes/import.php:398
+msgid "User with email \"%s\" exists, we ignore it"
+msgstr "Ya existe el usuario con el correo electrónico «%s». Vamos a ignorarlo"
+
+#: classes/import.php:418
+msgid "Problems with ID \"%s\" username is not the same in the CSV and in database"
+msgstr "Problemas con el ID «%s». El nombre de usuario no es el mismo en el CSV y en la base de datos"
+
+#: classes/import.php:439
+msgid "User with username \"%s\" exists, we ignore it"
+msgstr "Ya existe el usuario con nombre de usuario «%s». Vamos a ignorarlo"
+
+#: classes/helper.php:415
+msgid "Errors, warnings and notices"
+msgstr "Errores, advertencias y avisos"
+
+#: classes/helper.php:420 classes/helper.php:427
+msgid "Details"
+msgstr "Detalles"
+
+#: classes/helper.php:421 classes/helper.php:428
+msgid "Type"
+msgstr "Tipo"
+
+#: addons/woocommerce-custom-fields.php:35
+msgid "WooCommerce Custom Fields is activated"
+msgstr "WooCommerce Custom Fields está activado"
+
+#: addons/woocommerce-custom-fields.php:37
+msgid "You can import those fields, look at fields you can import using the column names shown below."
+msgstr "Puedes importar esos campos, mira qué campos puedes importar usando los nombres de columna mostrados a continuación."
+
+#: classes/cron.php:368
+msgid "Execute cron task now"
+msgstr "Ejecutar ahora la tarea cron"
+
+#: classes/cron.php:409
+msgid "Problems executing cron task: "
+msgstr "Problemas al ejecutar la tarea cron: "
+
+#: classes/cron.php:411
+msgid "Cron task successfully executed"
+msgstr "Tarea cron ejecutada correctamente"
+
+#: classes/import.php:412 classes/import.php:464
+msgid "Email has changed, new user created with username %s"
+msgstr "El correo electrónico ha cambiado. Nuevo usuario creado con el nombre de usuario %s"
+
+#: classes/homepage.php:182
+msgid "Update emails?"
+msgstr "¿Actualizar los correos electrónicos?"
+
+#: classes/homepage.php:185
+msgid "No, but create a new user with a prefix in the username"
+msgstr "No, pero crear un nuevo usuario con un prefijo en el nombre de usuario"
+
+#: classes/homepage.php:209
+msgid "Never update passwords?"
+msgstr "¿Nunca actualizar las contraseñas?"
+
+#: classes/homepage.php:212
+msgid "Update passwords as it is described in documentation"
+msgstr "Actualizar las contraseñas tal como se describe en la documentación"
+
+#: classes/homepage.php:212
+msgid "Never update passwords when updating a user"
+msgstr "Nunca actualizar las contraseñas al actualizar un usuario"
+
+#: classes/export.php:150
+msgid "Order fields alphabetically"
+msgstr "Ordenar los campos alfabéticamente"
+
+#: classes/doc.php:15
+msgid "Username: you can leave it empty and the username will be generated randomly"
+msgstr "Nombre de usuario: puedes dejarlo vacío y el nombre de usuario será generado aleatoriamente"
+
+#: addons/buddypress.php:134
+msgid "BuddyPress/BuddyBoss avatar"
+msgstr "Avatar de BuddyPress/BuddyBoss"
+
+#: addons/buddypress.php:121
+msgid "BuddyPress/BuddyBoss fields"
+msgstr "Campos de BuddyPress/BuddyBoss"
+
+#: classes/email-options.php:93
+msgid "Disable WP Editor:"
+msgstr "Desactivar el editor de WP:"
+
+#: classes/email-options.php:98
+msgid "Do you want to disable WP Editor?"
+msgstr "¿Quieres desactivar el editor de WP?"
+
+#: classes/email-options.php:102
+msgid "If you want to use email with custom HTML and CSS tags, disable WP Editor"
+msgstr "Si quieres usar el correo electrónico con etiquetas HTML y CSS personalizadas, desactiva el editor de WP"
+
+#: classes/email-options.php:140
+msgid "Send test email"
+msgstr "Enviar un correo electrónico de prueba"
+
+#: classes/email-options.php:140
+msgid "This test email will be sent to the current user"
+msgstr "Este correo electrónico de prueba será enviado al usuario actual"
+
+#: classes/email-options.php:311
+msgid "Test email sent"
+msgstr "Enviado el correo electrónico de prueba"
+
+#: addons/paid-member-subscriptions.php:26
+msgid "Paid Member Subscriptions is activated"
+msgstr "Paid Member Subscriptions está activado"
+
+#: addons/paid-member-subscriptions.php:27
+msgid "Plugin can create member subscriptions while this is importing. You will need to use those columns:"
+msgstr "El plugin puede crear suscripciones de miembros mientras esto se está importando. Tendrás que usar esas columnas:"
+
+#: addons/paid-member-subscriptions.php:32
+msgid "<strong>status <em>(optional)</em></strong>: if you do not fill it, active will be used"
+msgstr "<strong>status <em>(opcional)</em></strong>: si no lo rellenas, se usará el estado «Activo»"
+
+#: classes/cron.php:353
+msgid "Call cron process using REST-API"
+msgstr "Llamar al proceso cron usando la API REST"
+
+#: classes/cron.php:358
+msgid "GET endpoint to execute cron"
+msgstr "Variable GET para ejecutar el cron"
+
+#: classes/import.php:362
+msgid "You do not have permission to assign some of the next roles \"%s\""
+msgstr "No tienes permisos para asignar algunos de los siguientes perfiles «%s»"
+
+#: classes/export.php:142
+msgid "Convert timestamp data to date format"
+msgstr "Convertir los datos de marca de tiempo en formato de fecha"
+
+#: addons/advanced-custom-fields.php:32
+msgid "Group name"
+msgstr "Nombre del grupo"
+
+#: classes/frontend.php:67
+msgid "Attribute delete-only-specified-role"
+msgstr "Atributo «delete-only-specified-role»"
+
+#: classes/frontend.php:68
+msgid "will only delete (if the deletion is active) the users not present in the CSV with are editors"
+msgstr "solo eliminará (si la eliminación está activa) los usuarios que sean editores que no estén presentes en el CSV"
+
+#: classes/columns.php:53
+msgid "Reset fields"
+msgstr "Restablecer los campos"
+
+#: classes/columns.php:48
+msgid "Reset fields in profile?"
+msgstr "¿Restablecer los campos en el perfil?"
+
+#: classes/doc.php:119
+msgid "Hooks"
+msgstr "Ganchos"
+
+#: addons/groups.php:31
+msgid "The value of each cell will be the name of the group that you want to assign to this user"
+msgstr "El valor de cada celda será el nombre del grupo que deseas asignar a este usuario"
+
+#: classes/frontend.php:118
+msgid "Send notification to admin when the frontend importer is used?"
+msgstr "¿Enviar un aviso al administrador cuando se use el importador en la vista pública?"
+
+#: classes/frontend.php:381
+msgid "User with username: %s has executed an import using the shortcode in the frontend."
+msgstr "El usuario con el nombre de usuario: %s ha ejecutado una importación usando el shortcode en la vista pública."
+
+#: addons/mailpoet.php:20
+msgid "MailPoet is activated"
+msgstr "MailPoet está activado"
+
+#: addons/mailpoet.php:23
+msgid "Subscribe users to MailPoet lists"
+msgstr "Suscribir los usuarios a las listas de MailPoet"
+
+#: classes/homepage.php:64
+msgid "File"
+msgstr "Archivo"
+
+#: classes/frontend.php:93 classes/homepage.php:117
+msgid "Options"
+msgstr "Opciones"
+
+#: addons/woocommerce-subscriptions.php:325
+msgid "Import forced manual renewal."
+msgstr "Importación forzada de renovación manual."
+
+#: addons/woocommerce-subscriptions.php:275
+msgid "Could not create subscription: %s"
+msgstr "No se ha podido crear la suscripción: %s"
+
+#: addons/woocommerce-subscriptions.php:77
+msgid "WooCommerce Subscriptions is activated"
+msgstr "WooCommerce Subscriptions está activado"
+
+#: addons/woocommerce-subscriptions.php:802
+msgid "Missing tax code or ID from column: %s"
+msgstr "Falta el código o ID de impuestos de la columna: %s"
+
+#: addons/woocommerce-subscriptions.php:240
+msgid "The %s must occur after the start date."
+msgstr "%s debe ocurrir después de la fecha de inicio."
+
+#: addons/woocommerce-subscriptions.php:25
+msgid "WooCommerce Subscriptions import errors"
+msgstr "Errores de importación de WooCommerce Subscriptions"
+
+#: addons/woocommerce-subscriptions.php:24
+msgid "WooCommerce Subscriptions import warnings"
+msgstr "Advertencias de importación de WooCommerce Subscriptions"
+
+#: addons/woocommerce-subscriptions.php:80
+msgid "You can import subscriptions with their info"
+msgstr "Puedes importar suscripciones con su información"
+
+#: addons/woocommerce-subscriptions.php:236
+msgid "The %s date must occur after the trial end date."
+msgstr "%s debe ocurrir después de la fecha de finalización del periodo de prueba."
+
+#: addons/woocommerce-subscriptions.php:232
+msgid "The %s date must occur after the next payment date."
+msgstr "%s debe ocurrir después de la próxima fecha de pago."
+
+#: addons/woocommerce-subscriptions.php:555
+msgid "Could not find coupon with code \"%s\" in your store."
+msgstr "No se ha podido encontrar el cupón con el código «%s» en tu tienda."
+
+#: addons/woocommerce-subscriptions.php:376
+msgid "The following billing address fields have been left empty: %s. "
+msgstr "Los siguientes campos de dirección de facturación se han dejado vacíos: %s. "
+
+#: addons/woocommerce-subscriptions.php:372
+msgid "The following shipping address fields have been left empty: %s. "
+msgstr "Los siguientes campos de dirección de envío se han dejado vacíos: %s. "
+
+#: addons/woocommerce-subscriptions.php:82
+msgid "Download <a href=\"%s\">this sample file</a> to see how it works"
+msgstr "Descarga <a href=\"%s\">este archivo de muestra</a> para ver como funciona"
+
+#: addons/woocommerce-subscriptions.php:592
+msgid "No product or variation in your store matches the product ID #%s."
+msgstr "Ningún producto o variación en tu tienda coincide con el ID de producto #%s."
+
+#: addons/woocommerce-subscriptions.php:674
+msgid "Fee name is missing from your CSV. This subscription has not been imported."
+msgstr "Falta el nombre de la tarifa en tu CSV. Esta suscripción no ha sido importada."
+
+#: addons/woocommerce-subscriptions.php:251
+msgid "Importing a pending cancelled subscription requires an end date in the future."
+msgstr "La importación de una suscripción pendiente de cancelación necesita una fecha de finalización en el futuro."
+
+#: addons/woocommerce-subscriptions.php:212
+msgid "No subscription status was specified. The subscription will be created with the status \"pending\". "
+msgstr "No se ha especificado el estado de la suscripción. La suscripción se creará con el estado «pendiente». "
+
+#: addons/woocommerce-subscriptions.php:83
+msgid "This subscription importer is based in the official <a href=\"%s\">WooCommerce Subscription Importer Exporter</a>."
+msgstr "Este importador de suscripción se basa en el <a href=\"%S\">WooCommerce Subscription Importer Exporter</a> oficial."
+
+#: classes/wp-importer.php:12
+msgid "Import users or customers (CSV)"
+msgstr "Importar usuarios o clientes (CSV)"
+
+#: classes/email-options.php:49
+msgid "Password changed"
+msgstr "Se ha cambiado la contraseña"
+
+#: classes/email-options.php:29 classes/email-options.php:33
+msgid "User created or edited"
+msgstr "El usuario se ha creado o editado"
+
+#: classes/email-options.php:24
+msgid "WordPress automatic emails"
+msgstr "Correos electrónicos automáticos de WordPress"
+
+#: classes/email-options.php:197
+msgid "Mail template and options updated correctly"
+msgstr "La plantilla de correo y las opciones se han actualizado correctamente"
+
+#: classes/email-options.php:53
+msgid "Send automatic change password WordPress emails?"
+msgstr "¿Enviar correos electrónicos de cambio de contraseña de WordPress?"
+
+#: addons/woocommerce-membership-rightpress.php:20
+msgid "WooCommerce Membership by RightPress is activated"
+msgstr "WooCommerce Membership by RightPress está activado"
+
+#: addons/woocommerce-membership-rightpress.php:23
+msgid "In this case you will only have to use <strong>plan_id</strong> column in order to associate a user to their membership plan"
+msgstr "En este caso, solo tendrás que usar la columna <strong>plan_id</strong> para asociar un usuario a tu plan de membresía"
+
+#: addons/woocommerce-membership-rightpress.php:23
+#: addons/woocommerce-membership.php:24
+msgid "Add users to membership plans"
+msgstr "Añadir usuarios a un plan de membresía"
+
+#: addons/woocommerce-membership.php:23
+msgid "Import all membership information"
+msgstr "Importar toda la información de la membresía"
+
+#: classes/multisite.php:27
+msgid "Multisite is activated"
+msgstr "Multisitio está activado"
+
+#: classes/export.php:146
+msgid "accepted formats"
+msgstr "formatos aceptados"
+
+#: classes/helper.php:85
+msgid "Tab"
+msgstr "Pestaña"
+
+#: classes/helper.php:82
+msgid "Comma"
+msgstr "Coma"
+
+#: classes/frontend.php:61 classes/frontend.php:226
+msgid "Attribute role"
+msgstr "Atributo «role»"
+
+#. Plugin Name of the plugin
+#: import-users-from-csv-with-meta.php import-users-from-csv-with-meta.php:91
+msgid "Import and export users and customers"
+msgstr "Importar y exportar usuarios y clientes"
+
+#. Description of the plugin
+#: import-users-from-csv-with-meta.php
+msgid "Using this plugin you will be able to import and export users or customers choosing many options and interacting with lots of other plugins"
+msgstr "Con este plugin, podrás importar y exportar usuarios o clientes, eligiendo muchas opciones e interactuando con muchos otros plugins"
+
+#: classes/frontend.php:62
+msgid "You can use role as attribute to choose directly in the shortcode the role to use during the import. Remind that you must use the role slug, for example:"
+msgstr "Puedes utilizar el perfil como atributo para elegir directamente en el shortcode el perfil a utilizar durante la importación. Recuerda que debes usar el slug del perfil, por ejemplo:"
+
+#: classes/helper.php:84
+msgid "Semicolon"
+msgstr "Punto y coma"
+
+#: classes/helper.php:83
+msgid "Colon"
+msgstr "Dos puntos"
+
+#: classes/export.php:130
+msgid "Delimiter"
+msgstr "Delimitador"
+
+#: classes/export.php:123
+msgid "User created"
+msgstr "Usuario creado"
+
+#: classes/meta-keys.php:18
+msgid "Meta keys used in your database for users"
+msgstr "Claves meta usadas en tu base de datos para usuarios"
+
+#: classes/import.php:107
+msgid "Meta keys"
+msgstr "Claves meta"
+
+#: classes/frontend.php:525 classes/import.php:102
+#: import-users-from-csv-with-meta.php:114
+msgid "Export"
+msgstr "Exportar"
+
+#: classes/export.php:173
+msgid "Download"
+msgstr "Descargar"
+
+#: classes/export.php:171
+msgid "Download CSV file with users"
+msgstr "Descargar el archivo CSV con los usuarios"
+
+#: addons/wp-user-avatar.php:36
+msgid "avatar_url as the column title"
+msgstr "avatar_url como el título de la columna"
+
+#: addons/wp-user-avatar.php:32
+msgid "WP Users Avatar is activated"
+msgstr "WP Users Avatar está activado"
+
+#: addons/customer-area.php:27
+msgid "customer_area_groups as the column title"
+msgstr "customer_area_groups como el título de la columna"
+
+#: addons/customer-area.php:23
+msgid "WP Customer Area Managed Groups is activated"
+msgstr "WP Customer Area Managed Groups está activado"
+
+#: addons/customer-area.php:28
+msgid "The value of each cell will be the slug of the group"
+msgstr "El valor de cada celda será el slug del grupo"
+
+#: classes/import.php:225
+msgid "Error, path to file is not well written: %s"
+msgstr "Error, la ruta al archivo no está bien escrita: %s"
+
+#: classes/homepage.php:332
+msgid "If you like it"
+msgstr "Si te gusta"
+
+#: classes/homepage.php:332
+msgid "Please vote and support us"
+msgstr "Por favor, vota y apóyanos"
+
+#: addons/groups.php:24
+msgid "Groups is activated"
+msgstr "Groups está activado"
+
+#: addons/groups.php:28
+msgid "group_id as the column title"
+msgstr "group_id como el título de la columna"
+
+#: addons/groups.php:26
+msgid "You can import user and assign them to the users groups using the next format"
+msgstr "Puedes importar usuarios y asignarlos a los grupos de usuarios usando el siguiente formato"
+
+#: addons/groups.php:29
+msgid "The value of each cell will be the ID of the group that you want to assign to this user"
+msgstr "El valor de cada celda será el ID del grupo que quieres asignar a este usuario"
+
+#: classes/new_features.php:9
+msgid "New features"
+msgstr "Nuevas características"
+
+#: addons/woocommerce.php:116 classes/email-options.php:261
+msgid "Password reset link"
+msgstr "Enlace para restablecer la contraseña"
+
+#: classes/columns.php:228 classes/cron.php:25 classes/email-options.php:161
+#: classes/frontend.php:358 classes/frontend.php:396 classes/import.php:17
+#: classes/import.php:240
+msgid "Nonce check failed"
+msgstr "La comprobación del nonce ha fallado"
+
+#: classes/cron.php:372
+#: lib/action-scheduler/classes/ActionScheduler_AdminView.php:248
+#: lib/action-scheduler/classes/ActionScheduler_ListTable.php:102
+msgid "Log"
+msgstr "Registro"
+
+#: classes/frontend.php:132 classes/homepage.php:161
+msgid "Update users"
+msgstr "Actualizar usuarios"
+
+#: addons/wp-members.php:12 addons/wp-members.php:36
+msgid "WP Members compatibility"
+msgstr "Compatibilidad con WP Members"
+
+#: classes/cron.php:307 classes/frontend.php:164 classes/homepage.php:226
+msgid "Users not present in CSV file"
+msgstr "Usuarios no existentes en el archivo CSV"
+
+#: addons/new-user-approve.php:12
+msgid "New User Approve compatibility"
+msgstr "Compatibilidad con New User Approve"
+
+#: addons/allow-multiple-accounts.php:38
+msgid "Allow Multiple Accounts compatibility"
+msgstr "Compatibilidad con Allow Multiple Accounts"
+
+#: addons/allow-multiple-accounts.php:17
+msgid "Allow multiple accounts compatibility"
+msgstr "Compatibilidad con Allow multiple accounts"
+
+#: classes/cron.php:333 classes/frontend.php:188 classes/homepage.php:253
+msgid "Change role of users that are not present in the CSV?"
+msgstr "¿Cambiar el perfil de los usuarios que no esten presentes en el CSV?"
+
+#: classes/email-options.php:134 classes/email-templates.php:130
+msgid "Remove file"
+msgstr "Eliminar el archivo"
+
+#: classes/email-options.php:113
+msgid "Load subject, content and attachment from this email template"
+msgstr "Cargar asunto, contenido y adjuntos desde la plantilla de correo electrónico"
+
+#: classes/doc.php:24
+msgid "id (column id)"
+msgstr "ID (columna «id»)"
+
+#: classes/doc.php:44
+msgid "Roles (column role)"
+msgstr "Perfiles (columna «role»)"
+
+#: addons/wp-lms-course.php:22
+msgid "LifterLMS is activated"
+msgstr "LifterLMS está activado"
+
+#: addons/wp-lms-course.php:26
+msgid "lms_courses as the column title"
+msgstr "lms_courses como el título de la columna"
+
+#: addons/wp-lms-course.php:24
+msgid "You can import users and assign them to LMS Course using next format"
+msgstr "Puedes importar usuarios y asignarlos al curso LMS usando el siguiente formato"
+
+#: addons/wp-lms-course.php:28
+msgid "If you want to import multiple values, you can use a list using / to separate items"
+msgstr "Si quieres importar varios valores, puedes usar una lista usando «/» para separar los elementos"
+
+#: addons/wp-lms-course.php:27
+msgid "The value of each cell will be the NUMBER of the course to enroll (do not use slugs)"
+msgstr "El valor de cada celda será el NÚMERO del curso a inscribirse (no uses slugs)"
+
+#: classes/email-options.php:130 classes/email-templates.php:114
+#: classes/email-templates.php:126
+msgid "Attachment"
+msgstr "Adjunto"
+
+#: classes/email-options.php:133 classes/email-templates.php:129
+msgid "Upload file"
+msgstr "Subir archivo"
+
+#: classes/email-options.php:299
+msgid "Use this file"
+msgstr "Usar este archivo"
+
+#: classes/help.php:37
+msgid "and the team of"
+msgstr "y el equipo de"
+
+#: classes/email-options.php:298
+msgid "Choose or upload file"
+msgstr "Elegir o subir un archivo"
+
+#: classes/email-options.php:139
+msgid "Save email template and options"
+msgstr "Guardar la plantilla de correo electrónico y las opciones"
+
+#: classes/email-templates.php:36
+msgid "Not found"
+msgstr "No se ha encontrado"
+
+#: classes/email-templates.php:75
+msgid "You can use"
+msgstr "Puedes usar"
+
+#: classes/email-templates.php:26
+msgid "Parent Item:"
+msgstr "Elemento padre:"
+
+#: classes/email-templates.php:24
+msgid "Item Archives"
+msgstr "Archivos del elemento"
+
+#: classes/email-templates.php:38
+msgid "Featured Image"
+msgstr "Imagen destacada"
+
+#: classes/email-templates.php:25
+msgid "Item Attributes"
+msgstr "Atributos del elemento"
+
+#: classes/email-templates.php:39
+msgid "Set featured image"
+msgstr "Establecer la imagen destacada"
+
+#: classes/email-templates.php:30
+msgid "New email template"
+msgstr "Nueva plantilla de correo electrónico"
+
+#: classes/email-templates.php:37
+msgid "Not found in Trash"
+msgstr "No se ha encontrado en la papelera"
+
+#: classes/email-templates.php:27
+msgid "All email template"
+msgstr "Todas las plantillas de correo electrónico"
+
+#: classes/email-templates.php:31
+msgid "Edit email template"
+msgstr "Editar plantilla de correo electrónico"
+
+#: classes/email-templates.php:33
+msgid "View email template"
+msgstr "Ver plantilla de correo electrónico"
+
+#: classes/email-templates.php:34
+msgid "View email templates"
+msgstr "Ver plantillas de correo electrónico"
+
+#: classes/email-templates.php:40
+msgid "Remove featured image"
+msgstr "Eliminar la imagen destacada"
+
+#: classes/email-templates.php:41
+msgid "Use as featured image"
+msgstr "Usar como imagen destacada"
+
+#: classes/email-templates.php:32
+msgid "Update email template"
+msgstr "Actualizar plantilla de correo electrónico"
+
+#: classes/email-templates.php:35
+msgid "Search email template"
+msgstr "Buscar plantilla de correo electrónico"
+
+#: classes/email-templates.php:28 classes/email-templates.php:29
+msgid "Add new email template"
+msgstr "Añadir nueva plantilla de correo electrónico"
+
+#: classes/email-options.php:78
+msgid "Enable mail templates:"
+msgstr "Activar las plantillas de correo:"
+
+#: classes/email-templates.php:46
+msgid "Filter email template list"
+msgstr "Filtrar la lista de plantillas de correo electrónico"
+
+#: classes/email-templates.php:42
+msgid "Insert into email template"
+msgstr "Insertar en la plantilla de correo electrónico"
+
+#: classes/email-templates.php:45
+msgid "Email template list navigation"
+msgstr "Navegación de la lista de plantillas de correo electrónico"
+
+#: classes/email-templates.php:43
+msgid "Uploaded to this email template"
+msgstr "Subido a esta plantilla de correo electrónico"
+
+#: classes/email-options.php:82
+msgid "Do you want to enable mail templates?"
+msgstr "¿Quieres activar las plantillas de correo?"
+
+#: classes/email-options.php:111
+msgid "Load custom email from email templates"
+msgstr "Cargar el correo electrónico personalizado desde las plantillas de correo electrónico"
+
+#: classes/email-templates.php:49
+msgid "Mail template (Import Users From CSV With Meta)"
+msgstr "Plantillas de correo (importar usuarios desde CSV con metadatos)"
+
+#: classes/email-templates.php:50
+msgid "Mail templates for Import Users From CSV With Meta"
+msgstr "Plantillas de correo electrónico para importar usuarios desde CSV con metadatos"
+
+#: classes/email-options.php:86
+msgid "If you activate it, a new option in the menu will be created to store and manage mail templates, instead of using only the next one."
+msgstr "Si lo activas, se creará una nueva opción en el menú que permite guardar y gestionar plantillas de correo electrónico, en lugar de usar solo la siguiente."
+
+#: classes/doc.php:52
+msgid "Notice: If the default new role is administrator in WordPress settings, role will not be set during a CSV file import with this plugin. Check it if all users are being imported as administrators and you have set another role in this plugin."
+msgstr "Aviso: Si el nuevo perfil por defecto en la configuración de WordPress es «administrador», el perfil no se establecerá durante la importación de un archivo CSV con este plugin. Comprueba si todos los usuarios se están importando como administradores y si has establecido otro perfil en este plugin."
+
+#: classes/csv-uploaded.php:34
+msgid "uploaded on"
+msgstr "subido el"
+
+#: classes/import.php:796
+msgid "Importing users"
+msgstr "Importación de usuarios"
+
+#: classes/import.php:561
+msgid "Invalid roles"
+msgstr "Perfiles no válidos"
+
+#: classes/import.php:559
+msgid "Invalid role"
+msgstr "Perfil no válido"
+
+#: addons/indeed-ultimate-membership-pro.php:27
+msgid "Indeed Ultimate Membership Pro is activated"
+msgstr "Indeed Ultimate Membership Pro está activado"
+
+#: addons/indeed-ultimate-membership-pro.php:29
+msgid "You can use the columns in the CSV in order to import data from Indeed Ultimate Membership Pro."
+msgstr "Puedes usar las columnas del CSV para importar los datos desde Indeed Ultimate Membership Pro."
+
+#: classes/import.php:101 import-users-from-csv-with-meta.php:111
+msgid "Import"
+msgstr "Importar"
+
+#: classes/donate.php:12 classes/help.php:13
+msgid "and all the team of"
+msgstr "y todo el equipo de"
+
+#: classes/homepage.php:320
+msgid "Become a patron"
+msgstr "Conviértete en un patrocinador"
+
+#: classes/donate.php:23 classes/help.php:24
+msgid "Or if you prefer, you can also help us becoming a Patreon:"
+msgstr "O si lo prefieres, puedes también ayudarnos convirtiéndote en un Patreon:"
+
+#: classes/frontend.php:453
+msgid "Upload and process"
+msgstr "Subir y procesar"
+
+#: classes/frontend.php:209
+msgid "Save frontend import options"
+msgstr "Guardar opciones de importación desde el frontal"
+
+#: classes/frontend.php:56 classes/frontend.php:221
+msgid "Copy to clipboard"
+msgstr "Copiar al portapapeles"
+
+#: classes/frontend.php:446
+msgid "CSV file <span class=\"description\">(required)</span>"
+msgstr "Archivo CSV <span class=\"description\">(obligatorio)</span>"
+
+#: classes/frontend.php:53 classes/frontend.php:218
+msgid "Use this shortcode in any page or post"
+msgstr "Usa este shortcode en cualquier página o entrada"
+
+#: classes/import.php:103
+msgid "Frontend"
+msgstr "Vista pública"
+
+#: classes/frontend.php:85
+msgid "Disable role assignment in frontend import"
+msgstr "Desactivar la asignación de perfil en la importación desde la vista pública"
+
+#: addons/customer-area.php:29 addons/groups.php:32 addons/users-group.php:26
+#: addons/wp-users-group.php:26
+msgid "If you want to import multiple values, you can use a list using commas to separate items"
+msgstr "Si quieres importar múltiples valores, puedes usar una lista separando los elementos por comas"
+
+#: addons/users-group.php:25 addons/wp-users-group.php:25
+msgid "The value of each cell will be the name of the user group (do not use slugs)"
+msgstr "El valor de cada celda puede ser el nombre del grupo de usuarios (no usar slugs)"
+
+#: addons/users-group.php:24 addons/wp-users-group.php:24
+msgid "user_group as the column title"
+msgstr "user_group como el título de la columna"
+
+#: addons/users-group.php:20 addons/wp-users-group.php:20
+msgid "WP Users Group is activated"
+msgstr "WP Users Group está activado"
+
+#: classes/donate.php:13 classes/help.php:14
+msgid "We have been spending many hours to develop this plugin and answering questions in the forum to give you the best support. <br>If you like and use this plugin, you can <strong>buy us a cup of coffee</strong>."
+msgstr "Hemos invertido muchas horas para desarrollar este plugin y responder a las preguntas en el foro para dar el mejor soporte. <br>Si te gusta y usas este plugin, puedes <strong>invitarnos una taza de café</strong>."
+
+#: addons/pmpro.php:50 addons/pmpro_v3.php:54
+msgid "You can use the columns in the CSV in order to import data from Paid Membership Pro plugin."
+msgstr "Puedes usar las columnas en el CSV para importar los datos desde el plugin Paid Membership Pro."
+
+#: addons/pmpro.php:48
+msgid "Paid Membership Pro is activated"
+msgstr "Paid Membership Pro está activado"
+
+#: addons/woocommerce-membership.php:23
+msgid "Read more about columns and formats"
+msgstr "Leer más sobre las columnas y los formatos"
+
+#: addons/woocommerce-membership.php:20
+msgid "WooCommerce Memberships is activated"
+msgstr "WooCommerce Memberships está activado"
+
+#: classes/homepage.php:199
+msgid "Yes, update and override existing roles"
+msgstr "Sí, actualiza y sobrescribe los perfiles existentes"
+
+#: classes/doc.php:45
+msgid "Plugin can import roles from the CSV. This is how it works:"
+msgstr "El plugin puede importar los perfiles desde el CSV. Así es cómo funciona:"
+
+#: classes/frontend.php:74 classes/homepage.php:89
+msgid "Roles"
+msgstr "Perfiles"
+
+#: classes/doc.php:49
+msgid "Multiple roles can be imported creating <strong>a list of roles</strong> using commas to separate values."
+msgstr "Se pueden importar múltiples perfiles creando <strong>una lista de perfiles</strong> usando comas para separar los valores."
+
+#: classes/frontend.php:78 classes/homepage.php:96
+msgid "Default role"
+msgstr "Perfil por defecto"
+
+#: classes/columns.php:43
+msgid "Save option"
+msgstr "Guardar opción"
+
+#: classes/columns.php:37
+msgid "Show fields in profile?"
+msgstr "¿Mostrar campos en el perfil?"
+
+#: classes/columns.php:58
+msgid "Extra profile fields loadad in previous files"
+msgstr "Campos de perfil adicionales cargados en archivos anteriores"
+
+#: classes/columns.php:33 classes/import.php:106
+msgid "Extra profile fields"
+msgstr "Campos adicionales del perfil"
+
+#: classes/doc.php:61
+msgid "Lists"
+msgstr "Listas"
+
+#: classes/doc.php:62
+msgid "two colons, inside the cell in order to split the string in a list of items."
+msgstr "dos puntos, dentro de la celda para dividir la cadena en una lista de elementos."
+
+#: addons/buddypress.php:150
+msgid "You can do it with multiple groups at the same time using commas to separate different groups, in bp_group column, i.e.: <em>group_1, group_2, group_3</em>"
+msgstr "Puedes hacerlo con múltiples grupos a la misma vez usando comas para separar los diferentes grupos, en bp_group_column, p.e.:<em>grupo_1, grupo_2, grupo_3</em>"
+
+#. Author URI of the plugin
+#: import-users-from-csv-with-meta.php
+msgid "https://codection.com"
+msgstr "https://codection.com"
+
+#. Author of the plugin
+#: import-users-from-csv-with-meta.php
+msgid "codection"
+msgstr "codection"
+
+#. Plugin URI of the plugin
+#: import-users-from-csv-with-meta.php
+msgid "https://www.codection.com"
+msgstr "https://www.codection.com"
+
+#: classes/donate.php:11 classes/help.php:12
+msgid "buy me a coffee"
+msgstr "cómprame un café"
+
+#: classes/donate.php:8 classes/help.php:9
+msgid "Do you like it?"
+msgstr "¿Te gusta?"
+
+#: classes/helper.php:340 classes/helper.php:349 classes/helper.php:419
+#: classes/helper.php:426
+msgid "Row"
+msgstr "Fila"
+
+#: classes/doc.php:8 classes/import.php:109
+msgid "Documentation"
+msgstr "Documentación"
+
+#: classes/import.php:108
+msgid "Mail options"
+msgstr "Opciones de correo"
+
+#: classes/email-options.php:153
+msgid "Password"
+msgstr "Contraseña"
+
+#: classes/email-options.php:153 classes/options.php:11
+msgid "URL to login"
+msgstr "Dirección de acceso"
+
+#: classes/email-options.php:153 classes/options.php:11
+msgid "Welcome,"
+msgstr "Bienvenido,"
+
+#: classes/email-options.php:156 classes/options.php:10
+msgid "Welcome to"
+msgstr "Bienvenido a"
+
+#: addons/allow-multiple-accounts.php:26
+msgid "Allowed"
+msgstr "Permitido"
+
+#: addons/allow-multiple-accounts.php:28 addons/allow-multiple-accounts.php:47
+#: addons/new-user-approve.php:24 addons/wp-members.php:24
+#: addons/wp-members.php:48
+msgid "users"
+msgstr "usuarios"
+
+#: classes/frontend.php:140 classes/frontend.php:153 classes/homepage.php:172
+#: classes/homepage.php:185
+msgid "Yes"
+msgstr "Sí"
+
+#: classes/donate.php:12 classes/help.php:13 classes/help.php:37
+msgid "developers of this plugin."
+msgstr "desarrolladores de este plugin."
+
+#: classes/doc.php:124
+msgid "Example"
+msgstr "Ejemplo"
+
+#: classes/donate.php:17 classes/help.php:18
+msgid "PayPal – The safer, easier way to pay online."
+msgstr "Paypal - La manera más segura y fácil de pagar en línea."
+
+#: classes/cron.php:367
+msgid "Save schedule options"
+msgstr "Guardar opciones de programación"
+
+#: classes/cron.php:377
+msgid "Last actions of schedule task"
+msgstr "Últimas acciones de las tareas programadas"
+
+#: classes/cron.php:264
+msgid "Disable role assignment in cron import"
+msgstr "Desactivar la asignación de perfiles en la importación de cron"
+
+#: classes/cron.php:313 classes/frontend.php:169 classes/homepage.php:234
+msgid "Delete users that are not present in the CSV?"
+msgstr "¿Borrar usuarios que no están presentes en el CSV?"
+
+#: classes/cron.php:250
+msgid "Send mail also to users that are being updated?"
+msgstr "¿Enviar también un correo electrónico a los usuarios que están siendo actualizados?"
+
+#: classes/cron.php:229
+msgid "Period"
+msgstr "Período"
+
+#: classes/cron.php:223 classes/cron.php:285
+msgid "Insert complete path to the file"
+msgstr "Introduzca la ruta completa del fichero"
+
+#: classes/email-templates.php:78
+msgid "user password"
+msgstr "contraseña de usuario"
+
+#: classes/email-templates.php:77
+msgid "username to login"
+msgstr "nombre de usuario para acceder"
+
+#: classes/email-options.php:116
+msgid "Customize the email that can be sent when importing users"
+msgstr "Personaliza el correo electrónico que será enviado cuando importes los usuarios"
+
+#: classes/doc.php:112
+msgid "Free support (in WordPress forums):"
+msgstr "Soporte gratuito (en foros de WordPress):"
+
+#: addons/woocommerce.php:60
+msgid "You can use those labels if you want to set data adapted to the WooCommerce default user columns"
+msgstr "Puedes usar esas etiquetas si quieres establecer los datos adaptados a las columnas de usuario por defecto de WooCommerce"
+
+#: addons/woocommerce.php:59
+msgid "WooCommerce is activated"
+msgstr "WooCommerce está activado"
+
+#: classes/doc.php:96
+msgid "Using the WordPress format for this kind of data Y-m-d H:i:s."
+msgstr "Usando el formato de WordPress para este tipo de datos Y-m-d H:i:s."
+
+#: classes/doc.php:95
+msgid "User's Yahoo IM account."
+msgstr "Cuenta de usuario de mensajería instantánea de Yahoo."
+
+#: classes/doc.php:94
+msgid "User's AOL IM account."
+msgstr "Cuenta de usuario de AOL IM."
+
+#: classes/doc.php:90
+msgid "The user's first name."
+msgstr "El nombre del usuario."
+
+#: classes/doc.php:89
+msgid "The user's nickname, defaults to the user's username."
+msgstr "El alias del usuario, por defecto es el nombre de usuario."
+
+#: classes/doc.php:86
+msgid "A string that contains a URL-friendly name for the user. The default is the user's username."
+msgstr "Una cadena que contiene un nombre de URL amigable para el usuario. Por defecto es el nombre de usuario."
+
+#: classes/doc.php:84
+msgid "You can use those labels if you want to set data adapted to the WordPress default user columns (the ones who use the function"
+msgstr "Puedes usar esas etiquetas si quieres establecer datos adaptados a las columnas de usuario por defecto de WordPress (las que usan la función)"
+
+#: classes/doc.php:83
+msgid "WordPress default profile data"
+msgstr "Datos de perfil por defecto de WordPress"
+
+#: classes/doc.php:56
+msgid "Serialized data"
+msgstr "Datos serializados"
+
+#: classes/doc.php:34
+msgid "A string that contains user passwords. We have different options for this case:"
+msgstr "Una cadena que contiene las contraseñas de los usuarios. Tenemos diferentes opciones para este caso:"
+
+#: classes/doc.php:19
+msgid "(User profile will be adapted to the kind of data you have selected)"
+msgstr "(El perfil de usuario se adaptará al tipo de datos que has seleccionado)"
+
+#: classes/doc.php:12
+msgid "Columns position"
+msgstr "Posición de las columnas"
+
+#: classes/columns.php:68
+msgid "There is no columns loaded yet"
+msgstr "No se han cargado las columnas aún"
+
+#: addons/allow-multiple-accounts.php:28 addons/allow-multiple-accounts.php:47
+msgid "Allow Multiple Accounts"
+msgstr "Permitir múltiples cuentas"
+
+#: addons/allow-multiple-accounts.php:25
+msgid "Not allowed"
+msgstr "No permitido"
+
+#: addons/allow-multiple-accounts.php:22 addons/allow-multiple-accounts.php:44
+msgid "Repeated email in different users?"
+msgstr "¿Repetir el correo electrónico en usuarios diferentes?"
+
+#: addons/new-user-approve.php:24
+msgid "New User Approve"
+msgstr "Nueva aprobación de usuario"
+
+#: addons/new-user-approve.php:21
+msgid "Approve users when they are being imported"
+msgstr "Aprobación de usuarios cuando están siendo importados"
+
+#: addons/new-user-approve.php:20
+msgid "Do not approve users"
+msgstr "No aprobar usuarios"
+
+#: addons/wp-members.php:24 addons/wp-members.php:48
+msgid "WP Members"
+msgstr "Miembros WP"
+
+#: addons/wp-members.php:21 addons/wp-members.php:45
+msgid "Activate users when they are being imported"
+msgstr "Activar usuarios cuando hayan sido importados"
+
+#: addons/wp-members.php:20 addons/wp-members.php:44
+msgid "Do not activate users"
+msgstr "No activar usuarios"
+
+#: classes/homepage.php:127
+msgid "Delete the metadata"
+msgstr "Borrar los metadatos"
+
+#: classes/cron.php:271 classes/frontend.php:150 classes/homepage.php:196
+msgid "Update roles for existing users?"
+msgstr "¿Actualizar los perfiles de los usuarios existentes?"
+
+#: classes/cron.php:257 classes/export.php:98
+msgid "Role"
+msgstr "Perfil"
+
+#: classes/frontend.php:140 classes/frontend.php:153 classes/homepage.php:172
+#: classes/homepage.php:185 classes/homepage.php:199
+msgid "No"
+msgstr "No"
+
+#: classes/frontend.php:137 classes/homepage.php:169
+msgid "Update existing users?"
+msgstr "¿Actualizar los usuarios existentes?"
+
+#: classes/csv-uploaded.php:34
+#: lib/action-scheduler/classes/ActionScheduler_ListTable.php:92
+msgid "Delete"
+msgstr "Borrar"
+
+#: classes/csv-uploaded.php:24
+msgid "Delete all CSV files uploaded"
+msgstr "Borrar todos los ficheros CSV subidos"
+
+#: classes/email-options.php:266 classes/import.php:668
+msgid "Password has not been changed"
+msgstr "La contraseña no ha sido cambiada"
+
+#: classes/helper.php:336
+msgid "Inserting and updating data"
+msgstr "Insertando o actualizando datos"
+
+#: classes/import.php:264
+msgid "File must contain at least 2 columns: username and email"
+msgstr "El fichero debe contener al menos 2 columnas: nombre de usuario y correo electrónico"
+
+#: classes/import.php:798
+msgid "Ready to registers"
+msgstr "Listo para registrarse"
+
+#: classes/cron.php:94 classes/cron.php:116
+msgid "--Finished at"
+msgstr "--Terminados en"
+
+#: classes/cron.php:65 classes/frontend.php:364
+msgid "Settings updated correctly"
+msgstr "Ajustes actualizados correctamente"
+
+#: classes/doc.php:125
+msgid "file"
+msgstr "archivo"
+
+#: classes/email-options.php:153 classes/options.php:11
+msgid "Username"
+msgstr "Nombre de usuario"
+
+#: classes/donate.php:12 classes/help.php:13 classes/help.php:37
+msgid "Hi! we are"
+msgstr "¡Hola! Somos los"
+
+#: classes/cron.php:299
+msgid "Your file will be renamed after moved, so you will not lost any version of it. The way to rename will be append the time stamp using this date format: YmdHis."
+msgstr "Tu archivo será renombrado una vez se haya movido, por lo que no perderás ninguna versión del mismo. La forma de cambiar el nombre será añadir la marca de tiempo usando este formato de fecha: YmdHis."
+
+#: classes/cron.php:292
+msgid "Auto rename after move?"
+msgstr "¿Cambiar el nombre automáticamente después de mover?"
+
+#: classes/cron.php:278
+msgid "Move file after import?"
+msgstr "¿Mover el archivo después de la importación?"
+
+#: classes/doc.php:125
+msgid "to test"
+msgstr "para probar"
+
+#: classes/doc.php:113
+msgid "Premium support (with a quote):"
+msgstr "Soporte premium (con un presupuesto):"
+
+#: classes/doc.php:93
+msgid "User's Jabber account."
+msgstr "Cuenta de usuario de Jabber."
+
+#: classes/doc.php:92
+msgid "A string containing content about the user."
+msgstr "Una cadena que contiene contenido sobre el usuario."
+
+#: classes/doc.php:91
+msgid "The user's last name."
+msgstr "El apellido del usuario."
+
+#: classes/doc.php:88
+msgid "A string that will be shown on the site. Defaults to user's username. It is likely that you will want to change this, for both appearance and security through obscurity (that is if you don't use and delete the default admin user)."
+msgstr "Una cadena que se mostrará en el sitio. Por defecto es el nombre de usuario. Es probable que quieras cambiar esto, tanto para la apariencia como para la seguridad a través de la ocultación (es decir, si no usas y eliminas el usuario administrador por defecto)."
+
+#: classes/doc.php:87
+msgid "A string containing the user's URL for the user's web site."
+msgstr "Una cadena que contiene la URL del usuario para acceder a la web del usuario."
+
+#: classes/doc.php:57
+msgid "Plugin can now import serialized data. You have to use the serialized string directly in the CSV cell in order the plugin will be able to understand it as an serialized data instead as any other string."
+msgstr "El plugin ahora puede importar datos serializados. Tienes que usar una cadena serializada directamente en la celda de CSV para que el plugin sea capaz de entenderlo como datos serializados en vez de cadenas."
+
+#: classes/doc.php:25
+msgid "You can use a column called id in order to make inserts or updates of an user using the ID used by WordPress in the wp_users table. We have two different cases:"
+msgstr "Puedes usar una columna llamada «id» para hacer inserciones o actualizaciones de usuario usando el ID usado por WordPress en la tabla «wp_users». Tenemos dos casos diferentes:"
+
+#: classes/columns.php:59
+msgid "(if you load another CSV with different columns, the new ones will replace this list)"
+msgstr "(Si cargas otro CSV con columnas diferentes, las nuevas reemplazarán esta lista)"
+
+#: classes/csv-uploaded.php:73
+msgid "Files successfully deleted"
+msgstr "Archivo borrado correctamente"
+
+#: classes/csv-uploaded.php:54
+msgid "File successfully deleted"
+msgstr "Archivo borrado correctamente"
+
+#: classes/csv-uploaded.php:99
+msgid "There were problems deleting the file, please check file permissions"
+msgstr "Ha habido problemas al borrar este archivo, por favor, comprueba los permisos del archivo"
+
+#: classes/homepage.php:399
+msgid "Please enter a path to the file"
+msgstr "Por favor, introduce la ruta del archivo"
+
+#: classes/homepage.php:394
+msgid "Please choose a file"
+msgstr "Por favor, elige un archivo"
+
+#: classes/homepage.php:61 classes/homepage.php:294
+msgid "Start importing"
+msgstr "Comenzar la importación"
+
+#: addons/allow-multiple-accounts.php:28 addons/allow-multiple-accounts.php:47
+#: addons/new-user-approve.php:24 addons/wp-members.php:24
+#: addons/wp-members.php:48
+msgid "Only for"
+msgstr "Solo para"
+
+#: classes/homepage.php:127
+msgid "Leave the old value for this metadata"
+msgstr "Dejar los valores anteriores de estos metadatos"
+
+#: classes/homepage.php:124
+msgid "What should the plugin do with empty cells?"
+msgstr "¿Qué debería hacer el plugin con las celdas vacías?"
+
+#: classes/homepage.php:75 classes/homepage.php:79
+msgid "click here"
+msgstr "haz clic aquí"
+
+#: classes/homepage.php:71
+msgid "CSV file <span class=\"description\">(required)</span></label>"
+msgstr "Archivo CSV <span class=\"description\">(obligatorio)</span></label>"
+
+#: classes/homepage.php:53
+msgid "Please, read carefully how <strong>passwords are managed</strong> and also take note about capitalization, this plugin is <strong>case sensitive</strong>."
+msgstr "Por favor, lee cuidadosamente cómo <strong>son gestionadas las contraseñas</strong> y también presta atención a las mayúsculas, este plugin es <strong>sensible a las mayúsculas y minúsculas</strong>."
+
+#: classes/import.php:8
+msgid "You are not allowed to see this content."
+msgstr "No tiene permisos para ver este contenido."
+
+#: import-users-from-csv-with-meta.php:135
+msgid "Premium support"
+msgstr "Soporte premium"
+
+#: classes/email-options.php:153 classes/options.php:11
+msgid "Your data to login in this site is:"
+msgstr "Tus datos para acceder a este sitio son:"
+
+#: classes/cron.php:324 classes/frontend.php:180 classes/homepage.php:449
+#: classes/homepage.php:484
+msgid "Delete posts of deleted users without assigning to any user"
+msgstr "Eliminar las entradas de los usuarios eliminados sin asignarlas a ningún usuario"
+
+#: classes/email-templates.php:79
+msgid "user email"
+msgstr "correo electrónico del usuario"
+
+#: classes/doc.php:125
+msgid "Download this"
+msgstr "Descarga este"
+
+#: classes/email-options.php:118
+msgid "Mail subject:"
+msgstr "Asunto del correo:"
+
+#: classes/doc.php:16
+msgid "Email:"
+msgstr "Correo electrónico:"

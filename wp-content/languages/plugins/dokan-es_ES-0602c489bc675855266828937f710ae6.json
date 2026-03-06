@@ -1,0 +1,18 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/geolocation/assets/js/dokan-geo-product-categories.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Start typing to filter categories": [
+                "Comenzar a escribir para las categor\u00edas de filtro"
+            ]
+        }
+    }
+}

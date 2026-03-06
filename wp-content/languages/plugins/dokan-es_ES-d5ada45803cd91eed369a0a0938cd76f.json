@@ -1,0 +1,63 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/dokan-pro-withdraw.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "( based on your schedule )": [
+                "( basado en su horario )"
+            ],
+            "Change Schedule": [
+                "El Cambio De Horario"
+            ],
+            "Close": [
+                "Cerca de"
+            ],
+            "Earning will be released upon your request.": [
+                "Ganar ser\u00e1 publicado despu\u00e9s de su solicitud."
+            ],
+            "Edit schedule": [
+                "Modificar la programaci\u00f3n"
+            ],
+            "Edit Withdraw Schedule": [
+                "Editar Retirar Horario"
+            ],
+            "Maintain A Reserve Balance": [
+                "Mantener Un Saldo De La Reserva"
+            ],
+            "Next Payment": [
+                "El Pr\u00f3ximo Pago"
+            ],
+            "Only When Balance Is": [
+                "S\u00f3lo Cuando El Equilibrio Es"
+            ],
+            "or more": [
+                "o m\u00e1s"
+            ],
+            "Please update your withdraw schedule selection to get payment automatically.": [
+                "Por favor, actualice su retirar el calendario de selecci\u00f3n para obtener el pago autom\u00e1ticamente."
+            ],
+            "Preferred Payment Schedule": [
+                "Cronograma De Pago Preferida"
+            ],
+            "Schedule": [
+                "Horario"
+            ],
+            "Withdraw method": [
+                "El m\u00e9todo de retirar"
+            ],
+            "Withdraw schedule disabled successfully": [
+                "Retirar el horario de movilidad con \u00e9xito"
+            ],
+            "Withdraw schedule updated successfully": [
+                "Retirar calendario actualizado con \u00e9xito"
+            ]
+        }
+    }
+}

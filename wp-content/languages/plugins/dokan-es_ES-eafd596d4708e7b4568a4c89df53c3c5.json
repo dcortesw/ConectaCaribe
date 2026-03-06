@@ -1,0 +1,133 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/product-qa/assets/js/dokan-product-qa.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Answer": [
+                "Respuesta"
+            ],
+            "Answer deleted successfully": [
+                "Respuesta eliminada correctamente"
+            ],
+            "Answer submitted successfully": [
+                "Respuesta enviada con \u00e9xito"
+            ],
+            "Answer updated successfully": [
+                "Respuesta actualizada correctamente"
+            ],
+            "Answered": [
+                "Respondi\u00f3"
+            ],
+            "Answered by:": [
+                "Respondido por:"
+            ],
+            "Are you sure you want to delete this answer?": [
+                "Est\u00e1s seguro de que desea eliminar esta respuesta?"
+            ],
+            "Are you sure you want to delete this question?": [
+                "Est\u00e1s seguro de que desea eliminar esta pregunta?"
+            ],
+            "Back to List": [
+                "Volver a la Lista"
+            ],
+            "by": [
+                "por"
+            ],
+            "Created:": [
+                "Creado:"
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "Delete": [
+                "Eliminar"
+            ],
+            "Delete Answer": [
+                "Eliminar Responder"
+            ],
+            "Delete Question": [
+                "Elimine La Pregunta"
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Failed to delete answer": [
+                "Error al eliminar respuesta"
+            ],
+            "Failed to delete question": [
+                "Error al eliminar la pregunta"
+            ],
+            "Failed to saved answer": [
+                "No pudo guardado respuesta"
+            ],
+            "Failed to update answer": [
+                "Error al actualizar la respuesta"
+            ],
+            "Last Updated:": [
+                "\u00daltima Actualizaci\u00f3n:"
+            ],
+            "No options found": [
+                "No hay opciones"
+            ],
+            "on": [
+                "en"
+            ],
+            "Product": [
+                "Producto",
+                "Productos"
+            ],
+            "Product Questions & Answers": [
+                "Producto De Preguntas Y Respuestas"
+            ],
+            "Product:": [
+                "Producto:"
+            ],
+            "Question": [
+                "Pregunta"
+            ],
+            "Question deleted successfully": [
+                "Pregunta eliminado correctamente"
+            ],
+            "Question Details": [
+                "Cuesti\u00f3n De Detalles"
+            ],
+            "Question:": [
+                "Pregunta:"
+            ],
+            "Questioner:": [
+                "Interrogador:"
+            ],
+            "Save": [
+                "Guardar"
+            ],
+            "Search": [
+                "B\u00fasqueda"
+            ],
+            "Select Status": [
+                "Seleccione Estado"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "This question will be permanently deleted.": [
+                "Esta pregunta se eliminar\u00e1n de forma permanente."
+            ],
+            "Type at least 3 characters to search": [
+                "Escriba al menos 3 caracteres para buscar"
+            ],
+            "Unanswered": [
+                "Sin respuesta"
+            ],
+            "View": [
+                "Ver"
+            ]
+        }
+    }
+}

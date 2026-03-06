@@ -1,0 +1,90 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/dokan-pro-store-seo.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Facebook Description": [
+                "Facebook Descripci\u00f3n"
+            ],
+            "Facebook Description:": [
+                "Facebook Descripci\u00f3n:"
+            ],
+            "Facebook Image:": [
+                "Facebook Imagen:"
+            ],
+            "Facebook Title": [
+                "Facebook T\u00edtulo"
+            ],
+            "Facebook Title:": [
+                "Facebook T\u00edtulo:"
+            ],
+            "Failed to fetch store SEO data": [
+                "No pudo recuperar de la tienda SEO de datos"
+            ],
+            "Failed to save store SEO data": [
+                "Error al guardar la tienda de SEO de datos"
+            ],
+            "Insert some comma separated keywords for better ranking of your store page.": [
+                "Insertar algunos separados por comas palabras clave para un mejor posicionamiento de su p\u00e1gina de la tienda."
+            ],
+            "Meta Description": [
+                "Meta Descripci\u00f3n"
+            ],
+            "Meta Description:": [
+                "Meta Descripci\u00f3n:"
+            ],
+            "Meta Keywords": [
+                "Palabras Clave Meta"
+            ],
+            "Meta Keywords:": [
+                "Meta Keywords:"
+            ],
+            "Save Changes": [
+                "Guardar Los Cambios"
+            ],
+            "SEO Title": [
+                "T\u00edtulo SEO"
+            ],
+            "SEO Title is shown as the title of your store page.": [
+                "SEO T\u00edtulo se muestra como el t\u00edtulo de su p\u00e1gina de la tienda."
+            ],
+            "SEO Title:": [
+                "SEO Title:"
+            ],
+            "Store SEO": [
+                "Tienda de SEO"
+            ],
+            "Store SEO data saved successfully": [
+                "Tienda de SEO datos guardados correctamente"
+            ],
+            "The meta description is often shown as the black text under the title in a search result. For this to work it has to contain the keyword that was searched for and should be less than 156 chars.": [
+                "La meta descripci\u00f3n se muestra a menudo como el negro de texto bajo el t\u00edtulo, en un resultado de b\u00fasqueda. Para que esto funcione tiene que contener la palabra clave que se buscan y se debe ser menos de 156 caracteres."
+            ],
+            "Twitter Description": [
+                "Descripci\u00f3n De Twitter"
+            ],
+            "Twitter Description:": [
+                "Twitter Descripci\u00f3n:"
+            ],
+            "Twitter Image:": [
+                "Twitter Imagen:"
+            ],
+            "Twitter Title": [
+                "Twitter T\u00edtulo"
+            ],
+            "Twitter Title:": [
+                "Twitter:Title:"
+            ],
+            "Upload": [
+                "Subir"
+            ]
+        }
+    }
+}

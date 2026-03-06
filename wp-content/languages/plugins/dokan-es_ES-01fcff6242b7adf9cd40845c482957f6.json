@@ -1,0 +1,54 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/vendor-dashboard/reports/index.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Analytics": [
+                "Analytics"
+            ],
+            "Categories": [
+                "Categor\u00edas"
+            ],
+            "Coupons": [
+                "Cupones"
+            ],
+            "Customers": [
+                "Los clientes"
+            ],
+            "Downloads": [
+                "Descargas"
+            ],
+            "Mutable settings should be accessed via data store.": [
+                "Mutable configuraci\u00f3n se debe acceder a trav\u00e9s de los datos de la tienda."
+            ],
+            "Orders": [
+                "Los pedidos"
+            ],
+            "Products": [
+                "Productos"
+            ],
+            "Revenue": [
+                "Los ingresos"
+            ],
+            "Statement": [
+                "Declaraci\u00f3n de"
+            ],
+            "Stock": [
+                "Stock"
+            ],
+            "Taxes": [
+                "Impuestos"
+            ],
+            "Variations": [
+                "Variaciones"
+            ]
+        }
+    }
+}

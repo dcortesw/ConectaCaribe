@@ -1,0 +1,135 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/analytics-report-coupons.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "%d coupons": [
+                "%d cupones"
+            ],
+            "Advanced filters": [
+                "Filtros avanzados"
+            ],
+            "All coupons": [
+                "Todos los cupones"
+            ],
+            "Amount": [
+                "Cantidad"
+            ],
+            "Amount discounted": [
+                "Cantidad de descuento"
+            ],
+            "Check at least two coupon codes below to compare": [
+                "Comprobar al menos dos de los c\u00f3digos de cup\u00f3n de abajo para comparar"
+            ],
+            "Check at least two items below to compare": [
+                "Comprobar al menos dos de los siguientes elementos para comparar"
+            ],
+            "Compare": [
+                "Comparar"
+            ],
+            "Compare Coupon Codes": [
+                "Comparar Los C\u00f3digos De Cup\u00f3n"
+            ],
+            "Comparison": [
+                "Comparaci\u00f3n"
+            ],
+            "Coupon": [
+                "Cup\u00f3n",
+                "Cupones"
+            ],
+            "Coupon code": [
+                "C\u00f3digo de cup\u00f3n"
+            ],
+            "Coupons": [
+                "Cupones"
+            ],
+            "Created": [
+                "Creado"
+            ],
+            "Discounted orders": [
+                "Descuento en pedidos"
+            ],
+            "Download": [
+                "Descargar",
+                "Descargas"
+            ],
+            "Expires": [
+                "Caduca"
+            ],
+            "Fixed cart": [
+                "Fijo carro"
+            ],
+            "Fixed product": [
+                "Producto fijo"
+            ],
+            "N/A": [
+                "N/A"
+            ],
+            "No data for the current search": [
+                "No hay datos para la b\u00fasqueda actual"
+            ],
+            "No data for the selected date range": [
+                "No hay datos para el rango de fecha seleccionado"
+            ],
+            "Order": [
+                "El fin de",
+                "Los pedidos"
+            ],
+            "Orders": [
+                "Los pedidos"
+            ],
+            "Percentage": [
+                "Porcentaje"
+            ],
+            "Previous period:": [
+                "Per\u00edodo anterior:"
+            ],
+            "Previous year:": [
+                "A\u00f1o anterior:"
+            ],
+            "Reload": [
+                "Recarga"
+            ],
+            "Search by item name": [
+                "B\u00fasqueda por nombre de elemento"
+            ],
+            "Select All": [
+                "Seleccione Todos Los"
+            ],
+            "Show": [
+                "Mostrar"
+            ],
+            "Single Coupon": [
+                "Solo Cup\u00f3n"
+            ],
+            "Single coupon": [
+                "Solo cup\u00f3n"
+            ],
+            "TAX": [
+                "De IMPUESTOS"
+            ],
+            "There was a problem exporting your %s Report. Please try again.": [
+                "Hubo un problema en la exportaci\u00f3n de sus %s Informe. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "There was an error getting your stats. Please try again.": [
+                "Hubo un error al obtener tus estad\u00edsticas. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "Type": [
+                "Tipo de"
+            ],
+            "Type to search for a coupon": [
+                "Tipo de b\u00fasqueda de un cup\u00f3n"
+            ],
+            "Your %s Report will be emailed to you.": [
+                "Su %s Informe ser\u00e1 enviado por correo electr\u00f3nico."
+            ]
+        }
+    }
+}

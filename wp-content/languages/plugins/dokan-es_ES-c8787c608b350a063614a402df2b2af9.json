@@ -1,0 +1,60 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/delivery-time/assets/blocks/checkout-support/index.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Date & time is based on current site time.": [
+                "La fecha y la hora se basa en el actual sitio de tiempo."
+            ],
+            "Delivery": [
+                "Entrega"
+            ],
+            "Delivery Date": [
+                "Fecha De Entrega"
+            ],
+            "Delivery details": [
+                "Los detalles de la entrega"
+            ],
+            "Home delivery at your doorstep": [
+                "Casa de la entrega en la puerta de su casa"
+            ],
+            "Pickup": [
+                "Recogida"
+            ],
+            "Pickup products from your preferred store location": [
+                "De recogida de los productos de su preferencia de la ubicaci\u00f3n de la tienda"
+            ],
+            "Please make sure you have selected the Delivery date for %s.": [
+                "Por favor, aseg\u00farese de que ha seleccionado la fecha de Entrega para %s."
+            ],
+            "Please make sure you have selected the delivery time slot for %s.": [
+                "Por favor, aseg\u00farese de que ha seleccionado el tiempo de entrega de la ranura para %s."
+            ],
+            "Please make sure you have selected the store pickup location for %s.": [
+                "Por favor, aseg\u00farese de que ha seleccionado la tienda de recogida de la ubicaci\u00f3n de %s."
+            ],
+            "Please select your delivery time.": [
+                "Por favor seleccione su tiempo de entrega."
+            ],
+            "Select a delivery type.": [
+                "Seleccione un tipo de entrega."
+            ],
+            "Select store location": [
+                "Seleccione la ubicaci\u00f3n de la tienda"
+            ],
+            "Select time slot": [
+                "Seleccione la ranura de tiempo"
+            ],
+            "Vendor not found.": [
+                "El proveedor no se encuentra."
+            ]
+        }
+    }
+}

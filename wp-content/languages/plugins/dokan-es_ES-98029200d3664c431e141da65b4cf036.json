@@ -1,0 +1,209 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/analytics-report-variations.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "%d variations": [
+                "%d variaciones"
+            ],
+            "(Deleted)": [
+                "(Suprimido)"
+            ],
+            "<title>Product attribute</title> <rule/> <filter/>": [
+                "<title>Atributo del producto</title> <rule/> <filter/>"
+            ],
+            "<title>Product category</title> <rule/> <filter/>": [
+                "<title>Categor\u00eda de producto</title> <rule/> <filter/>"
+            ],
+            "<title>Product</title> <rule/> <filter/>": [
+                "<title>Producto</title> <rule/> <filter/>"
+            ],
+            "Advanced filters": [
+                "Filtros avanzados"
+            ],
+            "All variations": [
+                "Todas las variaciones"
+            ],
+            "categories\u0004Excludes": [
+                "Excluye"
+            ],
+            "categories\u0004Includes": [
+                "Incluye"
+            ],
+            "Check at least two items below to compare": [
+                "Comprobar al menos dos de los siguientes elementos para comparar"
+            ],
+            "Check at least two variations below to compare": [
+                "Comprobar al menos dos variaciones de abajo para comparar"
+            ],
+            "Compare": [
+                "Comparar"
+            ],
+            "Compare Variations": [
+                "Comparar Las Variaciones"
+            ],
+            "Comparison": [
+                "Comparaci\u00f3n"
+            ],
+            "Download": [
+                "Descargar",
+                "Descargas"
+            ],
+            "Indication of a low quantity\u0004Low": [
+                "Baja"
+            ],
+            "item sold": [
+                "art\u00edculo vendido",
+                "los art\u00edculos vendidos"
+            ],
+            "Items sold": [
+                "Los art\u00edculos vendidos"
+            ],
+            "Net sales": [
+                "Ventas netas"
+            ],
+            "net sales": [
+                "ventas netas"
+            ],
+            "No data for the current search": [
+                "No hay datos para la b\u00fasqueda actual"
+            ],
+            "No data for the selected date range": [
+                "No hay datos para el rango de fecha seleccionado"
+            ],
+            "Orders": [
+                "Los pedidos"
+            ],
+            "orders": [
+                "los pedidos",
+                "los pedidos"
+            ],
+            "Previous period:": [
+                "Per\u00edodo anterior:"
+            ],
+            "Previous year:": [
+                "A\u00f1o anterior:"
+            ],
+            "Product": [
+                "Producto",
+                "Productos"
+            ],
+            "Product / Variation title": [
+                "Producto / Variaci\u00f3n t\u00edtulo"
+            ],
+            "Product attribute": [
+                "Atributo del producto"
+            ],
+            "product attribute\u0004Is": [
+                "Es"
+            ],
+            "product attribute\u0004Is Not": [
+                "No Es"
+            ],
+            "Product category": [
+                "Categor\u00eda de producto"
+            ],
+            "products\u0004Excludes": [
+                "Excluye"
+            ],
+            "products\u0004Includes": [
+                "Incluye"
+            ],
+            "Reload": [
+                "Recarga"
+            ],
+            "Remove product attribute filter": [
+                "Quitar el atributo de producto de filtro de"
+            ],
+            "Remove product category filter": [
+                "Quitar la categor\u00eda de producto de filtro de"
+            ],
+            "Remove product filter": [
+                "Quitar filtro de producto"
+            ],
+            "Search by item name": [
+                "B\u00fasqueda por nombre de elemento"
+            ],
+            "Search by variation name or SKU": [
+                "La b\u00fasqueda por la variaci\u00f3n de nombre o SKU"
+            ],
+            "Search for variations to compare": [
+                "B\u00fasqueda de variaciones para comparar"
+            ],
+            "Search product attributes": [
+                "La b\u00fasqueda de los atributos del producto"
+            ],
+            "Search product categories": [
+                "B\u00fasqueda de categor\u00edas de productos"
+            ],
+            "Search products": [
+                "B\u00fasqueda de productos"
+            ],
+            "Select a product attribute filter match": [
+                "Seleccione un atributo de producto de filtro de partido"
+            ],
+            "Select a product category filter match": [
+                "Seleccione una categor\u00eda de producto de filtro de partido"
+            ],
+            "Select a product filter match": [
+                "Seleccione un filtro de producto de partido"
+            ],
+            "Select All": [
+                "Seleccione Todos Los"
+            ],
+            "Select product attributes": [
+                "Seleccione los atributos del producto"
+            ],
+            "Select product categories": [
+                "Seleccione las categor\u00edas de productos"
+            ],
+            "Select products": [
+                "Seleccionar los productos de"
+            ],
+            "Show": [
+                "Mostrar"
+            ],
+            "Single variation": [
+                "Una \u00fanica variaci\u00f3n"
+            ],
+            "SKU": [
+                "SKU"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Stock": [
+                "Stock"
+            ],
+            "TAX": [
+                "De IMPUESTOS"
+            ],
+            "There was a problem exporting your %s Report. Please try again.": [
+                "Hubo un problema en la exportaci\u00f3n de sus %s Informe. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "There was an error getting your stats. Please try again.": [
+                "Hubo un error al obtener tus estad\u00edsticas. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "Type to search for a variation": [
+                "Tipo de b\u00fasqueda de una variaci\u00f3n"
+            ],
+            "variation sold": [
+                "la variaci\u00f3n se vende",
+                "las variaciones que se venden"
+            ],
+            "Variations": [
+                "Variaciones"
+            ],
+            "Your %s Report will be emailed to you.": [
+                "Su %s Informe ser\u00e1 enviado por correo electr\u00f3nico."
+            ]
+        }
+    }
+}

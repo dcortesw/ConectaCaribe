@@ -1,0 +1,42 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/color-scheme-customizer/assets/js/admin.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Button": [
+                "Bot\u00f3n"
+            ],
+            "Button Border": [
+                "Bot\u00f3n De La Frontera"
+            ],
+            "Button Hover": [
+                "Bot\u00f3n Activable"
+            ],
+            "By choosing anyone from these color palettes to colorize your vendor dashboard; it\u2019s a time saving tool.": [
+                "Al elegir cualquiera de estas paletas de colores para colorear a su proveedor de dashboard, es una herramienta de ahorro de tiempo."
+            ],
+            "Custom Color Palette": [
+                "Paleta De Colores Personalizada"
+            ],
+            "Pre-defined Color Palette": [
+                "Pre-definido Paleta de Colores"
+            ],
+            "Preview": [
+                "Vista previa"
+            ],
+            "Reset all": [
+                "Restablecer todos los"
+            ],
+            "You can color your vendor dashboard by choosing any color as your brand identity or as your wish.": [
+                "Puede el color de tu proveedor de panel por elegir cualquier color como su identidad de marca o como su deseo."
+            ]
+        }
+    }
+}

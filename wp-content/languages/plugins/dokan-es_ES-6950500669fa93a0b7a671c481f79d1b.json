@@ -1,0 +1,57 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/dokan-settings-social.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Enter your URL": [
+                "Introduzca su direcci\u00f3n URL"
+            ],
+            "Error updating social profile": [
+                "Error al actualizar el perfil social"
+            ],
+            "Facebook": [
+                "Facebook"
+            ],
+            "Flickr": [
+                "Flickr"
+            ],
+            "Instagram": [
+                "Instagram"
+            ],
+            "Linkedin": [
+                "Linkedin"
+            ],
+            "Pinterest": [
+                "Pinterest"
+            ],
+            "Social profile updated successfully": [
+                "Perfil Social actualizado correctamente"
+            ],
+            "Social Profiles": [
+                "Perfiles Sociales"
+            ],
+            "Social profiles help you to gain more trust. Consider adding your social profile links for better user interaction.": [
+                "Perfiles sociales ayudar\u00e1 a ganar m\u00e1s confianza. Considere la posibilidad de agregar a su perfil de las redes sociales enlaces para una mejor interacci\u00f3n con el usuario."
+            ],
+            "Submit": [
+                "Enviar"
+            ],
+            "Threads": [
+                "Hilos"
+            ],
+            "X": [
+                "X"
+            ],
+            "YouTube": [
+                "YouTube"
+            ]
+        }
+    }
+}

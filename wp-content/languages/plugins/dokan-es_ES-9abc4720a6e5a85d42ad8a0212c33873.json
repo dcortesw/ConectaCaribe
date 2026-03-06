@@ -1,0 +1,97 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/seller-badge/assets/js/dokan-seller-badge-frontend.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "%d New Badge": [
+                "%d Nuevo Insignia",
+                "%d Nuevas Insignias"
+            ],
+            "Achieved Levels:": [
+                "Alcanzar Niveles:"
+            ],
+            "Acquired Badge": [
+                "Adquirido Insignia"
+            ],
+            "Acquired Badge & Level:": [
+                "Adquirido Insignia Y Nivel:"
+            ],
+            "Action": [
+                "Acci\u00f3n"
+            ],
+            "All": [
+                "Todos"
+            ],
+            "Apply": [
+                "Aplicar"
+            ],
+            "Available Badges": [
+                "Disponible Insignias"
+            ],
+            "Badges": [
+                "Insignias"
+            ],
+            "Bulk Actions": [
+                "Acciones De Forma Masiva"
+            ],
+            "Close modal panel": [
+                "Cerca de modal panel"
+            ],
+            "Congratulations!": [
+                "Felicitaciones!"
+            ],
+            "Description": [
+                "Descripci\u00f3n"
+            ],
+            "items": [
+                "elementos"
+            ],
+            "Level %d": [
+                "Nivel %d"
+            ],
+            "Level: %d": [
+                "Nivel: %d"
+            ],
+            "Level: %d of %d": [
+                "Nivel: %d de %d"
+            ],
+            "Loading": [
+                "La carga de"
+            ],
+            "My Badges": [
+                "Mi Insignias"
+            ],
+            "No badges found.": [
+                "No insignias encontrado."
+            ],
+            "No levels found": [
+                "Los niveles de No encontrar"
+            ],
+            "No. of Vendors:": [
+                "No. de los Vendedores:"
+            ],
+            "Search by badge name": [
+                "La b\u00fasqueda por la insignia de nombre"
+            ],
+            "Select bulk action": [
+                "Seleccione acci\u00f3n masiva"
+            ],
+            "Something went wrong": [
+                "Algo sali\u00f3 mal"
+            ],
+            "Vendors with a good selling history on our marketplace are identified by seller badges. These badges are visible on your shop front and serve as a sign of quality assurance for customers. They can also be used to verify your authenticity.": [
+                "Los vendedores con una buena venta de la historia en nuestro mercado son identificados por el vendedor de los pases. Estas insignias son visibles en la delantera de la tienda y servir como un signo de garant\u00eda de calidad para los clientes. Tambi\u00e9n puede ser usado para verificar su autenticidad."
+            ],
+            "View": [
+                "Ver"
+            ]
+        }
+    }
+}

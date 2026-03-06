@@ -1,0 +1,823 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/vue-pro-admin.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            " is successfully activated": [
+                " se activa correctamente"
+            ],
+            " is successfully deactivated": [
+                " se desactiva correctamente"
+            ],
+            " Method?": [
+                " \u00bfM\u00e9todo?"
+            ],
+            "%s Orders": [
+                "%s \u00d3rdenes"
+            ],
+            "%s Products": [
+                "%s de los Productos"
+            ],
+            "%s Vendor": [
+                "%s Proveedor"
+            ],
+            "%s Withdrawals": [
+                "%s Retiros"
+            ],
+            "(no name)": [
+                "(sin nombre)"
+            ],
+            "According to your search, system didn't get any result.": [
+                "De acuerdo a sus criterios de b\u00fasqueda, el sistema no obtiene ning\u00fan resultado."
+            ],
+            "Actions": [
+                "Acciones"
+            ],
+            "Activate": [
+                "Activar"
+            ],
+            "Activate Dokan Pro License": [
+                "Activar Dokan Licencia Pro"
+            ],
+            "Activate License": [
+                "Activar La Licencia."
+            ],
+            "Activating..": [
+                "La activaci\u00f3n.."
+            ],
+            "Active": [
+                "Activo"
+            ],
+            "Add Announcement": [
+                "Agregar Anuncio"
+            ],
+            "Add New": [
+                "A\u00f1adir Nuevo"
+            ],
+            "Add New Announcement": [
+                "A\u00f1adir Un Nuevo Anuncio"
+            ],
+            "Add New Category": [
+                "Agregar Una Nueva Categor\u00eda"
+            ],
+            "Add Note": [
+                "Agregar Nota"
+            ],
+            "Address 1": [
+                "Direcci\u00f3n 1"
+            ],
+            "Address 2": [
+                "Direcci\u00f3n 2"
+            ],
+            "admin": [
+                "admin"
+            ],
+            "All": [
+                "Todos"
+            ],
+            "All Category": [
+                "Categor\u00eda Todas"
+            ],
+            "All Logs": [
+                "Todos Los Registros"
+            ],
+            "All selected modules are successfully activated": [
+                "Todos los m\u00f3dulos seleccionados se ha activado correctamente"
+            ],
+            "All Vendor": [
+                "Todos Los Proveedores"
+            ],
+            "Already upgraded?": [
+                "Ya actualizado?"
+            ],
+            "Announcement": [
+                "Anuncio"
+            ],
+            "Announcement draft successfully": [
+                "Anuncio de proyecto con \u00e9xito"
+            ],
+            "Announcement Settings": [
+                "Anuncio De La Configuraci\u00f3n"
+            ],
+            "Apply": [
+                "Aplicar"
+            ],
+            "Approve": [
+                "Aprobar"
+            ],
+            "Approve Request": [
+                "Aprobar La Solicitud De"
+            ],
+            "Approved": [
+                "Aprobado"
+            ],
+            "Are you sure you want to cancel the request?": [
+                "Est\u00e1s seguro de que quieres cancelar el pedido?"
+            ],
+            "Are you sure you want to delete this category?": [
+                "Est\u00e1s seguro de que desea eliminar esta categor\u00eda?"
+            ],
+            "Are you sure you want to reject the request?": [
+                "Est\u00e1 seguro de que desea rechazar la solicitud?"
+            ],
+            "Are you sure? You want to reset all data!": [
+                "Est\u00e1s seguro? Desea restablecer todos los datos!"
+            ],
+            "At a Glance": [
+                "En un Vistazo"
+            ],
+            "awaiting approval": [
+                "a la espera de aprobaci\u00f3n"
+            ],
+            "Back to My Modules": [
+                "De vuelta a Mi M\u00f3dulos"
+            ],
+            "Business": [
+                "Negocio"
+            ],
+            "By Day": [
+                "Por D\u00eda"
+            ],
+            "By Vendor": [
+                "Por Proveedor"
+            ],
+            "By Year": [
+                "Por A\u00f1o"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Cancelled": [
+                "Cancelada"
+            ],
+            "Categories": [
+                "Categor\u00edas"
+            ],
+            "Category": [
+                "Categor\u00eda",
+                "Categor\u00edas"
+            ],
+            "Check for Duplicate Orders": [
+                "Verificaci\u00f3n de \u00d3rdenes Duplicadas"
+            ],
+            "Check Orders": [
+                "Comprobar Los Pedidos"
+            ],
+            "Checking Duplication in Progress...": [
+                "La comprobaci\u00f3n de la Duplicaci\u00f3n en el Progreso..."
+            ],
+            "Clear": [
+                "Claro"
+            ],
+            "Clear filter": [
+                "Borrar filtro"
+            ],
+            "Clicking this button will create required pages for the plugin.": [
+                "Al hacer clic en este bot\u00f3n crea necesario p\u00e1ginas para el plugin."
+            ],
+            "Commission": [
+                "Comisi\u00f3n"
+            ],
+            "Commission earned this month": [
+                "Comisi\u00f3n ganado este mes"
+            ],
+            "Commission earned this period": [
+                "Comisi\u00f3n ganado este per\u00edodo"
+            ],
+            "Completed": [
+                "Completado"
+            ],
+            "Content": [
+                "Contenido"
+            ],
+            "Count": [
+                "Contar"
+            ],
+            "Create": [
+                "Crear"
+            ],
+            "Create a feature rich multi-vendor marketplace.": [
+                "Crear una caracter\u00edstica rica multi-mercado de vendedores."
+            ],
+            "Create a new way for your vendors to verify their accounts.": [
+                "Crear una nueva forma para que sus proveedores para verificar sus cuentas."
+            ],
+            "Created Successfully.": [
+                "Creado Con \u00c9xito."
+            ],
+            "created this month": [
+                "creado este mes"
+            ],
+            "Created this period": [
+                "Creado este per\u00edodo"
+            ],
+            "Creating New Verification Method": [
+                "La Creaci\u00f3n De Nuevas M\u00e9todo De Verificaci\u00f3n"
+            ],
+            "Creating..": [
+                "La creaci\u00f3n de.."
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "Day": [
+                "D\u00eda"
+            ],
+            "Deactivate": [
+                "Desactivar"
+            ],
+            "Deactivating..": [
+                "Desactivar.."
+            ],
+            "Default": [
+                "Por defecto"
+            ],
+            "Delete": [
+                "Eliminar"
+            ],
+            "Delete Category": [
+                "Eliminar Categor\u00eda"
+            ],
+            "Deleted Successfully.": [
+                "Eliminado Con \u00c9xito."
+            ],
+            "Description": [
+                "Descripci\u00f3n"
+            ],
+            "Deselect All": [
+                "Anule La Selecci\u00f3n De Todos"
+            ],
+            "Disabled Vendors": [
+                "Los Vendedores Discapacitados"
+            ],
+            "Dismiss this notice.": [
+                "Despedir a este aviso."
+            ],
+            "Docs": [
+                "Docs"
+            ],
+            "Documents": [
+                "Documentos"
+            ],
+            "Draft": [
+                "Proyecto de"
+            ],
+            "E-mail": [
+                "E-mail"
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Edit Announcement": [
+                "Editar Anuncio"
+            ],
+            "Edit Category": [
+                "Editar Categor\u00eda"
+            ],
+            "Enable Order Creation": [
+                "Habilitar La Creaci\u00f3n De Una Orden De"
+            ],
+            "Enabled Vendors": [
+                "Habilitado Vendedores"
+            ],
+            "Enjoy advanced features with premium modules": [
+                "Disfrutar de funciones avanzadas con premium m\u00f3dulos"
+            ],
+            "Enter address 1": [
+                "Escriba la direcci\u00f3n 1"
+            ],
+            "Enter address 2": [
+                "Introduzca la direcci\u00f3n 2"
+            ],
+            "Enterprise": [
+                "La empresa"
+            ],
+            "Error Creating Verification Method.": [
+                "Error Al Crear M\u00e9todo De Verificaci\u00f3n."
+            ],
+            "Error processing delete request.": [
+                "Error de procesamiento de la solicitud de eliminaci\u00f3n."
+            ],
+            "Error Updating Verification Method": [
+                "Error Al Actualizar M\u00e9todo De Verificaci\u00f3n"
+            ],
+            "Experience a marketplace with advanced modules.": [
+                "La experiencia de un mercado con m\u00f3dulos avanzados."
+            ],
+            "Export Logs": [
+                "Exportaci\u00f3n De Registros"
+            ],
+            "Failed": [
+                "Error"
+            ],
+            "Failure!": [
+                "El fracaso!"
+            ],
+            "Featured Vendors": [
+                "Destacados Proveedores"
+            ],
+            "Fee received by %s": [
+                "Honorarios recibidos por %s"
+            ],
+            "Filter by date": [
+                "Filtro por fecha"
+            ],
+            "Filter by method": [
+                "Filtro por el m\u00e9todo"
+            ],
+            "Filter by status": [
+                "Filtrar por estado"
+            ],
+            "Filter by store": [
+                "Filtro por tienda"
+            ],
+            "Filter by vendor": [
+                "Filtro por proveedor"
+            ],
+            "First": [
+                "Primero"
+            ],
+            "First Quarter": [
+                "Primer Trimestre"
+            ],
+            "Fourth Quarter": [
+                "Cuarto Trimestre"
+            ],
+            "Gateway Fee": [
+                "La Puerta De Enlace De La Cuota De"
+            ],
+            "Get Access": [
+                "Obtener Acceso"
+            ],
+            "Get Distance": [
+                "Obtener La Distancia"
+            ],
+            "Grab the best features and make your marketplace greater than others.": [
+                "Disfrute de las mejores caracter\u00edsticas y su mercado m\u00e1s que otros."
+            ],
+            "Grow your marketplace with full-fledged functionalities.": [
+                "Crecer su mercado con pleno derecho funcionalidades."
+            ],
+            "Help Text": [
+                "Texto De Ayuda"
+            ],
+            "If you need to regenerate variable product variations author IDs based on parent variable products, please click on the button below.": [
+                "Si usted necesita para regenerar variable de las variaciones del producto Id de autor basado en la variable primaria de los productos, por favor haga clic en el bot\u00f3n de abajo."
+            ],
+            "immediately": [
+                "inmediatamente"
+            ],
+            "Import": [
+                "Importaci\u00f3n"
+            ],
+            "Import Dummy Data": [
+                "Importaci\u00f3n De Datos De Prueba"
+            ],
+            "Inactive": [
+                "Inactivo"
+            ],
+            "Install Dokan Pages": [
+                "Instalar Dokan P\u00e1ginas"
+            ],
+            "is available from": [
+                "est\u00e1 disponible a partir de"
+            ],
+            "is required.": [
+                "es necesario."
+            ],
+            "It will be shown to vendor as verification name": [
+                "Se muestra con proveedor como la verificaci\u00f3n nombre"
+            ],
+            "Label": [
+                "Etiqueta"
+            ],
+            "Let customers choose desired Delivery Time from the vendor-provided slots.": [
+                "Permiten a los clientes elegir el deseado Tiempo de Entrega del proveedor ranuras."
+            ],
+            "Liquidweb": [
+                "Liquidweb"
+            ],
+            "Make this verification method mandatory for vendors.": [
+                "Hacer este m\u00e9todo de verificaci\u00f3n obligatoria para los proveedores."
+            ],
+            "Manual": [
+                "Manual"
+            ],
+            "Mark as Pending": [
+                "Marca como Pendiente"
+            ],
+            "Method": [
+                "M\u00e9todo"
+            ],
+            "Method Label is required": [
+                "M\u00e9todo se requiere la Etiqueta de"
+            ],
+            "Modules": [
+                "M\u00f3dulos"
+            ],
+            "Move in Trash": [
+                "Mover en la Basura"
+            ],
+            "My Modules": [
+                "Mi M\u00f3dulos"
+            ],
+            "Name": [
+                "Nombre"
+            ],
+            "Name of the method": [
+                "Nombre del m\u00e9todo"
+            ],
+            "Name of the store category": [
+                "Nombre de la tienda de categor\u00eda"
+            ],
+            "Need Any Help ?": [
+                "Necesita Alguna Ayuda ?"
+            ],
+            "Net sales this month": [
+                "Las ventas netas de este mes"
+            ],
+            "Net sales this period": [
+                "Las ventas netas de este per\u00edodo"
+            ],
+            "New Verification Method": [
+                "Nuevo M\u00e9todo De Verificaci\u00f3n"
+            ],
+            "No announcement found.": [
+                "No hay ning\u00fan anuncio encontrado."
+            ],
+            "No category found": [
+                "Categor\u00eda No encontrada"
+            ],
+            "No data found": [
+                "No se han encontrado datos"
+            ],
+            "No logs found.": [
+                "No hay registros encontrados."
+            ],
+            "No modules found.": [
+                "No hay m\u00f3dulos encontrado."
+            ],
+            "no name": [
+                "sin nombre"
+            ],
+            "No request found.": [
+                "Ninguna solicitud encontrado."
+            ],
+            "No requests found.": [
+                "No hay solicitudes encontrado."
+            ],
+            "No vendor found. Please consider changing the search query.": [
+                "Ning\u00fan proveedor encontrado. Por favor, considere la posibilidad de cambiar la consulta de b\u00fasqueda."
+            ],
+            "Note": [
+                "Nota"
+            ],
+            "Oh no! It seems your license key has expired.": [
+                "Oh no! Parece que su clave de licencia ha caducado."
+            ],
+            "Ok": [
+                "Ok"
+            ],
+            "On-hold": [
+                "En espera"
+            ],
+            "or higher plans and enable this module along with many more advanced features and modules.": [
+                "o m\u00e1s planes y activar este m\u00f3dulo, junto con muchas m\u00e1s caracter\u00edsticas avanzadas y m\u00f3dulos."
+            ],
+            "Order ID": [
+                "IDENTIFICACI\u00d3N de la orden"
+            ],
+            "Order Total": [
+                "Total De La Orden"
+            ],
+            "Orders placed in this period": [
+                "Los pedidos realizados en este per\u00edodo"
+            ],
+            "Overview": [
+                "Descripci\u00f3n"
+            ],
+            "Packages": [
+                "Paquetes"
+            ],
+            "Page Installation": [
+                "Instalaci\u00f3n De La P\u00e1gina"
+            ],
+            "Payment Gateway": [
+                "Pasarela De Pago"
+            ],
+            "Pending": [
+                "Pendiente"
+            ],
+            "Pending Payment": [
+                "Pendiente De Pago"
+            ],
+            "Permanent Delete": [
+                "Eliminar Permanentemente"
+            ],
+            "Phone": [
+                "Tel\u00e9fono"
+            ],
+            "Plan": [
+                "Plan de"
+            ],
+            "Please upgrade to": [
+                "Por favor, actualice a"
+            ],
+            "Premium Modules": [
+                "Premium M\u00f3dulos"
+            ],
+            "Premium modules": [
+                "Premium m\u00f3dulos"
+            ],
+            "Processing": [
+                "Procesamiento de"
+            ],
+            "Processing fee paid by %s": [
+                "Procesamiento de pago de cuota por %s"
+            ],
+            "Product Tax": [
+                "Producto De Impuestos"
+            ],
+            "Professional": [
+                "Profesional"
+            ],
+            "Provide brief instructions for completing the verification process.": [
+                "Se proporcionan breves instrucciones para completar el proceso de verificaci\u00f3n."
+            ],
+            "Publish": [
+                "Publicar"
+            ],
+            "Publish:": [
+                "Publicar:"
+            ],
+            "Published": [
+                "Publicado"
+            ],
+            "Reach greater heights with your marketplace.": [
+                "Llegar a mayores alturas con su mercado."
+            ],
+            "Refund Amount": [
+                "Cantidad Del Reembolso"
+            ],
+            "Refund Manually": [
+                "Reembolso Manualmente"
+            ],
+            "Refund Reason": [
+                "Reembolso Raz\u00f3n"
+            ],
+            "Refund Requests": [
+                "Las Solicitudes De Reembolso"
+            ],
+            "Refund via": [
+                "Reembolso a trav\u00e9s de"
+            ],
+            "Refund via Payment Gateway": [
+                "Reembolso a trav\u00e9s de Pasarela de Pago"
+            ],
+            "Refunded": [
+                "Reembolsado"
+            ],
+            "Regenerate": [
+                "Regenerar"
+            ],
+            "Regenerate Order Commission": [
+                "Regenerar El Fin De La Comisi\u00f3n"
+            ],
+            "Regenerate the order commission value based on the saved data. When an order is placed, the order commission-related data, such as the commission rate, commission type, and additional fee for combined commission, are stored in the corresponding product line item data under the `woocommerce_order_itemmeta` table. By clicking on the regenerate button, the order commission will be recalculated based on these saved values. Note that, fully or partially refunded orders will be ignored.": [
+                "Regenerar la orden de comisi\u00f3n valor basado en los datos guardados. Cuando se coloca un pedido, el pedido de la comisi\u00f3n-datos relacionados, tales como la tasa de la comisi\u00f3n, el tipo de comisi\u00f3n, y el suplemento para el combinado de la comisi\u00f3n, se almacenan en la correspondiente l\u00ednea de productos de elemento de datos en el marco del `woocommerce_order_itemmeta de la mesa. Haciendo clic en el bot\u00f3n regenerar, la orden de la comisi\u00f3n, se vuelve a calcular bas\u00e1ndose en estos valores guardados. Tenga en cuenta que, total o parcialmente reembolsados los pedidos ser\u00e1n ignorados."
+            ],
+            "Regenerate Variable Product Variations Author IDs": [
+                "Regenerar Variable De Las Variaciones Del Producto Id De Autor"
+            ],
+            "Registered": [
+                "Registrado"
+            ],
+            "Reject": [
+                "Rechazar"
+            ],
+            "Reject Request": [
+                "Rechazar La Solicitud"
+            ],
+            "Rejected": [
+                "Rechazado"
+            ],
+            "Renew now to regain immediate access to this feature": [
+                "Renovar ahora para recuperar el acceso inmediato a esta caracter\u00edstica"
+            ],
+            "Reports": [
+                "Informes"
+            ],
+            "Request ID": [
+                "ID solicitud"
+            ],
+            "Required": [
+                "Se requiere"
+            ],
+            "Reset All": [
+                "Restablecer Todos Los"
+            ],
+            "Restore": [
+                "Restaurar"
+            ],
+            "Save as Draft": [
+                "Guardar como Borrador"
+            ],
+            "Schedule": [
+                "Horario"
+            ],
+            "Schedule for:": [
+                "Horario de:"
+            ],
+            "Scheduled": [
+                "Programado"
+            ],
+            "Search by order": [
+                "B\u00fasqueda por orden"
+            ],
+            "Search Categories": [
+                "Categor\u00edas De B\u00fasqueda"
+            ],
+            "Search Store...": [
+                "B\u00fasqueda De La Tienda..."
+            ],
+            "Search...": [
+                "La b\u00fasqueda..."
+            ],
+            "Second": [
+                "Segundo"
+            ],
+            "Second Quarter": [
+                "Segundo Trimestre"
+            ],
+            "See All Modules": [
+                "Ver Todos Los M\u00f3dulos"
+            ],
+            "See all Premium  Modules": [
+                "Ver todos los M\u00f3dulos Premium"
+            ],
+            "Select": [
+                "Seleccione"
+            ],
+            "Select All": [
+                "Seleccione Todos Los"
+            ],
+            "Select Vendors": [
+                "Seleccionar Proveedores"
+            ],
+            "Selected": [
+                "Seleccionado"
+            ],
+            "Selected Vendor": [
+                "Proveedor Seleccionado"
+            ],
+            "Sell Subscription-based products & services in your marketplace.": [
+                "Vender Suscripci\u00f3n de productos y servicios en el mercado."
+            ],
+            "seller": [
+                "vendedor"
+            ],
+            "Send": [
+                "Enviar"
+            ],
+            "Send Announcement To": [
+                "Enviar Anuncio A"
+            ],
+            "Sent To": [
+                "Enviado A"
+            ],
+            "Set as default": [
+                "Establecer como predeterminado"
+            ],
+            "Set up different shipping rates based on distance, weight, price, shipping class, or item count.": [
+                "Establecer diferentes tarifas de env\u00edo en funci\u00f3n de la distancia, el peso, el precio, el env\u00edo de la clase o n\u00famero de elementos."
+            ],
+            "Shipping": [
+                "Gastos de env\u00edo"
+            ],
+            "Shipping Tax": [
+                "Impuesto De Env\u00edo"
+            ],
+            "Show": [
+                "Mostrar"
+            ],
+            "signup this month": [
+                "la inscripci\u00f3n de este mes"
+            ],
+            "Signup this period": [
+                "La inscripci\u00f3n de este per\u00edodo"
+            ],
+            "Slug": [
+                "Slug"
+            ],
+            "Something went wrong": [
+                "Algo sali\u00f3 mal"
+            ],
+            "Something went wrong.": [
+                "Algo sali\u00f3 mal."
+            ],
+            "Starter": [
+                "Motor de arranque"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Store": [
+                "Tienda"
+            ],
+            "Store Categories": [
+                "Las Categor\u00edas De Tiendas"
+            ],
+            "Store Name": [
+                "Nombre De La Tienda"
+            ],
+            "Success!": [
+                "El \u00e9xito!"
+            ],
+            "Test": [
+                "Prueba"
+            ],
+            "Test Distance Matrix API (Google MAP)": [
+                "Prueba de la Matriz de distancias (API de Google MAP)"
+            ],
+            "Test if Distance Matrix API is working for Dokan Distance Rate Shipping Method.": [
+                "Prueba si la Distancia de la Matriz de la API est\u00e1 trabajando para Dokan Distancia de la Tasa de M\u00e9todo de Env\u00edo."
+            ],
+            "The description is not prominent by default; however, some themes may show it.": [
+                "La descripci\u00f3n no es destacado por defecto; sin embargo, algunos temas pueden mostrar."
+            ],
+            "The name of the category.": [
+                "El nombre de la categor\u00eda."
+            ],
+            "The \u201cslug\u201d is the URL-friendly version of the name. It is usually all lowercase and contains only letters, numbers, and hyphens.": [
+                "El \"slug\" es la URL de la versi\u00f3n adaptada del nombre. Es generalmente todo en min\u00fasculas y s\u00f3lo contiene letras, n\u00fameros y guiones."
+            ],
+            "Third Quarter": [
+                "Tercer Trimestre"
+            ],
+            "This tool allows you to import vendor and some products for vendors to your marketplace.": [
+                "Esta herramienta le permite importar y proveedor de algunos de los productos de los fabricantes para su mercado."
+            ],
+            "This tool will check for duplicate orders from the Dokan's sync table.": [
+                "Esta herramienta de verificaci\u00f3n para duplicar las \u00f3rdenes de la Dokan de sincronizaci\u00f3n de la tabla."
+            ],
+            "Title": [
+                "T\u00edtulo"
+            ],
+            "Tools Page": [
+                "P\u00e1gina De Herramientas"
+            ],
+            "Trash": [
+                "La basura"
+            ],
+            "Type to search": [
+                "Tipo de b\u00fasqueda"
+            ],
+            "Update": [
+                "Actualizaci\u00f3n"
+            ],
+            "Update Note": [
+                "Actualizaci\u00f3n De La Nota"
+            ],
+            "Updated Successfully.": [
+                "Actualizado Correctamente."
+            ],
+            "Updating Verification Method": [
+                "La Actualizaci\u00f3n Del M\u00e9todo De Verificaci\u00f3n"
+            ],
+            "Updating..": [
+                "La actualizaci\u00f3n.."
+            ],
+            "Upgrade": [
+                "Actualizaci\u00f3n"
+            ],
+            "Upgrade Now": [
+                "Actualizar Ahora"
+            ],
+            "Vendor": [
+                "Proveedor"
+            ],
+            "Vendor Earning": [
+                "Proveedor De Ganar"
+            ],
+            "Verification Requests": [
+                "Las Solicitudes De Verificaci\u00f3n"
+            ],
+            "Video": [
+                "Video"
+            ],
+            "Week": [
+                "La semana"
+            ],
+            "Year": [
+                "A\u00f1o"
+            ]
+        }
+    }
+}

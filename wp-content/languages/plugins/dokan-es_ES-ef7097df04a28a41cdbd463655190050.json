@@ -1,0 +1,27 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/admin-react.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "All Vendors": [
+                "Todos Los Vendedores"
+            ],
+            "Single Vendor": [
+                "Solo Proveedor"
+            ],
+            "Type to search for a vendor": [
+                "Tipo de b\u00fasqueda de un vendedor"
+            ],
+            "Vendor": [
+                "Proveedor"
+            ]
+        }
+    }
+}

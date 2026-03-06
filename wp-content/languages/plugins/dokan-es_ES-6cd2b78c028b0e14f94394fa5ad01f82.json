@@ -1,0 +1,21 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/delivery-time/assets/js/script-components.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Closed at": [
+                "Cerrado en"
+            ],
+            "Opens at": [
+                "Se abre en"
+            ]
+        }
+    }
+}

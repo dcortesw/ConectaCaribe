@@ -1,0 +1,261 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/seller-badge/assets/js/dokan-seller-badge-admin.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "+ Create Badge": [
+                "+ Crear Insignia"
+            ],
+            "A platform where sellers are given badge by their activities.": [
+                "Una plataforma en la que los vendedores se dan insignia por sus actividades."
+            ],
+            "Achieved Levels:": [
+                "Alcanzar Niveles:"
+            ],
+            "Add": [
+                "Agregar"
+            ],
+            "Add More": [
+                "Agregar M\u00e1s"
+            ],
+            "All": [
+                "Todos"
+            ],
+            "Announce this badge": [
+                "Anunciar esta insignia"
+            ],
+            "Are you sure you want move selected badges to draft? Note that, drafted badge will not be visible from vendor profile page.": [
+                "Est\u00e1 seguro de que desea mover seleccionado insignias para el proyecto? Tenga en cuenta que, redactado insignia no ser\u00e1 visible desde el proveedor de la p\u00e1gina de perfil."
+            ],
+            "Are you sure you want to delete selected badge? Note that, this action is permanent. All badge level data, seller acquired data related to the selected badges will be deleted.": [
+                "Est\u00e1 usted seguro de que quiere eliminar seleccionados insignia? Tenga en cuenta que, esta acci\u00f3n es permanente. Todos insignia de nivel de datos, el vendedor adquiere los datos relacionados con el seleccionado insignias ser\u00e1n eliminados."
+            ],
+            "Are you sure you want to publish selected badges? Note that, badge will be assigned to the eligible vendors as soon as they get published.": [
+                "Est\u00e1 seguro de que desea publicar seleccionado insignias? Tenga en cuenta que, insignia ser\u00e1 asignado a los proveedores elegibles tan pronto como se publiquen."
+            ],
+            "Are you sure you want to update badge data? Note that, this action will update all existing vendor badges.": [
+                "Est\u00e1 seguro de que desea actualizar insignia de datos? Tenga en cuenta que, esta acci\u00f3n actualizar\u00e1 todos los proveedores de los pases."
+            ],
+            "Badge Acquired": [
+                "Insignia Adquirido"
+            ],
+            "Badge Added Successfully.": [
+                "Insignia Agregado Correctamente."
+            ],
+            "Badge Event": [
+                "Insignia Del Evento"
+            ],
+            "Badge Name": [
+                "Insignia De Nombre"
+            ],
+            "Badge Photo": [
+                "La Insignia De La Foto"
+            ],
+            "Badge photo will be appeared here after selecting a badge event.": [
+                "La insignia de la foto ser\u00e1 que aqu\u00ed aparece despu\u00e9s de seleccionar una insignia del evento."
+            ],
+            "Badge Status: %s": [
+                "Insignia de Estado: %s"
+            ],
+            "Badge Updated Successfully.": [
+                "Insignia Actualizado Correctamente."
+            ],
+            "Badges Name": [
+                "Insignias De Nombre"
+            ],
+            "based on top": [
+                "basado en la parte superior"
+            ],
+            "best selling products.": [
+                "mejor la venta de productos."
+            ],
+            "Close modal panel": [
+                "Cerca de modal panel"
+            ],
+            "Condition & Level": [
+                "Condici\u00f3n Y Nivel De"
+            ],
+            "Create": [
+                "Crear"
+            ],
+            "Creating New badge": [
+                "La creaci\u00f3n de la Nueva insignia"
+            ],
+            "Delete": [
+                "Eliminar"
+            ],
+            "Delete selected Badge?": [
+                "Eliminar seleccionados Insignia?"
+            ],
+            "Docs": [
+                "Docs"
+            ],
+            "Draft": [
+                "Proyecto de"
+            ],
+            "Draft selected badge?": [
+                "Proyecto seleccionado insignia?"
+            ],
+            "e.g. Best Seller": [
+                "por ejemplo, en el Mejor Vendedor"
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Editing Badge": [
+                "La Edici\u00f3n Insignia"
+            ],
+            "Exclusive to Platform": [
+                "Exclusivo para la Plataforma de"
+            ],
+            "Go Back": [
+                "Volver"
+            ],
+            "Invalid row action. Supported actions are Publish, Draft and Delete": [
+                "Fila no v\u00e1lido de la acci\u00f3n. Las acciones apoyadas Publicaci\u00f3n, Borrador y Eliminar"
+            ],
+            "Level %d": [
+                "Nivel %d"
+            ],
+            "Level 1": [
+                "Nivel 1"
+            ],
+            "Level 2": [
+                "Nivel 2"
+            ],
+            "Level: %d": [
+                "Nivel: %d"
+            ],
+            "Level: %d of %d": [
+                "Nivel: %d de %d"
+            ],
+            "Monthly": [
+                "Mensual"
+            ],
+            "More than": [
+                "M\u00e1s de"
+            ],
+            "No badge has been acquired yet.": [
+                "No insignia ha sido adquirido todav\u00eda."
+            ],
+            "No badges found.": [
+                "No insignias encontrado."
+            ],
+            "No levels found": [
+                "Los niveles de No encontrar"
+            ],
+            "No, Cancel": [
+                "No, Cancelar"
+            ],
+            "No. of Vendors": [
+                "No. de los Vendedores"
+            ],
+            "No. of Vendors:": [
+                "No. de los Vendedores:"
+            ],
+            "Please enter a valid badge name.": [
+                "Por favor, escriba un v\u00e1lido insignia de nombre."
+            ],
+            "Please select a valid badge event.": [
+                "Por favor, seleccione una v\u00e1lida insignia del evento."
+            ],
+            "Preview": [
+                "Vista previa"
+            ],
+            "Publish": [
+                "Publicar"
+            ],
+            "Publish Badge": [
+                "Publicar Insignia"
+            ],
+            "Publish selected badge?": [
+                "Publicar seleccionado insignia?"
+            ],
+            "Published": [
+                "Publicado"
+            ],
+            "Recommended image size 60X65 pixel, JPG, PNG or SVG.": [
+                "El tama\u00f1o de imagen recomendado 60X65 de p\u00edxeles, JPG, PNG o SVG."
+            ],
+            "Remove badge level": [
+                "Quitar la insignia de nivel"
+            ],
+            "restore default.": [
+                "restaurar valores predeterminados."
+            ],
+            "Search by badge": [
+                "B\u00fasqueda por insignia"
+            ],
+            "Search by badge name": [
+                "La b\u00fasqueda por la insignia de nombre"
+            ],
+            "Select a method": [
+                "Seleccione un m\u00e9todo de"
+            ],
+            "Select Event": [
+                "Seleccione El Evento"
+            ],
+            "Selected badges deleted successfully.": [
+                "Seleccionado insignias eliminado con \u00e9xito."
+            ],
+            "Selected badges moved to draft successfully.": [
+                "Seleccionado insignias se traslad\u00f3 a proyecto con \u00e9xito."
+            ],
+            "Selected badges published successfully.": [
+                "Seleccionado insignias publicado con \u00e9xito."
+            ],
+            "Selected event is already created.": [
+                "Evento seleccionado ya est\u00e1 creado."
+            ],
+            "Seller Badge": [
+                "Vendedor Insignia"
+            ],
+            "Set Badge As Draft": [
+                "Conjunto Insignia Como El Proyecto De"
+            ],
+            "Show Vendors": [
+                "Mostrar Los Vendedores"
+            ],
+            "Something went wrong": [
+                "Algo sali\u00f3 mal"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Update": [
+                "Actualizaci\u00f3n"
+            ],
+            "Update Badge": [
+                "Actualizaci\u00f3n De La Insignia"
+            ],
+            "Videos": [
+                "Videos"
+            ],
+            "Weekly": [
+                "Semanal"
+            ],
+            "Yes, Delete": [
+                "S\u00ed, Eliminar"
+            ],
+            "Yes, Draft": [
+                "S\u00ed, El Proyecto De"
+            ],
+            "Yes, Publish": [
+                "S\u00ed, Publicar"
+            ],
+            "Yes, Update": [
+                "S\u00ed, La Actualizaci\u00f3n"
+            ],
+            "You can not change event type.": [
+                "Usted no puede cambiar el tipo de evento."
+            ]
+        }
+    }
+}

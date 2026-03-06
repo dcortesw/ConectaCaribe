@@ -1,0 +1,673 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/dokan-manual-order.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "%1$s - %2$s%3$s (SKU: %4$s)": [
+                "%1$s %2$s%3$s (SKU: %4$s)"
+            ],
+            "%s address updated successfully": [
+                "%s direcci\u00f3n actualizado correctamente"
+            ],
+            "%s discount": [
+                "%s de descuento"
+            ],
+            "Access Denied": [
+                "Acceso Denegado"
+            ],
+            "Action applied successfully": [
+                "Acci\u00f3n aplicada con \u00e9xito"
+            ],
+            "Action: %s": [
+                "Acci\u00f3n: %s"
+            ],
+            "Actions": [
+                "Acciones"
+            ],
+            "Add": [
+                "Agregar"
+            ],
+            "Add a note": [
+                "Agregar una nota"
+            ],
+            "Add Coupon": [
+                "Agregar Cup\u00f3n"
+            ],
+            "Add Fee": [
+                "A\u00f1adir La Cuota De"
+            ],
+            "Add fee": [
+                "A\u00f1adir la cuota de"
+            ],
+            "Add item(s)": [
+                "A\u00f1adir elemento(s)"
+            ],
+            "Add New Fee": [
+                "A\u00f1adir Nuevo Cargo"
+            ],
+            "Add New Order": [
+                "A\u00f1adir Nuevo Orden"
+            ],
+            "Add note": [
+                "Agregar nota"
+            ],
+            "Add Product": [
+                "A\u00f1ada El Producto"
+            ],
+            "Add product(s)": [
+                "A\u00f1ada el producto(s)"
+            ],
+            "Add Products": [
+                "Agregar Productos"
+            ],
+            "Add Products to Order": [
+                "A\u00f1adir Productos a Fin de"
+            ],
+            "Add Shipping": [
+                "A\u00f1adir Gastos De Env\u00edo"
+            ],
+            "Add shipping": [
+                "A\u00f1adir gastos de env\u00edo"
+            ],
+            "Add Shipping Item": [
+                "Agregar Art\u00edculo De Env\u00edo"
+            ],
+            "Add Tax": [
+                "Agregar Impuestos"
+            ],
+            "Adding\u2026": [
+                "La adici\u00f3n de..."
+            ],
+            "Address line 1": [
+                "L\u00ednea de direcci\u00f3n 1"
+            ],
+            "Address line 2": [
+                "L\u00ednea de direcci\u00f3n 2"
+            ],
+            "Address:": [
+                "Direcci\u00f3n:"
+            ],
+            "Amount": [
+                "Cantidad"
+            ],
+            "Applied Coupon(s)": [
+                "Aplica el Cup\u00f3n(s)"
+            ],
+            "Apply": [
+                "Aplicar"
+            ],
+            "Apply Coupon": [
+                "Aplicar Cup\u00f3n"
+            ],
+            "Apply coupon": [
+                "Aplicar cup\u00f3n"
+            ],
+            "Applying Coupon\u2026": [
+                "Aplicar El Cup\u00f3n..."
+            ],
+            "Are you sure you want to delete shipping method \"%s\"? This action cannot be undone.": [
+                "Est\u00e1s seguro de que desea eliminar el m\u00e9todo de env\u00edo \"%s\"? Esta acci\u00f3n no se puede deshacer."
+            ],
+            "Are you sure you want to delete the fee \"%s\"? This action cannot be undone.": [
+                "Est\u00e1s seguro de que desea eliminar el cargo de \"%s\"? Esta acci\u00f3n no se puede deshacer."
+            ],
+            "Are you sure you want to delete this note? This action cannot be undone.": [
+                "Est\u00e1 seguro de que desea eliminar esta nota? Esta acci\u00f3n no se puede deshacer."
+            ],
+            "Are you sure you want to proceed?": [
+                "Est\u00e1s seguro de que desea continuar?"
+            ],
+            "Billing": [
+                "Facturaci\u00f3n"
+            ],
+            "Billing Address": [
+                "La Direcci\u00f3n De Facturaci\u00f3n"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "City": [
+                "Ciudad"
+            ],
+            "Company (Optional)": [
+                "De La Empresa (Opcional)"
+            ],
+            "Confirm Fee Deletion": [
+                "Confirmar La Eliminaci\u00f3n De La Cuota"
+            ],
+            "Confirm Note Deletion": [
+                "Confirmar La Nota De La Eliminaci\u00f3n"
+            ],
+            "Confirm Shipping Item Deletion": [
+                "Confirmar El Env\u00edo Elemento De Eliminaci\u00f3n"
+            ],
+            "Copy from billing": [
+                "Copia de facturaci\u00f3n"
+            ],
+            "Coupon '%s' added to order successfully!": [
+                "Cup\u00f3n '%s' agregado a pedido con \u00e9xito!"
+            ],
+            "Coupon Code": [
+                "C\u00f3digo De Cup\u00f3n"
+            ],
+            "Coupon code is required": [
+                "C\u00f3digo de cup\u00f3n es necesario"
+            ],
+            "Coupon removed successfully": [
+                "Cup\u00f3n eliminado con \u00e9xito"
+            ],
+            "Coupon(s):": [
+                "Cup\u00f3n(s):"
+            ],
+            "Created Date": [
+                "Fecha De Creaci\u00f3n"
+            ],
+            "Customer": [
+                "Cliente"
+            ],
+            "Customer Note": [
+                "La Nota Del Cliente"
+            ],
+            "Customer notes about the order": [
+                "Notas de los clientes acerca de la orden"
+            ],
+            "Customer's company name": [
+                "Del cliente nombre de la empresa"
+            ],
+            "Delete": [
+                "Eliminar"
+            ],
+            "Delete Fee Confirmation": [
+                "Eliminar La Cuota De Confirmaci\u00f3n"
+            ],
+            "Delete Note Confirmation": [
+                "Borrar Una Nota De Confirmaci\u00f3n"
+            ],
+            "Delete Shipping Item Confirmation": [
+                "Eliminar Elemento De Transporte Mar\u00edtimo De Confirmaci\u00f3n"
+            ],
+            "Deleting\u2026": [
+                "La eliminaci\u00f3n de..."
+            ],
+            "Discount:": [
+                "Descuento:"
+            ],
+            "Do you want to continue?": [
+                "\u00bfDesea continuar?"
+            ],
+            "Do you want to proceed?": [
+                "\u00bfDesea continuar?"
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Edit %s Address": [
+                "Edici\u00f3n de %s Direcci\u00f3n"
+            ],
+            "Edit Fee": [
+                "Edici\u00f3n De La Cuota"
+            ],
+            "Edit Line Item": [
+                "Edici\u00f3n De Elemento De L\u00ednea"
+            ],
+            "Edit Order": [
+                "Edici\u00f3n De Fin De"
+            ],
+            "Edit Shipping Item": [
+                "Editar El Art\u00edculo De Env\u00edo"
+            ],
+            "Email address": [
+                "Direcci\u00f3n de correo electr\u00f3nico"
+            ],
+            "Email address:": [
+                "Direcci\u00f3n de correo electr\u00f3nico:"
+            ],
+            "Enter a valid coupon code to apply to this order.": [
+                "Introduzca un c\u00f3digo de cup\u00f3n v\u00e1lido para aplicar a esta orden."
+            ],
+            "Enter coupon code": [
+                "Introduzca el c\u00f3digo de cup\u00f3n"
+            ],
+            "Enter fee amount": [
+                "Introduzca importe de la cuota de"
+            ],
+            "Enter fee name": [
+                "Ingresar la cuota de nombre"
+            ],
+            "Enter product price": [
+                "Introduzca el precio del producto"
+            ],
+            "Enter product total": [
+                "Introduzca el producto total"
+            ],
+            "Enter shipping cost": [
+                "Introduzca el coste de env\u00edo de"
+            ],
+            "Enter state": [
+                "Ingrese el estado"
+            ],
+            "Enter tax amount": [
+                "Introduzca la cantidad de impuesto"
+            ],
+            "Enter tax class": [
+                "Entrar en clase tributaria"
+            ],
+            "Enter the amount for the fee you want to add to this order.": [
+                "Ingrese el monto de la tarifa que usted desea agregar a la presente orden."
+            ],
+            "Enter the price for this product.": [
+                "Introduzca el precio de este producto."
+            ],
+            "Enter the tax amount for this order.": [
+                "Introduzca el importe del impuesto para este fin."
+            ],
+            "Enter the total price for this product.": [
+                "Ingrese el precio total de este producto."
+            ],
+            "Enter the total shipping cost for this method.": [
+                "Introduzca el coste total del env\u00edo para este m\u00e9todo."
+            ],
+            "Error fetching products: %s": [
+                "Error de recuperaci\u00f3n de productos: %s"
+            ],
+            "Failed to %1$s fee: %2$s": [
+                "Fallado a %1$s tasa: %2$s"
+            ],
+            "Failed to %1$s shipping: %2$s": [
+                "Fallado a %1$s env\u00edo: %2$s"
+            ],
+            "Failed to add coupon: %s": [
+                "No pudo agregar cup\u00f3n: %s"
+            ],
+            "Failed to add note: %s": [
+                "No pudo agregar nota: %s"
+            ],
+            "Failed to add products to the order: %s": [
+                "Error al a\u00f1adir productos a la orden: %s"
+            ],
+            "Failed to add tax: %s": [
+                "No pudo agregar impuestos: %s"
+            ],
+            "Failed to apply action: %s": [
+                "Error al aplicar la acci\u00f3n: %s"
+            ],
+            "Failed to delete item.": [
+                "Error al eliminar el elemento."
+            ],
+            "Failed to delete note: %s": [
+                "Error al eliminar nota: %s"
+            ],
+            "Failed to delete note: No current order or note": [
+                "Error al eliminar nota: No hay orden actual o nota"
+            ],
+            "Failed to delete order: %s": [
+                "Error al eliminar el orden: %s"
+            ],
+            "Failed to delete shipping: %s": [
+                "Error al eliminar el env\u00edo: %s"
+            ],
+            "Failed to load customer address: %s": [
+                "No se pudo cargar la direcci\u00f3n del cliente: %s"
+            ],
+            "Failed to remove coupon: %s": [
+                "No se pudo quitar de cup\u00f3n: %s"
+            ],
+            "Failed to remove fee: %s": [
+                "No se pudo quitar cuota: %s"
+            ],
+            "Failed to remove item: %s": [
+                "No se ha podido eliminar elemento: %s"
+            ],
+            "Failed to save order: %s": [
+                "Error al guardar la orden: %s"
+            ],
+            "Failed to update %1$s address: %2$s": [
+                "Error al actualizar el %1$s direcci\u00f3n: %2$s"
+            ],
+            "Failed to update item: %s": [
+                "Error al actualizar el objeto: %s"
+            ],
+            "Failed to update item: No current order or editing item": [
+                "Error al actualizar el art\u00edculo: No hay orden actual o de edici\u00f3n de elemento"
+            ],
+            "Fee \"%s\" removed successfully": [
+                "Cuota de \"%s\" eliminado con \u00e9xito"
+            ],
+            "Fee \"%s\" updated successfully": [
+                "Cuota de \"%s\" actualizado correctamente"
+            ],
+            "Fee '%1$s' (%2$s%3$s) added successfully!": [
+                "Tarifa '%1$s (%2$s%3$s) a\u00f1adido con \u00e9xito!"
+            ],
+            "Fee Amount": [
+                "Importe De La Cuota De"
+            ],
+            "Fee Name": [
+                "Cargo Nombre"
+            ],
+            "First name": [
+                "Primer nombre"
+            ],
+            "General": [
+                "General"
+            ],
+            "Item": [
+                "Elemento"
+            ],
+            "Item \"%s\" removed successfully": [
+                "El elemento \"%s\" eliminado con \u00e9xito"
+            ],
+            "Item \"%s\" updated successfully": [
+                "El elemento \"%s\" actualizado correctamente"
+            ],
+            "Items Subtotal:": [
+                "Elementos Subtotal:"
+            ],
+            "Last name": [
+                "Apellido"
+            ],
+            "Load billing address": [
+                "Carga la direcci\u00f3n de facturaci\u00f3n"
+            ],
+            "Load shipping address": [
+                "Carga la direcci\u00f3n de env\u00edo"
+            ],
+            "Loading\u2026": [
+                "Cargando..."
+            ],
+            "Meta Data": [
+                "Los Meta Datos"
+            ],
+            "Meta Key": [
+                "Meta Clave"
+            ],
+            "Meta Value": [
+                "Valor Meta"
+            ],
+            "No address found": [
+                "Ninguna direcci\u00f3n encontrado"
+            ],
+            "No billing address set.": [
+                "No facturaci\u00f3n del conjunto de direcciones."
+            ],
+            "No email address set.": [
+                "Ninguna direcci\u00f3n de correo electr\u00f3nico configurado."
+            ],
+            "No items found": [
+                "No se encontraron elementos"
+            ],
+            "No notes found": [
+                "No notas que se encuentran"
+            ],
+            "No shipping address set.": [
+                "No hay direcci\u00f3n de env\u00edo conjunto."
+            ],
+            "No shipping methods found": [
+                "No hay m\u00e9todos de env\u00edo encontrado"
+            ],
+            "None": [
+                "Ninguno"
+            ],
+            "Note added successfully": [
+                "Nota a\u00f1adida correctamente"
+            ],
+            "Note deleted successfully": [
+                "Nota eliminado correctamente"
+            ],
+            "Note to customer": [
+                "Nota para el cliente"
+            ],
+            "Order actions": [
+                "El fin de las acciones"
+            ],
+            "Order deleted successfully": [
+                "Orden eliminado correctamente"
+            ],
+            "Order Not Available": [
+                "El Fin De No Disponible"
+            ],
+            "Order notes": [
+                "Notas de pedido"
+            ],
+            "Order saved successfully": [
+                "El fin de guardado correctamente"
+            ],
+            "Order Status": [
+                "Estado De La Orden De"
+            ],
+            "Order Total:": [
+                "Total De La Orden:"
+            ],
+            "Phone": [
+                "Tel\u00e9fono"
+            ],
+            "Phone:": [
+                "Tel\u00e9fono:"
+            ],
+            "Please add at least one product to the order.": [
+                "Por favor, a\u00f1ada al menos un producto a la orden."
+            ],
+            "Please enter 3 or more characters": [
+                "Por favor, introduzca 3 o m\u00e1s caracteres"
+            ],
+            "Please enter a note": [
+                "Por favor, introduzca una nota"
+            ],
+            "Please enter a valid coupon code.": [
+                "Por favor, introduzca un c\u00f3digo de cup\u00f3n v\u00e1lido."
+            ],
+            "Please enter both fee name and amount.": [
+                "Por favor, introduzca pago de nombre y cantidad."
+            ],
+            "Please provide all required tax information.": [
+                "Por favor proporcione toda la necesaria informaci\u00f3n de los impuestos."
+            ],
+            "Please select a shipping method and enter cost.": [
+                "Por favor, seleccione un m\u00e9todo de env\u00edo y entrar en el costo."
+            ],
+            "Please select an action": [
+                "Por favor, seleccione una acci\u00f3n"
+            ],
+            "Postcode / ZIP": [
+                "El c\u00f3digo postal / ZIP"
+            ],
+            "Price": [
+                "Precio"
+            ],
+            "Private note": [
+                "Nota privada"
+            ],
+            "Product": [
+                "Producto",
+                "Productos"
+            ],
+            "Product Name": [
+                "Nombre Del Producto"
+            ],
+            "Qty": [
+                "Cant."
+            ],
+            "Quantity": [
+                "Cantidad"
+            ],
+            "Remove": [
+                "Quitar"
+            ],
+            "Remove coupon %s": [
+                "Quitar coupon %s"
+            ],
+            "Remove Item": [
+                "Eliminar Elemento"
+            ],
+            "Remove Item: %s": [
+                "Eliminar Elemento: %s"
+            ],
+            "Return to Orders": [
+                "Volver a las \u00d3rdenes de"
+            ],
+            "Save": [
+                "Guardar"
+            ],
+            "Save Shipping": [
+                "Ahorre Gastos De Env\u00edo"
+            ],
+            "Saving\u2026": [
+                "Ahorro de..."
+            ],
+            "Search for a product\u2026": [
+                "B\u00fasqueda de un producto..."
+            ],
+            "Searching \u2026": [
+                "La b\u00fasqueda ..."
+            ],
+            "Search\u2026": [
+                "La b\u00fasqueda..."
+            ],
+            "Select": [
+                "Seleccione"
+            ],
+            "Select a country": [
+                "Seleccione un pa\u00eds"
+            ],
+            "Select a state": [
+                "Seleccione un estado"
+            ],
+            "Select an action": [
+                "Seleccione una acci\u00f3n"
+            ],
+            "Select note type": [
+                "Seleccione el tipo de nota"
+            ],
+            "Select shipping method": [
+                "Seleccione el m\u00e9todo de env\u00edo"
+            ],
+            "Select tax class\u2026": [
+                "Seleccione de impuestos de la clase..."
+            ],
+            "Select tax rate\u2026": [
+                "Seleccione la tasa de impuestos..."
+            ],
+            "Select tax status": [
+                "Seleccione estado de los impuestos"
+            ],
+            "Shipping": [
+                "Gastos de env\u00edo"
+            ],
+            "Shipping \"%s\" deleted successfully": [
+                "De env\u00edo \"%s\" eliminado correctamente"
+            ],
+            "Shipping Address": [
+                "Direcci\u00f3n De Env\u00edo"
+            ],
+            "Shipping address required for load shipping method.": [
+                "Direcci\u00f3n de env\u00edo necesarios para la carga del m\u00e9todo de env\u00edo."
+            ],
+            "Shipping Method": [
+                "M\u00e9todo De Env\u00edo"
+            ],
+            "Shipping method \"%s\" updated successfully": [
+                "M\u00e9todo de env\u00edo \"%s\" actualizado correctamente"
+            ],
+            "Shipping method '%1$s' (%2$s%3$s) added successfully!": [
+                "M\u00e9todo de env\u00edo '%1$s (%2$s%3$s) a\u00f1adido con \u00e9xito!"
+            ],
+            "Shipping Total": [
+                "Env\u00edo Total"
+            ],
+            "Shipping:": [
+                "Gastos de env\u00edo:"
+            ],
+            "SKU:": [
+                "SKU:"
+            ],
+            "System": [
+                "Sistema de"
+            ],
+            "Tax": [
+                "De impuestos"
+            ],
+            "Tax (%1$s %2$s%%) added successfully!": [
+                "De impuestos (%1$s %2$s%%) agregado con \u00e9xito!"
+            ],
+            "Tax Class": [
+                "De Impuestos De La Clase"
+            ],
+            "Tax Rate": [
+                "La Tasa De Impuestos"
+            ],
+            "Tax Status": [
+                "Fiscal De Estado De La"
+            ],
+            "Tax:": [
+                "Impuestos:"
+            ],
+            "Taxable": [
+                "Imponible"
+            ],
+            "This order is not editable": [
+                "Este orden no es editable"
+            ],
+            "To edit this order change the status back to \"Pending payment\"": [
+                "Para editar este fin de cambiar el estado de \"Pendiente de pago\""
+            ],
+            "Toggle panel": [
+                "Alternar panel"
+            ],
+            "Total": [
+                "Total"
+            ],
+            "Type your note here\u2026": [
+                "Escriba la nota aqu\u00ed..."
+            ],
+            "Unknown": [
+                "Desconocido"
+            ],
+            "Unknown error occurred": [
+                "Error desconocido"
+            ],
+            "Update": [
+                "Actualizaci\u00f3n"
+            ],
+            "Updating\u2026": [
+                "La actualizaci\u00f3n de..."
+            ],
+            "We couldn't find the return request you were looking for.": [
+                "No hemos podido encontrar la solicitud de devoluci\u00f3n que usted estaba buscando."
+            ],
+            "Write customer's address": [
+                "Escribir la direcci\u00f3n del cliente"
+            ],
+            "Write customer's city": [
+                "Escribir al cliente de la ciudad"
+            ],
+            "Write customer's email address": [
+                "Escritura de los clientes la direcci\u00f3n de correo electr\u00f3nico"
+            ],
+            "Write customer's first name": [
+                "De escritura del cliente primer nombre"
+            ],
+            "Write customer's last name": [
+                "De escritura del cliente apellido"
+            ],
+            "Write customer's phone number": [
+                "Escribir el n\u00famero telef\u00f3nico del cliente"
+            ],
+            "Write customer's postcode": [
+                "Escribir el c\u00f3digo postal del cliente"
+            ],
+            "You are about to remove \"%s\" from this order. This will recalculate order totals and cannot be undone.": [
+                "Est\u00e1s a punto de eliminar \"%s\" a partir de este orden. Este volver\u00e1 a calcular totales del pedido y no se puede deshacer."
+            ],
+            "You don't have permission to access this area.": [
+                "Usted no tiene permiso para acceder a esta \u00e1rea."
+            ]
+        }
+    }
+}

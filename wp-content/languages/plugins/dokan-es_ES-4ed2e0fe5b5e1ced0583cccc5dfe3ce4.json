@@ -1,0 +1,105 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/analytics-report-revenue.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Advanced Filters": [
+                "Filtros Avanzados"
+            ],
+            "All Revenue": [
+                "La Totalidad De Los Ingresos"
+            ],
+            "Check at least two items below to compare": [
+                "Comprobar al menos dos de los siguientes elementos para comparar"
+            ],
+            "Compare": [
+                "Comparar"
+            ],
+            "Coupons": [
+                "Cupones"
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "day": [
+                "d\u00eda",
+                "d\u00edas"
+            ],
+            "Download": [
+                "Descargar",
+                "Descargas"
+            ],
+            "Full refunds are not deducted from tax or net sales totals": [
+                "Los reembolsos completos no se deducen de los impuestos o de las ventas netas totales"
+            ],
+            "Gross sales": [
+                "Ventas brutas"
+            ],
+            "Net sales": [
+                "Ventas netas"
+            ],
+            "No data for the current search": [
+                "No hay datos para la b\u00fasqueda actual"
+            ],
+            "No data for the selected date range": [
+                "No hay datos para el rango de fecha seleccionado"
+            ],
+            "order": [
+                "el fin de",
+                "los pedidos"
+            ],
+            "Orders": [
+                "Los pedidos"
+            ],
+            "Previous period:": [
+                "Per\u00edodo anterior:"
+            ],
+            "Previous year:": [
+                "A\u00f1o anterior:"
+            ],
+            "Reload": [
+                "Recarga"
+            ],
+            "Returns": [
+                "Devuelve"
+            ],
+            "Revenue": [
+                "Los ingresos"
+            ],
+            "Search by item name": [
+                "B\u00fasqueda por nombre de elemento"
+            ],
+            "Select All": [
+                "Seleccione Todos Los"
+            ],
+            "Shipping": [
+                "Gastos de env\u00edo"
+            ],
+            "Show": [
+                "Mostrar"
+            ],
+            "Taxes": [
+                "Impuestos"
+            ],
+            "There was a problem exporting your %s Report. Please try again.": [
+                "Hubo un problema en la exportaci\u00f3n de sus %s Informe. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "There was an error getting your stats. Please try again.": [
+                "Hubo un error al obtener tus estad\u00edsticas. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "Total sales": [
+                "El Total de ventas"
+            ],
+            "Your %s Report will be emailed to you.": [
+                "Su %s Informe ser\u00e1 enviado por correo electr\u00f3nico."
+            ]
+        }
+    }
+}

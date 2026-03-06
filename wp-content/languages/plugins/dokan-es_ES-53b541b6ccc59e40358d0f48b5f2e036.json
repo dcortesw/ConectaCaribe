@@ -1,0 +1,135 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/vendor-staff/assets/js/dokan-vendor-staff.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Add New Staff": [
+                "A\u00f1adir Nuevo Personal"
+            ],
+            "Are you sure you want to delete this staff member?": [
+                "Est\u00e1s seguro de que desea eliminar este miembro del personal?"
+            ],
+            "Are you sure you want to proceed?": [
+                "Est\u00e1s seguro de que desea continuar?"
+            ],
+            "Back to List": [
+                "Volver a la Lista"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Create": [
+                "Crear"
+            ],
+            "Create Staff": [
+                "Crear Personal"
+            ],
+            "Default permissions applied successfully": [
+                "Los permisos predeterminados aplicado con \u00e9xito"
+            ],
+            "Delete": [
+                "Eliminar"
+            ],
+            "Delete Staff Member": [
+                "Eliminar Miembro Del Personal"
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Edit Staff": [
+                "Edici\u00f3n Personal"
+            ],
+            "Email": [
+                "Correo electr\u00f3nico"
+            ],
+            "Email Address": [
+                "Direcci\u00f3n De Correo Electr\u00f3nico"
+            ],
+            "Failed to apply default permissions": [
+                "Error al aplicar permisos predeterminados"
+            ],
+            "Failed to delete staff": [
+                "Error al eliminar el personal"
+            ],
+            "Failed to update permissions": [
+                "No se ha podido actualizar los permisos"
+            ],
+            "First Name": [
+                "Primer Nombre"
+            ],
+            "First name": [
+                "Primer nombre"
+            ],
+            "Last Name": [
+                "Apellido"
+            ],
+            "Last name": [
+                "Apellido"
+            ],
+            "Manage": [
+                "Administrar"
+            ],
+            "Manage Permissions": [
+                "Administrar Los Permisos"
+            ],
+            "Name": [
+                "Nombre"
+            ],
+            "Permissions updated successfully": [
+                "Permisos actualizado correctamente"
+            ],
+            "Phone": [
+                "Tel\u00e9fono"
+            ],
+            "Please fill in all required fields.": [
+                "Por favor, rellene todos los campos requeridos."
+            ],
+            "Registered Date": [
+                "Fecha Registrada"
+            ],
+            "Reset": [
+                "Reset"
+            ],
+            "Reset Staff Permissions": [
+                "Restablecer Los Permisos Del Personal"
+            ],
+            "Save Permissions": [
+                "Guardar Los Permisos"
+            ],
+            "Saving\u2026": [
+                "Ahorro de..."
+            ],
+            "Staff": [
+                "El personal de la"
+            ],
+            "Staff deleted successfully": [
+                "El personal eliminado correctamente"
+            ],
+            "Staff member created successfully.": [
+                "Miembro del personal creado con \u00e9xito."
+            ],
+            "Staff member updated successfully.": [
+                "Miembro del personal actualizado correctamente."
+            ],
+            "This action is permanent. Once deleted, the staff member\u2019s profile, permissions, and associated records will be permanently removed.": [
+                "Esta acci\u00f3n es permanente. Una vez eliminado, el miembro del personal del perfil, permisos y registros asociados se eliminar\u00e1 de forma permanente."
+            ],
+            "This will restore all permissions to their default permissions.": [
+                "Esto restaurar\u00e1 todos los permisos predeterminados de los permisos."
+            ],
+            "Update": [
+                "Actualizaci\u00f3n"
+            ],
+            "Yes, Reset": [
+                "S\u00ed, Restablecer"
+            ]
+        }
+    }
+}

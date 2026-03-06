@@ -1,0 +1,75 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/mangopay/assets/blocks/payment-support/index.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "+ Add New": [
+                "+ A\u00f1adir Nuevo"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Card Number": [
+                "El N\u00famero De La Tarjeta"
+            ],
+            "Card Type": [
+                "Tipo De Tarjeta"
+            ],
+            "Could not create the MangoPay payment. Please select a registered card or add one.": [
+                "No se pudo crear el MangoPay de pago. Por favor, seleccione una tarjeta registrada o agregar uno."
+            ],
+            "Credit Card": [
+                "Tarjeta De Cr\u00e9dito"
+            ],
+            "Credit Card Type": [
+                "Tipo De Tarjeta De Cr\u00e9dito"
+            ],
+            "CVV": [
+                "CVV"
+            ],
+            "Direct Bank Wire": [
+                "Directo De Banco De Alambre"
+            ],
+            "Direct Debit Web Wire": [
+                "D\u00e9bito Directo En La Web De Alambre"
+            ],
+            "Expiration Date": [
+                "Fecha De Vencimiento"
+            ],
+            "MangoPay": [
+                "MangoPay"
+            ],
+            "No cards found": [
+                "No hay tarjetas de encontrar"
+            ],
+            "Payment Type": [
+                "Tipo De Pago"
+            ],
+            "Processing...": [
+                "Procesamiento de..."
+            ],
+            "Register": [
+                "Registro"
+            ],
+            "Registered Card": [
+                "Tarjeta De Registro"
+            ],
+            "Registering\u2026": [
+                "Registrar..."
+            ],
+            "Select a card": [
+                "Seleccione una tarjeta de"
+            ],
+            "You have not registered a card yet. You can add one below.": [
+                "Usted no se ha registrado una tarjeta todav\u00eda. Usted puede agregar uno a continuaci\u00f3n."
+            ]
+        }
+    }
+}

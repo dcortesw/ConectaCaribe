@@ -1,0 +1,172 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/subscription/assets/js/frontend-components.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "%s your subscription": [
+                "%s de su suscripci\u00f3n"
+            ],
+            "(%1$d %2$s trial)": [
+                "(%1$s %2$s de prueba)otal"
+            ],
+            "Activate": [
+                "Activar"
+            ],
+            "Active": [
+                "Activo"
+            ],
+            "Are you sure you want to proceed?": [
+                "Est\u00e1s seguro de que desea continuar?"
+            ],
+            "As admin you don't need to purchase any subscription package to continue business": [
+                "Como administrador, usted no necesita comprar cualquier paquete de suscripci\u00f3n para continuar los negocios"
+            ],
+            "Buy Now": [
+                "Comprar Ahora"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Cancel Order": [
+                "Cancelar El Pedido"
+            ],
+            "Cancel Subscription": [
+                "Cancelar Suscripci\u00f3n"
+            ],
+            "Canceling subscription might immediately deactivate your current subscription.": [
+                "La cancelaci\u00f3n de la suscripci\u00f3n puede inmediatamente desactivar la suscripci\u00f3n actual."
+            ],
+            "Cancelling this order will prevent further completion of this subscription purchase.": [
+                "La anulaci\u00f3n de esta orden evitar\u00e1 la realizaci\u00f3n de esta compra de suscripci\u00f3n."
+            ],
+            "Close": [
+                "Cerca de"
+            ],
+            "Current Subscription": [
+                "Suscripci\u00f3n Actual"
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "days": [
+                "d\u00edas"
+            ],
+            "Error fetching current subscription details:": [
+                "Error obteniendo la corriente de los detalles de la suscripci\u00f3n:"
+            ],
+            "Error fetching orders:": [
+                "Error de capturar los pedidos de:"
+            ],
+            "Error fetching subscription packages:": [
+                "Error de captura de paquetes de suscripci\u00f3n:"
+            ],
+            "No description listed for the pack.": [
+                "No hay descripci\u00f3n que se indica en el paquete."
+            ],
+            "No short description listed for the pack.": [
+                "No breve descripci\u00f3n que se indica en el paquete."
+            ],
+            "No subscription pack found.": [
+                "No hay suscripci\u00f3n pack encontrado."
+            ],
+            "Non Recurring": [
+                "No Recurrentes"
+            ],
+            "Order": [
+                "El fin de",
+                "Los pedidos"
+            ],
+            "Pay": [
+                "Pagar"
+            ],
+            "Recurring": [
+                "Recurrente"
+            ],
+            "Start Free Trial": [
+                "Iniciar Prueba Gratis"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Subscription": [
+                "Suscripci\u00f3n"
+            ],
+            "Subscription activation error:": [
+                "Suscripci\u00f3n de error de activaci\u00f3n:"
+            ],
+            "Subscription activation failed.": [
+                "Suscripci\u00f3n de activaci\u00f3n de error."
+            ],
+            "Subscription activation successful.": [
+                "Suscripci\u00f3n de activaci\u00f3n exitosa."
+            ],
+            "Subscription cancellation error:": [
+                "Cancelaci\u00f3n de la suscripci\u00f3n de error:"
+            ],
+            "Subscription cancellation failed.": [
+                "Cancelaci\u00f3n de la suscripci\u00f3n de error."
+            ],
+            "Subscription cancellation successful.": [
+                "Cancelaci\u00f3n de la suscripci\u00f3n de \u00e9xito."
+            ],
+            "Subscription Orders": [
+                "Las Solicitudes De Suscripci\u00f3n"
+            ],
+            "Subscription Packages": [
+                "Paquetes De Suscripci\u00f3n"
+            ],
+            "Subscription Packs": [
+                "Paquetes De Suscripci\u00f3n"
+            ],
+            "Switch Pack": [
+                "Interruptor Pack"
+            ],
+            "The intended %1$s subscription is inactive due to payment failure. %2$sPay Now%3$s to activate it again.": [
+                "La intenci\u00f3n de %1$s de suscripci\u00f3n est\u00e1 inactivo debido a la falta de pago. %2$esterilizaci\u00f3n Ahora%3$s para activarlo de nuevo."
+            ],
+            "Total": [
+                "Total"
+            ],
+            "Unknown error": [
+                "Error desconocido"
+            ],
+            "unlimited": [
+                "ilimitado"
+            ],
+            "unlimited days": [
+                "d\u00edas ilimitados"
+            ],
+            "View": [
+                "Ver"
+            ],
+            "Warning Message": [
+                "Mensaje De Advertencia"
+            ],
+            "Yes, Cancel": [
+                "S\u00ed, Cancelar"
+            ],
+            "You are already under a recurring subscription plan. To switch pack, you need to cancel it first.": [
+                "Ya se encuentra bajo una suscripci\u00f3n peri\u00f3dica del plan. Para cambiar de pack, debe cancelar primero."
+            ],
+            "You are using %s package. Package details are given bolow:": [
+                "Usted est\u00e1 usando %s paquete. Detalles del paquete se dan bolow:"
+            ],
+            "You don't have an active subscription.": [
+                "Usted no tiene una suscripci\u00f3n activa."
+            ],
+            "Your Pack": [
+                "Su Pack"
+            ],
+            "Your subscription has been cancelled! However, it is still active till %s.": [
+                "Tu suscripci\u00f3n ha sido cancelada! Sin embargo, a\u00fan est\u00e1 activo hasta %s."
+            ]
+        }
+    }
+}

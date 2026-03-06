@@ -1,0 +1,280 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/table-rate-shipping/assets/js/table-rate-shipping-vendor.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "% cost": [
+                "% costo"
+            ],
+            "%1$s cost": [
+                "%1$s costo"
+            ],
+            "A shipping zone is a geographic region where a certain set of shipping methods are offered. We will match a customer to a single zone using their shipping address and present the shipping methods within that zone to them.": [
+                "Una zona de env\u00edo es una regi\u00f3n geogr\u00e1fica en donde un determinado conjunto de m\u00e9todos de env\u00edo se ofrecen. Vamos a coincidir con un cliente a una \u00fanica zona utilizando su direcci\u00f3n de env\u00edo y el presente de los m\u00e9todos de env\u00edo dentro de la zona para ellos."
+            ],
+            "Abort": [
+                "Abortar"
+            ],
+            "Add Shipping Rate": [
+                "A\u00f1adir El Precio De Env\u00edo"
+            ],
+            "Any class": [
+                "Cualquier clase"
+            ],
+            "Are you sure you want to delete the selected shipping rate(s)? This action cannot be undone and may affect how shipping is calculated for your customers.": [
+                "Est\u00e1 usted seguro de que quiere eliminar el costo de env\u00edo(s)? Esta acci\u00f3n no se puede deshacer y puede afectar a la forma de env\u00edo es calculado para sus clientes."
+            ],
+            "Bottom and top range for the selected condition.": [
+                "Rango inferior y superior para la condici\u00f3n seleccionada."
+            ],
+            "Break": [
+                "Romper"
+            ],
+            "Break at this point. For per-order rates, no rates other than this will be offered. For calculated rates, this will stop any further rates being matched.": [
+                "Romper en este punto. Por orden de tarifas, tasas no es otro que este va a ser ofrecidos. Para calcularon las tasas, esto evitar\u00e1 que cualquier otra en las tasas de concordancia."
+            ],
+            "Calculated rates per item": [
+                "Se calcularon los \u00edndices de cada art\u00edculo"
+            ],
+            "Calculated rates per line item": [
+                "Se calcularon los \u00edndices por cada l\u00ednea de pedido"
+            ],
+            "Calculated rates per shipping class": [
+                "Calcula las tarifas por env\u00edo de clase"
+            ],
+            "Calculation Type": [
+                "Tipo De C\u00e1lculo"
+            ],
+            "Class Priorities": [
+                "Clase Prioridades"
+            ],
+            "Click Here": [
+                "Haga Clic Aqu\u00ed"
+            ],
+            "Condition": [
+                "Condici\u00f3n"
+            ],
+            "Condition vs. destination.": [
+                "Condici\u00f3n frente de destino."
+            ],
+            "Confirm Shipping Rate Deletion": [
+                "Confirmar El Env\u00edo A La Tasa De Eliminaci\u00f3n"
+            ],
+            "Cost for shipping the order, including tax.": [
+                "Costo para el env\u00edo de la orden, incluyendo los impuestos."
+            ],
+            "Cost per item, including tax.": [
+                "El costo por elemento, incluyendo impuestos."
+            ],
+            "Cost per weight unit.": [
+                "El costo por unidad de peso."
+            ],
+            "Default": [
+                "Por defecto"
+            ],
+            "Define your table rates here in order of priority.": [
+                "Definir la tabla de las tasas de aqu\u00ed en orden de prioridad."
+            ],
+            "Delete Selected Rows": [
+                "Eliminar Las Filas Seleccionadas"
+            ],
+            "Delete Table Rate": [
+                "Eliminar De La Tabla De Tasa De",
+                "Eliminar De La Tabla De Tasas De"
+            ],
+            "Draggable shipping rates.": [
+                "La posibilidad de arrastrar las tarifas de env\u00edo."
+            ],
+            "Duplicate Selected Rows": [
+                "Duplicar Las Filas Seleccionadas"
+            ],
+            "Enable this option to disable all rates/this shipping method if this row matches any item/line/class being quoted.": [
+                "Active esta opci\u00f3n para desactivar todas las tasas/este m\u00e9todo de env\u00edo si esta fila coincide con cualquier elemento de l\u00ednea//clase que se cita."
+            ],
+            "Enter abort reason": [
+                "Introduzca abortar raz\u00f3n"
+            ],
+            "Enter method title": [
+                "Introduzca el m\u00e9todo de t\u00edtulo"
+            ],
+            "Enter shipping label": [
+                "Introduzca la etiqueta de env\u00edo"
+            ],
+            "Error deleting shipping rates": [
+                "Error al eliminar las tarifas de env\u00edo"
+            ],
+            "Error loading table rate settings": [
+                "Error de carga de la tabla de configuraci\u00f3n de la velocidad de"
+            ],
+            "Error loading table rates": [
+                "Error al cargar la tabla de tarifas"
+            ],
+            "Error saving table rates": [
+                "Error al guardar la tabla de tarifas"
+            ],
+            "Error updating settings": [
+                "Error al actualizar la configuraci\u00f3n"
+            ],
+            "Handling Fee": [
+                "La Cuota De Manejo"
+            ],
+            "Handling Fee Per Class": [
+                "La Cuota De Manejo Por Clase"
+            ],
+            "Handling Fee Per Item": [
+                "La Cuota De Manejo Por Art\u00edculo"
+            ],
+            "Handling Fee Per Line Item": [
+                "La Cuota De Manejo Por Cada L\u00ednea De Pedido"
+            ],
+            "Handling Fee Per Order": [
+                "La Cuota De Manejo Por Pedido"
+            ],
+            "If there are a mix of classes then the class with the lowest number priority (defined above) will be used.": [
+                "Si hay una combinaci\u00f3n de clases de la clase con el n\u00famero m\u00e1s bajo de prioridad (definida anteriormente) que ser\u00e1 utilizado."
+            ],
+            "Item cost": [
+                "El costo del art\u00edculo"
+            ],
+            "Item count": [
+                "N\u00famero de art\u00edculo"
+            ],
+            "Item count (same class)": [
+                "N\u00famero de elemento (misma clase)"
+            ],
+            "Label": [
+                "Etiqueta"
+            ],
+            "Label for the shipping method which the user will be presented.": [
+                "Etiqueta para el m\u00e9todo de env\u00edo que se le presenta al usuario."
+            ],
+            "Maximum Cost Per Class": [
+                "Coste M\u00e1ximo Por Clase"
+            ],
+            "Maximum Cost Per Item": [
+                "Coste M\u00e1ximo Por Elemento"
+            ],
+            "Maximum Cost Per Line Item": [
+                "Coste M\u00e1ximo Por Elemento De L\u00ednea"
+            ],
+            "Maximum Cost Per Order": [
+                "Coste M\u00e1ximo Por Orden De"
+            ],
+            "Maximum Shipping Cost": [
+                "El M\u00e1ximo Costo De Env\u00edo"
+            ],
+            "Method Title": [
+                "M\u00e9todo De T\u00edtulo"
+            ],
+            "Min-Max": [
+                "Min-Max"
+            ],
+            "Minimum Cost Per Class": [
+                "Costo M\u00ednimo Por Clase"
+            ],
+            "Minimum Cost Per Item": [
+                "Coste M\u00ednimo Por Art\u00edculo"
+            ],
+            "Minimum Cost Per Line Item": [
+                "Costo M\u00ednimo Por L\u00ednea De Pedido"
+            ],
+            "Minimum Cost Per Order": [
+                "Coste M\u00ednimo Por Pedido"
+            ],
+            "n/a": [
+                "n/a"
+            ],
+            "No class": [
+                "No hay clase"
+            ],
+            "No shipping rates found": [
+                "No hay tarifas de env\u00edo encontrado"
+            ],
+            "No, I will enter costs below exclusive of tax": [
+                "No, voy a entrar en los costos de abajo exclusivo de impuestos"
+            ],
+            "None": [
+                "Ninguno"
+            ],
+            "Per Order": [
+                "Por Pedido"
+            ],
+            "Percentage of total to charge.": [
+                "Porcentaje del total de la carga."
+            ],
+            "Price": [
+                "Precio"
+            ],
+            "Priorities not set yet.": [
+                "Las prioridades no se establece a\u00fan."
+            ],
+            "Priority": [
+                "Prioridad"
+            ],
+            "Rates": [
+                "Las tasas de"
+            ],
+            "Row cost": [
+                "Fila costo"
+            ],
+            "Save Changes": [
+                "Guardar Los Cambios"
+            ],
+            "Save Shipping Rates": [
+                "Guardar Las Tarifas De Env\u00edo"
+            ],
+            "Selected shipping rates deleted successfully": [
+                "Selecciona las tarifas de env\u00edo eliminado correctamente"
+            ],
+            "Set priorities for shipping classes.": [
+                "Establecer prioridades para el env\u00edo de las clases."
+            ],
+            "Settings updated successfully": [
+                "Configuraci\u00f3n actualizada"
+            ],
+            "Shipping Class": [
+                "Env\u00edo De La Clase"
+            ],
+            "Shipping class this rate applies to.": [
+                "Env\u00edo clase de esta tasa se aplica a."
+            ],
+            "Shipping Settings": [
+                "Configuraci\u00f3n De Env\u00edo"
+            ],
+            "Table Rates": [
+                "Tabla De Tarifas"
+            ],
+            "Table rates saved successfully": [
+                "Tabla de tasas de guardado correctamente"
+            ],
+            "Tax included in shipping costs": [
+                "Impuesto incluido en los gastos de env\u00edo"
+            ],
+            "Tax Status": [
+                "Fiscal De Estado De La"
+            ],
+            "Taxable": [
+                "Imponible"
+            ],
+            "This is where you define your table rates which are applied to an order.": [
+                "Aqu\u00ed es donde puede definir la tabla de tasas que se aplican a una orden."
+            ],
+            "Weight": [
+                "Peso"
+            ],
+            "When calculating shipping, the cart contents will be searched for all shipping classes. If all product shipping classes are identical, the corresponding class will be used.": [
+                "A la hora de calcular el env\u00edo, el contenido de los carros se han buscado todos los gastos de env\u00edo clases. Si todos los productos de env\u00edo clases son id\u00e9nticos, la clase correspondiente se utilizar\u00e1."
+            ],
+            "Yes, I will enter costs below inclusive of tax": [
+                "S\u00ed, voy a entrar por debajo de los costos de impuestos incluidos"
+            ]
+        }
+    }
+}

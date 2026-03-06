@@ -1,0 +1,66 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/analytics-report-statements.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "%s - %s": [
+                "%s - %s"
+            ],
+            "--": [
+                "--"
+            ],
+            "Balance": [
+                "Equilibrio"
+            ],
+            "Balance Date": [
+                "Fecha Del Balance"
+            ],
+            "Credit": [
+                "De cr\u00e9dito"
+            ],
+            "Debit": [
+                "De d\u00e9bito"
+            ],
+            "Export Statement": [
+                "Instrucci\u00f3n De Exportaci\u00f3n"
+            ],
+            "Failed to export statement": [
+                "No pudo instrucci\u00f3n de exportaci\u00f3n"
+            ],
+            "Failed to fetch statement data": [
+                "No pudo instrucci\u00f3n de captura de datos"
+            ],
+            "Failed to fetch summary data": [
+                "Error al recuperar los datos de resumen"
+            ],
+            "ID": [
+                "ID"
+            ],
+            "Statement exported successfully": [
+                "Declaraci\u00f3n exportado con \u00e9xito"
+            ],
+            "Statement range:": [
+                "Declaraci\u00f3n de la gama:"
+            ],
+            "Total Credit": [
+                "El Total De Cr\u00e9dito"
+            ],
+            "Total Debit": [
+                "Total De D\u00e9bito"
+            ],
+            "Transaction Date": [
+                "Fecha De La Transacci\u00f3n"
+            ],
+            "Type": [
+                "Tipo de"
+            ]
+        }
+    }
+}

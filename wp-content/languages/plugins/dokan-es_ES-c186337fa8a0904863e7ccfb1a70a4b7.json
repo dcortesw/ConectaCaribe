@@ -1,0 +1,242 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/dokan-vendor-dashboard-coupon.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Add New Coupon": [
+                "A\u00f1adir Un Nuevo Cup\u00f3n."
+            ],
+            "Admin Shared": [
+                "De Administraci\u00f3n Compartida"
+            ],
+            "Allow free shipping": [
+                "Permitir el env\u00edo gratuito"
+            ],
+            "Amount": [
+                "Cantidad"
+            ],
+            "Amount Deduct From": [
+                "Cantidad A Deducir De"
+            ],
+            "Are you sure to delete?": [
+                "Seguro de borrar?"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Categories": [
+                "Categor\u00edas"
+            ],
+            "Categories Exclude": [
+                "Excluir Categor\u00edas"
+            ],
+            "Check this box if the coupon grants free shipping. A free shipping method must be enabled in your shipping zone and be set to require \"a valid free shipping coupon\".": [
+                "Marque esta casilla si el cup\u00f3n de subvenciones de env\u00edo gratis. Gratis un m\u00e9todo de env\u00edo debe estar habilitado en su zona de env\u00edo y se establece para exigir \"un v\u00e1lido el env\u00edo gratuito de cup\u00f3n\"."
+            ],
+            "Check this box if the coupon should not apply to items on sale.\nPer-item coupons will only work if the item is not on sale. Per-cart coupons will only work if there are no sale items in the cart.": [
+                "Marque esta casilla si el cup\u00f3n no se deber\u00eda aplicar a los art\u00edculos en venta. Por elemento cupones s\u00f3lo funcionar\u00e1 si el elemento no est\u00e1 en venta. Por carrito de cupones s\u00f3lo funciona si no hay venta de art\u00edculos en el carrito."
+            ],
+            "Check this box if you want to show this coupon in store page.": [
+                "Active esta casilla de verificaci\u00f3n si desea mostrar este cup\u00f3n en la p\u00e1gina de la tienda."
+            ],
+            "Coupon": [
+                "Cup\u00f3n",
+                "Cupones"
+            ],
+            "Coupon Amount": [
+                "Cup\u00f3n Cantidad"
+            ],
+            "Coupon amount must be greater than 0": [
+                "Cup\u00f3n de la cantidad debe ser mayor que 0"
+            ],
+            "Coupon Code": [
+                "C\u00f3digo De Cup\u00f3n"
+            ],
+            "Coupon created successfully.": [
+                "Cup\u00f3n creado con \u00e9xito."
+            ],
+            "Coupon deleted successfully": [
+                "Cup\u00f3n eliminado correctamente"
+            ],
+            "Coupon not found": [
+                "Cup\u00f3n no se encuentra"
+            ],
+            "Coupon Title": [
+                "Cup\u00f3n T\u00edtulo"
+            ],
+            "Coupon updated successfully.": [
+                "Cup\u00f3n actualizado correctamente."
+            ],
+            "Coupons": [
+                "Cupones"
+            ],
+            "Create": [
+                "Crear"
+            ],
+            "Create Coupon": [
+                "Crear Cup\u00f3n"
+            ],
+            "Date cannot be in the past": [
+                "La fecha no puede ser en el pasado"
+            ],
+            "Date should be in the future": [
+                "La fecha debe ser en el futuro"
+            ],
+            "Delete": [
+                "Eliminar"
+            ],
+            "Delete Coupon": [
+                "Eliminar Cup\u00f3n"
+            ],
+            "Deleting this coupon will remove it permanently also it will impact in places where this coupon is used.": [
+                "La eliminaci\u00f3n de este cup\u00f3n va a eliminar permanentemente, tambi\u00e9n tendr\u00e1 un impacto en los lugares donde este cup\u00f3n se utiliza."
+            ],
+            "Description": [
+                "Descripci\u00f3n"
+            ],
+            "Discount Type": [
+                "Tipo De Descuento"
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Edit Coupon": [
+                "Edici\u00f3n De Cup\u00f3n"
+            ],
+            "Email Restrictions": [
+                "Correo Electr\u00f3nico Restricciones"
+            ],
+            "Enter coupon amount": [
+                "Introduzca cup\u00f3n cantidad"
+            ],
+            "Enter coupon title": [
+                "Introduzca cup\u00f3n t\u00edtulo"
+            ],
+            "Enter email addresses": [
+                "Introduzca las direcciones de correo electr\u00f3nico"
+            ],
+            "Enter minimum coupon amount": [
+                "Introduzca m\u00ednima cantidad de cup\u00f3n"
+            ],
+            "Error": [
+                "Error"
+            ],
+            "Exclude Products": [
+                "Excluir Los Productos"
+            ],
+            "Exclude Sale Items": [
+                "Excluir A La Venta De Art\u00edculos"
+            ],
+            "Expire Date": [
+                "La Fecha De Caducidad"
+            ],
+            "Expiry Date": [
+                "Fecha De Caducidad"
+            ],
+            "Failed to delete coupon": [
+                "Error al eliminar el cup\u00f3n"
+            ],
+            "Failed to fetch coupons": [
+                "Error al recuperar los cupones"
+            ],
+            "Failed to save coupon": [
+                "Error al guardar el cup\u00f3n"
+            ],
+            "Fixed cart discount": [
+                "Fijo carrito de descuento"
+            ],
+            "Fixed product discount": [
+                "Producto fijo de descuento"
+            ],
+            "Marketplace Coupons": [
+                "Mercado De Cupones"
+            ],
+            "Minimum Amount": [
+                "Cantidad M\u00ednima"
+            ],
+            "My Coupons": [
+                "Mis Cupones"
+            ],
+            "No options found": [
+                "No hay opciones"
+            ],
+            "Percentage discount": [
+                "Porcentaje de descuento"
+            ],
+            "Percentage discount cannot exceed 100%": [
+                "Porcentaje de descuento no puede superar el 100%"
+            ],
+            "Please enter a valid number": [
+                "Por favor, introduzca un n\u00famero v\u00e1lido"
+            ],
+            "Please fix the errors in the form.": [
+                "Por favor corrija los errores en el formulario."
+            ],
+            "Please specify any product or category": [
+                "Por favor, especifique cualquier producto o categor\u00eda"
+            ],
+            "Product": [
+                "Producto",
+                "Productos"
+            ],
+            "Search categories": [
+                "Categor\u00edas de b\u00fasqueda"
+            ],
+            "Search for a product\u2026": [
+                "B\u00fasqueda de un producto..."
+            ],
+            "Search for products": [
+                "B\u00fasqueda de productos"
+            ],
+            "Select categories": [
+                "Seleccione las categor\u00edas"
+            ],
+            "Select categories to exclude": [
+                "Seleccione las categor\u00edas para excluir"
+            ],
+            "Show on store": [
+                "Mostrar en la tienda"
+            ],
+            "The coupon you are looking for does not exist.": [
+                "El cup\u00f3n que est\u00e1 buscando no existe."
+            ],
+            "This field is required": [
+                "Este campo es obligatorio"
+            ],
+            "Type at least 3 characters to search": [
+                "Escriba al menos 3 caracteres para buscar"
+            ],
+            "Update": [
+                "Actualizaci\u00f3n"
+            ],
+            "Usage": [
+                "El uso de"
+            ],
+            "Usage Limit": [
+                "L\u00edmite De Uso"
+            ],
+            "Usage Limit Per User": [
+                "L\u00edmite De Uso Por Usuario"
+            ],
+            "Validation Error": [
+                "Error De Validaci\u00f3n"
+            ],
+            "Value cannot be negative": [
+                "El valor no puede ser negativo"
+            ],
+            "Value should be greater than or equal to %s": [
+                "Valor debe ser mayor que o igual a %s"
+            ],
+            "Value should be less than or equal to %s": [
+                "El valor debe ser menor o igual a %s"
+            ]
+        }
+    }
+}

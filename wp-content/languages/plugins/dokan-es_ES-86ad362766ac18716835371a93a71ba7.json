@@ -1,0 +1,186 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/analytics-report-downloads.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "(Deleted)": [
+                "(Suprimido)"
+            ],
+            "<title>IP Address</title> <rule/> <filter/>": [
+                "<title>Direcci\u00f3n IP</title> <rule/> <filter/>"
+            ],
+            "<title>Order #</title> <rule/> <filter/>": [
+                "<title>N.\u00ba de pedido</title> <rule/> <filter/>"
+            ],
+            "<title>Product</title> <rule/> <filter/>": [
+                "<title>Producto</title> <rule/> <filter/>"
+            ],
+            "<title>Username</title> <rule/> <filter />": [
+                "<title>Nombre de usuario</title> <rule/> <filter />"
+            ],
+            "Advanced filters": [
+                "Filtros avanzados"
+            ],
+            "All downloads": [
+                "Todas las descargas"
+            ],
+            "Check at least two items below to compare": [
+                "Comprobar al menos dos de los siguientes elementos para comparar"
+            ],
+            "Compare": [
+                "Comparar"
+            ],
+            "customer usernames\u0004Excludes": [
+                "Excluye"
+            ],
+            "customer usernames\u0004Includes": [
+                "Incluye"
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "day": [
+                "d\u00eda",
+                "d\u00edas"
+            ],
+            "Download": [
+                "Descargar",
+                "Descargas"
+            ],
+            "Downloads": [
+                "Descargas"
+            ],
+            "File name": [
+                "Nombre de archivo"
+            ],
+            "IP": [
+                "IP"
+            ],
+            "IP Address": [
+                "Direcci\u00f3n IP"
+            ],
+            "IP addresses\u0004Excludes": [
+                "Excluye"
+            ],
+            "IP addresses\u0004Includes": [
+                "Incluye"
+            ],
+            "No data for the current search": [
+                "No hay datos para la b\u00fasqueda actual"
+            ],
+            "No data for the selected date range": [
+                "No hay datos para el rango de fecha seleccionado"
+            ],
+            "Order Number": [
+                "N\u00famero De Pedido"
+            ],
+            "order numbers\u0004Excludes": [
+                "Excluye"
+            ],
+            "order numbers\u0004Includes": [
+                "Incluye"
+            ],
+            "Previous period:": [
+                "Per\u00edodo anterior:"
+            ],
+            "Previous year:": [
+                "A\u00f1o anterior:"
+            ],
+            "Product": [
+                "Producto",
+                "Productos"
+            ],
+            "Product title": [
+                "T\u00edtulo del producto"
+            ],
+            "products\u0004Excludes": [
+                "Excluye"
+            ],
+            "products\u0004Includes": [
+                "Incluye"
+            ],
+            "Reload": [
+                "Recarga"
+            ],
+            "Remove customer username filter": [
+                "Retire del cliente nombre de usuario filtro"
+            ],
+            "Remove IP address filter": [
+                "Quitar filtro de direcci\u00f3n IP"
+            ],
+            "Remove order number filter": [
+                "Quitar el n\u00famero de orden de filtro"
+            ],
+            "Remove product filter": [
+                "Quitar filtro de producto"
+            ],
+            "Search": [
+                "B\u00fasqueda"
+            ],
+            "Search by item name": [
+                "B\u00fasqueda por nombre de elemento"
+            ],
+            "Search customer username": [
+                "B\u00fasqueda de clientes nombre de usuario"
+            ],
+            "Search IP address": [
+                "B\u00fasqueda de la direcci\u00f3n IP"
+            ],
+            "Search order number": [
+                "B\u00fasqueda de n\u00famero de la orden de"
+            ],
+            "Select a customer username filter match": [
+                "Seleccione un cliente nombre de usuario filtro de partido"
+            ],
+            "Select a order number filter match": [
+                "Seleccione un n\u00famero de orden de coincidencia de filtro"
+            ],
+            "Select a product filter match": [
+                "Seleccione un filtro de producto de partido"
+            ],
+            "Select All": [
+                "Seleccione Todos Los"
+            ],
+            "Select an IP address filter match": [
+                "Seleccione un filtro de direcci\u00f3n IP que coincida"
+            ],
+            "Select customer username": [
+                "Seleccione el nombre de usuario del cliente"
+            ],
+            "Select IP address": [
+                "Seleccione la direcci\u00f3n IP"
+            ],
+            "Select order number": [
+                "Seleccione el n\u00famero de orden de"
+            ],
+            "Select product": [
+                "Seleccione el producto"
+            ],
+            "Show": [
+                "Mostrar"
+            ],
+            "TAX": [
+                "De IMPUESTOS"
+            ],
+            "There was a problem exporting your %s Report. Please try again.": [
+                "Hubo un problema en la exportaci\u00f3n de sus %s Informe. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "There was an error getting your stats. Please try again.": [
+                "Hubo un error al obtener tus estad\u00edsticas. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "Username": [
+                "Nombre de usuario"
+            ],
+            "Your %s Report will be emailed to you.": [
+                "Su %s Informe ser\u00e1 enviado por correo electr\u00f3nico."
+            ]
+        }
+    }
+}

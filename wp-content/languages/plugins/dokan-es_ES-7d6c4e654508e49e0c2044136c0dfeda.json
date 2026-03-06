@@ -1,0 +1,185 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/rma/assets/js/vendor-dashboard.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Access Denied": [
+                "Acceso Denegado"
+            ],
+            "Additional Details": [
+                "Detalles Adicionales"
+            ],
+            "Already send refund request. Wait for admin approval": [
+                "Ya env\u00ede la solicitud de reembolso. Espere a que la aprobaci\u00f3n de la administraci\u00f3n"
+            ],
+            "Are you sure you want to continue?": [
+                "Est\u00e1 seguro de que desea continuar?"
+            ],
+            "by": [
+                "por"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Change Status": [
+                "Cambio De Estado"
+            ],
+            "Conversations": [
+                "Las conversaciones"
+            ],
+            "Coupon": [
+                "Cup\u00f3n",
+                "Cupones"
+            ],
+            "Customer Name:": [
+                "Nombre Del Cliente:"
+            ],
+            "Delete": [
+                "Eliminar"
+            ],
+            "Details": [
+                "Detalles"
+            ],
+            "Failed to delete request": [
+                "Error al eliminar la solicitud de"
+            ],
+            "Failed to send message": [
+                "Error al enviar el mensaje"
+            ],
+            "Failed to send refund request": [
+                "Error al enviar la solicitud de reembolso"
+            ],
+            "Failed to send store credit coupon": [
+                "Error al enviar un cr\u00e9dito de la tienda de cup\u00f3n"
+            ],
+            "Failed to update status": [
+                "Error al actualizar el estado de"
+            ],
+            "Last Updated": [
+                "\u00daltima Actualizaci\u00f3n"
+            ],
+            "Last Updated:": [
+                "\u00daltima Actualizaci\u00f3n:"
+            ],
+            "No conversations found": [
+                "No hay conversaciones encontrado"
+            ],
+            "on": [
+                "en"
+            ],
+            "Order ID:": [
+                "IDENTIFICACI\u00d3N de la orden:"
+            ],
+            "Product": [
+                "Producto",
+                "Productos"
+            ],
+            "Products": [
+                "Productos"
+            ],
+            "Products:": [
+                "Productos:"
+            ],
+            "Qty": [
+                "Cant."
+            ],
+            "Reason": [
+                "La raz\u00f3n"
+            ],
+            "Reason Details": [
+                "La Raz\u00f3n Detalles"
+            ],
+            "Refund": [
+                "Reembolso"
+            ],
+            "Refund sent successfully": [
+                "Reembolso enviado con \u00e9xito"
+            ],
+            "Request Type:": [
+                "Tipo De Solicitud:"
+            ],
+            "Request(s) deleted successfully": [
+                "Requerimiento(s) eliminado correctamente"
+            ],
+            "Return Request": [
+                "Solicitud De Devoluci\u00f3n"
+            ],
+            "Return Request Not Available": [
+                "Solicitud De Devoluci\u00f3n No Disponible"
+            ],
+            "Return Requests": [
+                "Las Solicitudes De Devoluci\u00f3n"
+            ],
+            "Return to List": [
+                "Volver a la Lista"
+            ],
+            "Send Coupon": [
+                "Enviar Cup\u00f3n"
+            ],
+            "Send Message": [
+                "Enviar Mensaje"
+            ],
+            "Send Refund": [
+                "Enviar Reembolso"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Status updated successfully": [
+                "Estado actualizado correctamente"
+            ],
+            "Store Credit": [
+                "Cr\u00e9dito De La Tienda"
+            ],
+            "Store credit coupon sent successfully": [
+                "Cr\u00e9dito de la tienda cup\u00f3n enviado con \u00e9xito"
+            ],
+            "Tax": [
+                "De impuestos"
+            ],
+            "Tax Credit": [
+                "Cr\u00e9dito Fiscal"
+            ],
+            "Tax Refund": [
+                "Reembolso De Impuestos"
+            ],
+            "This action will permanently %1$sdelete%2$s this %3$s request and cannot be undone.": [
+                "Esta acci\u00f3n de forma permanente %1$sdelete%2$s %3$s solicitud y no se puede deshacer."
+            ],
+            "Total": [
+                "Total"
+            ],
+            "Total Amount:": [
+                "Importe Total:"
+            ],
+            "Total Refund": [
+                "Reembolso Total"
+            ],
+            "Type": [
+                "Tipo de"
+            ],
+            "Type your message here": [
+                "Escriba aqu\u00ed su mensaje"
+            ],
+            "Update": [
+                "Actualizaci\u00f3n"
+            ],
+            "View": [
+                "Ver"
+            ],
+            "We couldn't find the return request you were looking for.": [
+                "No hemos podido encontrar la solicitud de devoluci\u00f3n que usted estaba buscando."
+            ],
+            "You don't have permission to access this area.": [
+                "Usted no tiene permiso para acceder a esta \u00e1rea."
+            ]
+        }
+    }
+}

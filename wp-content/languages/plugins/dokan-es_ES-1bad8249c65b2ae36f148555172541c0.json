@@ -1,0 +1,321 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "assets/js/analytics-report-orders.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            " Customer": [
+                "Cliente",
+                " Clientes"
+            ],
+            "%1$s\u00d7 %2$s": [
+                "%1$s\u00d7 %2$s"
+            ],
+            "<title>Coupon code</title> <rule/> <filter/>": [
+                "<title>C\u00f3digo promocional</title> <rule/> <filter/>"
+            ],
+            "<title>Customer is</title> <filter/>": [
+                "<title>El cliente es</title> <filter/>"
+            ],
+            "<title>Order status</title> <rule/> <filter/>": [
+                "<title>Estado del pedido</title> <rule/> <filter/>"
+            ],
+            "<title>Product attribute</title> <rule/> <filter/>": [
+                "<title>Atributo del producto</title> <rule/> <filter/>"
+            ],
+            "<title>Product variation</title> <rule/> <filter/>": [
+                "<title>Variaci\u00f3n del producto</title> <rule/> <filter/>"
+            ],
+            "<title>Product</title> <rule/> <filter/>": [
+                "<title>Producto</title> <rule/> <filter/>"
+            ],
+            "<title>Refund</title> <filter/>": [
+                "<title>Reembolso</title> <filter/>"
+            ],
+            "<title>Tax Rate</title> <rule/> <filter/>": [
+                "<title>Tipo impositivo</title> <rule/> <filter/>"
+            ],
+            "Advanced filters": [
+                "Filtros avanzados"
+            ],
+            "All": [
+                "Todos"
+            ],
+            "All orders": [
+                "Todos los pedidos"
+            ],
+            "Attribution": [
+                "Atribuci\u00f3n"
+            ],
+            "Average items per order": [
+                "El promedio de art\u00edculos por pedido"
+            ],
+            "Average order value": [
+                "El promedio de valor del pedido"
+            ],
+            "Check at least two items below to compare": [
+                "Comprobar al menos dos de los siguientes elementos para comparar"
+            ],
+            "Compare": [
+                "Comparar"
+            ],
+            "Coupon": [
+                "Cup\u00f3n",
+                "Cupones"
+            ],
+            "Coupon code": [
+                "C\u00f3digo de cup\u00f3n"
+            ],
+            "coupon code\u0004Excludes": [
+                "Excluye"
+            ],
+            "coupon code\u0004Includes": [
+                "Incluye"
+            ],
+            "Coupon(s)": [
+                "Cup\u00f3n(s)"
+            ],
+            "Coupons": [
+                "Cupones"
+            ],
+            "Customer": [
+                "Cliente"
+            ],
+            "Customer type": [
+                "Tipo de cliente"
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "Download": [
+                "Descargar",
+                "Descargas"
+            ],
+            "Fully refunded": [
+                "Totalmente reembolsado"
+            ],
+            "Item sold": [
+                "Art\u00edculo vendido",
+                "Los art\u00edculos vendidos"
+            ],
+            "Items sold": [
+                "Los art\u00edculos vendidos"
+            ],
+            "Net sales": [
+                "Ventas netas"
+            ],
+            "net sales": [
+                "ventas netas"
+            ],
+            "New": [
+                "Nuevo"
+            ],
+            "No data for the current search": [
+                "No hay datos para la b\u00fasqueda actual"
+            ],
+            "No data for the selected date range": [
+                "No hay datos para el rango de fecha seleccionado"
+            ],
+            "None": [
+                "Ninguno"
+            ],
+            "Order": [
+                "El fin de",
+                "Los pedidos"
+            ],
+            "Order Number": [
+                "N\u00famero De Pedido"
+            ],
+            "Order status": [
+                "Estado de la orden de"
+            ],
+            "order status\u0004Is": [
+                "Es"
+            ],
+            "order status\u0004Is Not": [
+                "No Es"
+            ],
+            "Orders": [
+                "Los pedidos"
+            ],
+            "Partially refunded": [
+                "Parcialmente reembolsados"
+            ],
+            "Previous period:": [
+                "Per\u00edodo anterior:"
+            ],
+            "Previous year:": [
+                "A\u00f1o anterior:"
+            ],
+            "Product": [
+                "Producto",
+                "Productos"
+            ],
+            "Product attribute": [
+                "Atributo del producto"
+            ],
+            "product attribute\u0004Is": [
+                "Es"
+            ],
+            "product attribute\u0004Is Not": [
+                "No Es"
+            ],
+            "Product variation": [
+                "La variaci\u00f3n del producto"
+            ],
+            "Product(s)": [
+                "Producto(s)"
+            ],
+            "Products": [
+                "Productos"
+            ],
+            "products\u0004Excludes": [
+                "Excluye"
+            ],
+            "products\u0004Includes": [
+                "Incluye"
+            ],
+            "Refund": [
+                "Reembolso"
+            ],
+            "Reload": [
+                "Recarga"
+            ],
+            "Remove coupon filter": [
+                "Quitar filtro de cup\u00f3n"
+            ],
+            "Remove customer filter": [
+                "Quitar filtro cliente"
+            ],
+            "Remove order status filter": [
+                "Quitar el fin de filtro de estado"
+            ],
+            "Remove product attribute filter": [
+                "Quitar el atributo de producto de filtro de"
+            ],
+            "Remove product filter": [
+                "Quitar filtro de producto"
+            ],
+            "Remove product variation filter": [
+                "Quitar el producto de la variaci\u00f3n de filtro"
+            ],
+            "Remove refund filter": [
+                "Quitar filtro de reembolso"
+            ],
+            "Remove tax rate filter": [
+                "Eliminar la tasa de impuestos de filtro"
+            ],
+            "Returning": [
+                "Volviendo"
+            ],
+            "Search by item name": [
+                "B\u00fasqueda por nombre de elemento"
+            ],
+            "Search coupons": [
+                "La b\u00fasqueda de cupones"
+            ],
+            "Search product attributes": [
+                "La b\u00fasqueda de los atributos del producto"
+            ],
+            "Search product variations": [
+                "La b\u00fasqueda de variantes de producto"
+            ],
+            "Search products": [
+                "B\u00fasqueda de productos"
+            ],
+            "Search tax rates": [
+                "La b\u00fasqueda de las tasas de impuestos"
+            ],
+            "Select a coupon filter match": [
+                "Seleccione un cup\u00f3n de coincidencia de filtro de"
+            ],
+            "Select a customer filter match": [
+                "Seleccione un filtro cliente partido"
+            ],
+            "Select a customer type": [
+                "Seleccione un tipo de cliente"
+            ],
+            "Select a product attribute filter match": [
+                "Seleccione un atributo de producto de filtro de partido"
+            ],
+            "Select a product filter match": [
+                "Seleccione un filtro de producto de partido"
+            ],
+            "Select a product variation filter match": [
+                "Seleccione un producto de la variaci\u00f3n de la coincidencia de filtro"
+            ],
+            "Select a refund filter match": [
+                "Seleccione un reembolso de coincidencia de filtro de"
+            ],
+            "Select a refund type": [
+                "Seleccione un tipo de reembolso"
+            ],
+            "Select a tax rate filter match": [
+                "Seleccione una tasa de impuestos de coincidencia de filtro de"
+            ],
+            "Select All": [
+                "Seleccione Todos Los"
+            ],
+            "Select an order status": [
+                "Seleccione un estado de la orden de"
+            ],
+            "Select an order status filter match": [
+                "Seleccione un estado de la orden de coincidencia de filtro"
+            ],
+            "Select attributes": [
+                "Seleccione los atributos de"
+            ],
+            "Select coupon codes": [
+                "Seleccione los c\u00f3digos de cup\u00f3n"
+            ],
+            "Select products": [
+                "Seleccionar los productos de"
+            ],
+            "Select tax rates": [
+                "Seleccione las tasas de impuestos"
+            ],
+            "Select variation": [
+                "Seleccione variaci\u00f3n"
+            ],
+            "Show": [
+                "Mostrar"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "TAX": [
+                "De IMPUESTOS"
+            ],
+            "Tax rate": [
+                "La tasa de impuestos"
+            ],
+            "tax rate\u0004Excludes": [
+                "Excluye"
+            ],
+            "tax rate\u0004Includes": [
+                "Incluye"
+            ],
+            "There was a problem exporting your %s Report. Please try again.": [
+                "Hubo un problema en la exportaci\u00f3n de sus %s Informe. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "There was an error getting your stats. Please try again.": [
+                "Hubo un error al obtener tus estad\u00edsticas. Por favor, int\u00e9ntelo de nuevo."
+            ],
+            "variations\u0004Excludes": [
+                "Excluye"
+            ],
+            "variations\u0004Includes": [
+                "Incluye"
+            ],
+            "Your %s Report will be emailed to you.": [
+                "Su %s Informe ser\u00e1 enviado por correo electr\u00f3nico."
+            ]
+        }
+    }
+}

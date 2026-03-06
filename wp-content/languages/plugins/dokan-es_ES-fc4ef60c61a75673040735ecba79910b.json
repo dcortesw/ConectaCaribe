@@ -1,0 +1,21 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/razorpay/assets/blocks/payment-support/index.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Pay securely by Credit or Debit card or Internet Banking through Razorpay.": [
+                "Paga de forma segura con tarjeta de Cr\u00e9dito o tarjeta de D\u00e9bito o Banca por Internet a trav\u00e9s de Razorpay."
+            ],
+            "Razorpay": [
+                "Razorpay"
+            ]
+        }
+    }
+}

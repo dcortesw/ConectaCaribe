@@ -1,0 +1,304 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/vendor-subscription-product/assets/js/user-subscription.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Access Expires:": [
+                "Acceso Expira El:"
+            ],
+            "Active": [
+                "Activo"
+            ],
+            "Add": [
+                "Agregar"
+            ],
+            "Add note": [
+                "Agregar nota"
+            ],
+            "Are you sure you want to proceed?": [
+                "Est\u00e1s seguro de que desea continuar?"
+            ],
+            "Billing Address": [
+                "La Direcci\u00f3n De Facturaci\u00f3n"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Cancelled": [
+                "Cancelada"
+            ],
+            "Choose Variable if your product has multiple attributes - like sizes, colors, quality etc": [
+                "Seleccione Variable si su producto tiene varios atributos, como los tama\u00f1os, colores, calidad, etc"
+            ],
+            "Clear": [
+                "Claro"
+            ],
+            "Close": [
+                "Cerca de"
+            ],
+            "Completed": [
+                "Completado"
+            ],
+            "Cost": [
+                "Costo"
+            ],
+            "Coupon(s)": [
+                "Cup\u00f3n(s)"
+            ],
+            "Customer IP:": [
+                "IP del cliente:"
+            ],
+            "Customer note": [
+                "La nota del cliente"
+            ],
+            "Customer:": [
+                "Cliente:"
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "Delete note": [
+                "Borrar la nota"
+            ],
+            "Delete Subscription Note": [
+                "Eliminar Suscripci\u00f3n Nota"
+            ],
+            "Discount": [
+                "Descuento"
+            ],
+            "discount": [
+                "Descuento"
+            ],
+            "Do you want to proceed deleting this subscription note?": [
+                "\u00bfDesea continuar la eliminaci\u00f3n de esta suscripci\u00f3n nota?"
+            ],
+            "Do you want to proceed revoking access to this download?": [
+                "\u00bfDesea continuar revocaci\u00f3n del acceso a la descarga?"
+            ],
+            "Downloadable Product Permission": [
+                "Producto Descargable Permiso"
+            ],
+            "Downloaded:": [
+                "Descargar:"
+            ],
+            "Downloads Remaining:": [
+                "Descargas Restantes:"
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Email:": [
+                "Correo electr\u00f3nico:"
+            ],
+            "End": [
+                "Final"
+            ],
+            "Enter Date": [
+                "Introduce La Fecha"
+            ],
+            "Expired": [
+                "Caducado"
+            ],
+            "Failed": [
+                "Error"
+            ],
+            "Failed to fetch customer": [
+                "No pudo recuperar de los clientes"
+            ],
+            "Filter by Date": [
+                "Filtro por Fecha"
+            ],
+            "Filter by Registered Customer": [
+                "Filtro por Cliente Registrado"
+            ],
+            "General Details": [
+                "Detalles Generales"
+            ],
+            "Grant Access": [
+                "El Acceso A La Subvenci\u00f3n"
+            ],
+            "Grant access successful": [
+                "El acceso a la subvenci\u00f3n \u00e9xito"
+            ],
+            "Granting Access\u2026": [
+                "La Concesi\u00f3n De Acceso..."
+            ],
+            "HH": [
+                "HH"
+            ],
+            "Item": [
+                "Elemento"
+            ],
+            "MM": [
+                "MM"
+            ],
+            "Next Payment": [
+                "El Pr\u00f3ximo Pago"
+            ],
+            "No options": [
+                "No hay opciones"
+            ],
+            "Note added successfully": [
+                "Nota a\u00f1adida correctamente"
+            ],
+            "Note deleted successfully": [
+                "Nota eliminado correctamente"
+            ],
+            "On-hold": [
+                "En espera"
+            ],
+            "Order": [
+                "El fin de",
+                "Los pedidos"
+            ],
+            "Order Date:": [
+                "Fecha Del Pedido:"
+            ],
+            "Order Items": [
+                "Art\u00edculos De La Orden De"
+            ],
+            "Order Number": [
+                "N\u00famero De Pedido"
+            ],
+            "Order Total:": [
+                "Total De La Orden:"
+            ],
+            "Payment": [
+                "Pago"
+            ],
+            "Pending Cancellation": [
+                "Pendientes De Cancelaci\u00f3n"
+            ],
+            "Pending Payment": [
+                "Pendiente De Pago"
+            ],
+            "Phone:": [
+                "Tel\u00e9fono:"
+            ],
+            "Private note": [
+                "Nota privada"
+            ],
+            "Processing": [
+                "Procesamiento de"
+            ],
+            "Qty": [
+                "Cant."
+            ],
+            "Recurring:": [
+                "Recurrente:"
+            ],
+            "Refunded": [
+                "Reembolsado"
+            ],
+            "Related orders": [
+                "Los pedidos relacionados"
+            ],
+            "Relationship": [
+                "Relaci\u00f3n"
+            ],
+            "Revoke": [
+                "Revocar"
+            ],
+            "Revoke Access": [
+                "Revocar El Acceso"
+            ],
+            "Revoke successful": [
+                "Revocar \u00e9xito"
+            ],
+            "Schedule updated.": [
+                "Calendario actualizado."
+            ],
+            "Search": [
+                "B\u00fasqueda"
+            ],
+            "Search failed:": [
+                "Error de b\u00fasqueda:"
+            ],
+            "Search for a downloadable product\u2026": [
+                "B\u00fasqueda de un producto descargable..."
+            ],
+            "Select type": [
+                "Seleccione el tipo de"
+            ],
+            "Shipping": [
+                "Gastos de env\u00edo"
+            ],
+            "Shipping Address": [
+                "Direcci\u00f3n De Env\u00edo"
+            ],
+            "Start": [
+                "Inicio"
+            ],
+            "Status": [
+                "Estado"
+            ],
+            "Subscription": [
+                "Suscripci\u00f3n"
+            ],
+            "Subscription details": [
+                "Los detalles de la suscripci\u00f3n"
+            ],
+            "Subscription Notes": [
+                "Suscripci\u00f3n De Notas"
+            ],
+            "Subscription Schedule": [
+                "Suscripci\u00f3n De Horario"
+            ],
+            "Subscription Status:": [
+                "Estado De La Suscripci\u00f3n:"
+            ],
+            "Tax": [
+                "De impuestos"
+            ],
+            "Tax:": [
+                "Impuestos:"
+            ],
+            "This is the shipping and handling total costs for the order.": [
+                "Este es el de env\u00edo y el manejo de los costos totales por el orden."
+            ],
+            "This is the total discount. Discounts are defined per line item.": [
+                "Este es el descuento total. Los descuentos son definidos por la l\u00ednea de pedido."
+            ],
+            "To view related orders kindly contact with the admin": [
+                "Para ver los pedidos relacionados por favor p\u00f3ngase en contacto con el admin"
+            ],
+            "Total": [
+                "Total"
+            ],
+            "Type your note here\u2026": [
+                "Escriba la nota aqu\u00ed..."
+            ],
+            "Update": [
+                "Actualizaci\u00f3n"
+            ],
+            "Update Schedule": [
+                "La Programaci\u00f3n De Actualizaci\u00f3n"
+            ],
+            "User Subscriptions": [
+                "Las Suscripciones De Usuario"
+            ],
+            "Via": [
+                "A trav\u00e9s de"
+            ],
+            "View": [
+                "Ver"
+            ],
+            "View details": [
+                "Ver detalles"
+            ],
+            "Yes, Delete": [
+                "S\u00ed, Eliminar"
+            ],
+            "Yes, Revoke": [
+                "S\u00ed, Revocar"
+            ]
+        }
+    }
+}

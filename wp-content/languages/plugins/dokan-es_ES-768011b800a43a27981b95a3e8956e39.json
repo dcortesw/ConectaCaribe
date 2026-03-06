@@ -1,0 +1,84 @@
+{
+    "translation-revision-date": "2026-01-29 23:45+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "modules/product-qa/assets/js/product.js",
+    "domain": "dokan",
+    "locale_data": {
+        "dokan": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            " of ": [
+                " de "
+            ],
+            " results": [
+                " resultados"
+            ],
+            " to ": [
+                " a "
+            ],
+            "by %1$s, %2$s": [
+                "por %1$s, %2$s"
+            ],
+            "by the vendor of the product, %s": [
+                "por el proveedor del producto, %s"
+            ],
+            "Cancel": [
+                "Cancelar"
+            ],
+            "Clear Result": [
+                "Resultado Claro"
+            ],
+            "Close": [
+                "Cerca de"
+            ],
+            "Customer Questions": [
+                "A Preguntas De Los Clientes"
+            ],
+            "Don't see the answer you're looking for?": [
+                "No veo la respuesta que usted est\u00e1 buscando?"
+            ],
+            "Loading\u2026": [
+                "Cargando..."
+            ],
+            "Login to post your Question": [
+                "Inicia sesi\u00f3n para enviar tu Pregunta"
+            ],
+            "Matching %1$s Q&A with \"%2$s\"": [
+                "La coincidencia de %1$s Q&A con \"%2$s\""
+            ],
+            "My Questions": [
+                "Mis Preguntas"
+            ],
+            "Next": [
+                "Siguiente"
+            ],
+            "Post": [
+                "Publicar"
+            ],
+            "Post your Question": [
+                "Publique su Pregunta"
+            ],
+            "Post your question": [
+                "Publique su pregunta"
+            ],
+            "Previous": [
+                "Anterior"
+            ],
+            "Questions about this product (%s)": [
+                "Preguntas acerca de este producto (%s)"
+            ],
+            "Search Questions & Answers": [
+                "B\u00fasqueda De Preguntas Y Respuestas"
+            ],
+            "Showing ": [
+                "Mostrando"
+            ],
+            "You'll get a response to your question from the marketplace staff.": [
+                "Usted obtendr\u00e1 una respuesta a su pregunta desde el marketplace de personal."
+            ]
+        }
+    }
+}
